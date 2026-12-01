@@ -1531,7 +1531,8 @@
         "bedwars_rush": "§7Já testou o novo modo §cBed§fWars §eRush§7? Geradores mais rápidos, cama já protegida e cooldown reduzido no estilingue e fireball!",
         "cosmetics": "§7Personalize seu visual nos lobbies com partículas, pets, §8/§cmorph §7e o novo §8/§corbital§7!",
         "report_reward": "§7Ao denunciar um infrator com §8/§creport §7e a punição for confirmada, você recebe §c15.000 Akunas §7+ §930 XP §7no §8/§ccorreio§7!",
-        "skills": "§7Desbloqueie habilidades especiais e conquistas enquanto joga! Confira em §8/§cskills §7e §8/§cconquistas§7!"
+        "skills": "§7Desbloqueie habilidades especiais e conquistas enquanto joga! Confira em §8/§cskills §7e §8/§cconquistas§7!",
+        "yt_claim": "§7Gravou um vídeo divulgando o servidor? Utilize §8/§7yt §8<§7link§8> §7para resgatar sua tag de §fYou§cTuber §7automaticamente!"
     },
     "backpack": {
         "_prefix": "§cSistema §8§l» §r",
@@ -2620,7 +2621,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7Kills§8:§b {kills}{n}{right}§8§l» §r§7Mortes§8:§b {deaths}{n}{right}§8§l» §r§7Streak§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformações §8===-=-=-=-{n}§cSistema §8» §r§7IP§8:§c iakunamc.com{n}§cSistema §8» §r§7Porta§8:§c 19132{n}{n}§cSistema §8» §r§7Formulário para Staff§8:§c https://staff.iakunamc.com{n}§cSistema §8» §r§7Loja§8:§c https://loja.iakunamc.com{n}§cSistema §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 inscritos §a+ §7Vídeo divulgando{n}§fMini§cYT §8» §r§750 inscritos §a+ §7Vídeo divulgando{n}§cYT§fmirin §8» §r§70 inscritos §a+ §7Vídeo divulgando{n}§cNotas §8» §r§7Coloque o IP no título/descrição e divulgue o servidor uma vez por mês para manter sua tag",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformações §8===-=-=-=-{n}§cSistema §8» §r§7IP§8:§c iakunamc.com{n}§cSistema §8» §r§7Porta§8:§c 19132{n}{n}§cSistema §8» §r§7Formulário para Staff§8:§c https://staff.iakunamc.com{n}§cSistema §8» §r§7Loja§8:§c https://loja.iakunamc.com{n}§cSistema §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 inscritos §a+ §7Vídeo divulgando{n}§fMini§cYT §8» §r§750 inscritos §a+ §7Vídeo divulgando{n}§cYT§fmirin §8» §r§70 inscritos §a+ §7Vídeo divulgando{n}§cNotas §8» §r§7Coloque o IP no título/descrição e divulgue o servidor uma vez por mês para manter sua tag{n}§fYou§cTube §8» §r§7Utilize §8/§7yt §8<§7link§8> §7para resgatar sua tag automaticamente",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cServidor em manutenção{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cO servidor sofreu um desligamento forçado...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSistema §8§l» §r§7O servidor está sob ataque DDoS no momento...{n}§7Nossa proteção já está mitigando o ataque... As proteções necessárias foram ativadas, mas ainda pode haver lag ou desconexão{n}§cSistema §8§l» §r§7Suporte§8: §chttps://discord.iakunamc.com",

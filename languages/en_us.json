@@ -1531,7 +1531,8 @@
         "bedwars_rush": "§7Have you tried the new §cBed§fWars §eRush §7mode? Faster generators, pre-protected beds, and half cooldown on slingshot & fireball!",
         "cosmetics": "§7Customize your look in lobbies with particles, pets, §8/§cmorph §7and the new §8/§corbital§7!",
         "report_reward": "§7When you report a rule-breaker with §8/§creport §7and they get punished, you earn §c15,000 Akunas §7+ §930 XP §7in §8/§cmail§7!",
-        "skills": "§7Unlock special skills and achievements as you play! Check §8/§cskills §7and §8/§cachievements§7!"
+        "skills": "§7Unlock special skills and achievements as you play! Check §8/§cskills §7and §8/§cachievements§7!",
+        "yt_claim": "§7Recorded a video showcasing the server? Use §8/§7yt §8<§7link§8> §7to claim your §fYou§cTuber §7tag automatically!"
     },
     "backpack": {
         "_prefix": "§cSystem §8§l» §r",
@@ -2620,7 +2621,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7Kills§8:§b {kills}{n}{right}§8§l» §r§7Deaths§8:§b {deaths}{n}{right}§8§l» §r§7Streak§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformation §8===-=-=-=-{n}§cSystem §8» §r§7IP§8:§c iakunamc.com{n}§cSystem §8» §r§7Port§8:§c 19132{n}{n}§cSystem §8» §r§7Staff Application§8:§c https://staff.iakunamc.com{n}§cSystem §8» §r§7Store§8:§c https://loja.iakunamc.com{n}§cSystem §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 subscribers §a+ §7Promotional video{n}§fMini§cYT §8» §r§750 subscribers §a+ §7Promotional video{n}§cYT§fmirin §8» §r§70 subscribers §a+ §7Promotional video{n}§cNotes §8» §r§7Put the IP in the title/description and promote the server once a month to maintain your rank",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformation §8===-=-=-=-{n}§cSystem §8» §r§7IP§8:§c iakunamc.com{n}§cSystem §8» §r§7Port§8:§c 19132{n}{n}§cSystem §8» §r§7Staff Application§8:§c https://staff.iakunamc.com{n}§cSystem §8» §r§7Store§8:§c https://loja.iakunamc.com{n}§cSystem §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 subscribers §a+ §7Promotional video{n}§fMini§cYT §8» §r§750 subscribers §a+ §7Promotional video{n}§cYT§fmirin §8» §r§70 subscribers §a+ §7Promotional video{n}§cNotes §8» §r§7Put the IP in the title/description and promote the server once a month to maintain your rank{n}§fYou§cTube §8» §r§7Use §8/§7yt §8<§7link§8> §7to claim your tag automatically",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cServer under maintenance{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cThe server has suffered a forced shutdown...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSystem §8§l» §r§7The server is under DDoS attack...{n}§7Our protection is already mitigating the attack... Necessary protections have been activated, but there may still be lag or disconnections{n}§cSystem §8§l» §r§7Support§8: §chttps://discord.iakunamc.com",

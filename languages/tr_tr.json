@@ -1531,7 +1531,8 @@
         "bedwars_rush": "§7Yeni §cBed§fWars §eRush §7modunu denedin mi? Daha hızlı jeneratörler, hazır korumalı yatak ve sapan ile ateş topunda yarı bekleme süresi!",
         "cosmetics": "§7Lobilerde görünümünü parçacıklar, evcil hayvanlar, §8/§cmorph §7ve yeni §8/§corbital §7ile özelleştir!",
         "report_reward": "§7Bir kural ihlalcini §8/§creport §7ile bildirip ceza almasını sağladığında §8/§cmail §7üzerinden §c15.000 Akunas §7+ §930 XP §7kazanırsın!",
-        "skills": "§7Oynarken özel yetenekler ve başarımlar aç! §8/§cskills §7ve §8/§cachievements §7komutlarına göz at!"
+        "skills": "§7Oynarken özel yetenekler ve başarımlar aç! §8/§cskills §7ve §8/§cachievements §7komutlarına göz at!",
+        "yt_claim": "§7Sunucuyu tanıtan bir video mu çektin? §fYou§cTuber §7etiketini otomatik almak için §8/§7yt §8<§7link§8> §7kullan!"
     },
     "backpack": {
         "_prefix": "§cSistem §8§l» §r",
@@ -2620,7 +2621,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7Öldürme§8:§b {kills}{n}{right}§8§l» §r§7Ölüm§8:§b {deaths}{n}{right}§8§l» §r§7Seri§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fBilgi §8===-=-=-=-{n}§cSistem §8» §r§7IP§8:§c iakunamc.com{n}§cSistem §8» §r§7Port§8:§c 19132{n}{n}§cSistem §8» §r§7Yetkili Başvurusu§8:§c https://staff.iakunamc.com{n}§cSistem §8» §r§7Market§8:§c https://loja.iakunamc.com{n}§cSistem §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 abone §a+ §7Tanıtım videosu{n}§fMini§cYT §8» §r§750 abone §a+ §7Tanıtım videosu{n}§cYT§fmirin §8» §r§70 abone §a+ §7Tanıtım videosu{n}§cNotlar §8» §r§7IP'yi başlığa/açıklamaya koy ve rütbeni korumak için ayda bir sunucuyu tanıt",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fBilgi §8===-=-=-=-{n}§cSistem §8» §r§7IP§8:§c iakunamc.com{n}§cSistem §8» §r§7Port§8:§c 19132{n}{n}§cSistem §8» §r§7Yetkili Başvurusu§8:§c https://staff.iakunamc.com{n}§cSistem §8» §r§7Market§8:§c https://loja.iakunamc.com{n}§cSistem §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 abone §a+ §7Tanıtım videosu{n}§fMini§cYT §8» §r§750 abone §a+ §7Tanıtım videosu{n}§cYT§fmirin §8» §r§70 abone §a+ §7Tanıtım videosu{n}§cNotlar §8» §r§7IP'yi başlığa/açıklamaya koy ve rütbeni korumak için ayda bir sunucuyu tanıt{n}§fYou§cTube §8» §r§7Etiketini otomatik almak için §8/§7yt §8<§7link§8> §7kullan",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSunucu bakımda{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSunucu zorunlu bir kapanma yaşadı...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSistem §8§l» §r§7Sunucu şu anda DDoS saldırısı altında...{n}§7Korumamız saldırıyı hafifletiyor. Gerekli korumalar etkinleştirildi ancak hala gecikme veya kopma olabilir{n}§cSistem §8§l» §r§7Destek§8: §chttps://discord.iakunamc.com",
