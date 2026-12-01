@@ -4913,5 +4913,26 @@
     "saturn.tops.metric.goals": "Goles",
     "saturn.tops.page_subtitle": "{period} - Página {page}/{pages}",
     "saturn.tops.empty": "No se encontraron datos para este ranking.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Usa §8/§7{label} §8<§7enlace§8> §7para verificar tu video{n}§fYou§cTube §8§l» §r§7Pon la IP §c{ip} §7en el título o descripción §8(§7video de hasta §c{days} días§8){tiers}",
+        "not_configured": "§cEl sistema de YouTube no está configurado en este momento...",
+        "wait": "§cEspera a que termine la verificación anterior...",
+        "invalid_link": "§cEnlace inválido... Usa §8/§c{label} §8<§cenlace§8>",
+        "already_claimed": "§cEste video ya fue usado para reclamar una tag...",
+        "checking": "§7Verificando video, espera...",
+        "no_pending": "§cNo tienes ninguna verificación pendiente... Usa §8/§c{label} §8<§cenlace§8>",
+        "confirming": "§7Confirmando código y suscriptores del canal, espera...",
+        "video_not_found": "§cVideo no encontrado o privado...",
+        "api_error": "§cOcurrió un error al consultar YouTube, inténtalo más tarde...",
+        "too_old": "§cEl video debe haberse publicado hace como máximo §c{days} días...",
+        "missing_ip": "§cLa IP §c{ip} §cdebe estar en el título o descripción del video...",
+        "code_generated": "§7¡Video encontrado! Pon el código §c{code} §7en el título o descripción del video{n}§fYou§cTube §8§l» §r§7La confirmación se hace automáticamente cada §c1 minuto §8(§7expira en §c15 minutos§8)",
+        "expired": "§cTu verificación de YouTube ha expirado...",
+        "code_not_found": "§cCódigo §c{code} §cno encontrado en el título o descripción del video...",
+        "not_enough_subs": "§cTu canal no alcanzó el mínimo de suscriptores necesario...",
+        "tag_not_configured": "§cLa tag §c{tag} §cno está configurada en el servidor...",
+        "success": "§7¡Felicidades, recibiste la tag {tag} §8(§c{subs} §7suscriptores§8)!"
+    }
 }

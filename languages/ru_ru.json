@@ -4912,5 +4912,26 @@
     "saturn.tops.metric.goals": "Gols",
     "saturn.tops.page_subtitle": "{period} - Página {page}/{pages}",
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Используйте §8/§7{label} §8<§7ссылка§8> §7для проверки видео{n}§fYou§cTube §8§l» §r§7Укажите IP §c{ip} §7в названии или описании §8(§7видео не старше §c{days} дней§8){tiers}",
+        "not_configured": "§cСистема YouTube сейчас не настроена...",
+        "wait": "§cДождитесь завершения предыдущей проверки...",
+        "invalid_link": "§cНеверная ссылка... Используйте §8/§c{label} §8<§cссылка§8>",
+        "already_claimed": "§cЭто видео уже использовалось для получения тега...",
+        "checking": "§7Проверка видео, подождите...",
+        "no_pending": "§cУ вас нет ожидающей проверки... Используйте §8/§c{label} §8<§cссылка§8>",
+        "confirming": "§7Подтверждение кода и подписчиков канала, подождите...",
+        "video_not_found": "§cВидео не найдено или оно приватное...",
+        "api_error": "§cОшибка при запросе к YouTube, попробуйте позже...",
+        "too_old": "§cВидео должно быть опубликовано не более §c{days} дней §cназад...",
+        "missing_ip": "§cIP §c{ip} §cдолжен быть в названии или описании видео...",
+        "code_generated": "§7Видео найдено! Добавьте код §c{code} §7в название или описание видео{n}§fYou§cTube §8§l» §r§7Подтверждение выполняется автоматически каждую §c1 минуту §8(§7истекает через §c15 минут§8)",
+        "expired": "§cСрок проверки YouTube истёк...",
+        "code_not_found": "§cКод §c{code} §cне найден в названии или описании видео...",
+        "not_enough_subs": "§cВаш канал не набрал минимальное число подписчиков...",
+        "tag_not_configured": "§cТег §c{tag} §cне настроен на сервере...",
+        "success": "§7Поздравляем, вы получили тег {tag} §8(§c{subs} §7подписчиков§8)!"
+    }
 }

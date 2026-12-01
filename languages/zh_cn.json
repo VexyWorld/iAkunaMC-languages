@@ -4912,5 +4912,26 @@
     "saturn.tops.metric.goals": "Gols",
     "saturn.tops.page_subtitle": "{period} - Página {page}/{pages}",
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7使用 §8/§7{label} §8<§7链接§8> §7验证你的视频{n}§fYou§cTube §8§l» §r§7请在标题或简介中加入IP §c{ip} §8(§7视频需在 §c{days}天 §7内发布§8){tiers}",
+        "not_configured": "§cYouTube系统目前尚未配置...",
+        "wait": "§c请等待上一次验证完成...",
+        "invalid_link": "§c链接无效... 请使用 §8/§c{label} §8<§c链接§8>",
+        "already_claimed": "§c该视频已被用于领取标签...",
+        "checking": "§7正在检查视频，请稍候...",
+        "no_pending": "§c你没有待处理的验证... 请使用 §8/§c{label} §8<§c链接§8>",
+        "confirming": "§7正在确认验证码和频道订阅数，请稍候...",
+        "video_not_found": "§c未找到视频或视频为私享...",
+        "api_error": "§c查询YouTube时出错，请稍后再试...",
+        "too_old": "§c视频必须在最近 §c{days}天 §c内发布...",
+        "missing_ip": "§c视频标题或简介中必须包含IP §c{ip}§c...",
+        "code_generated": "§7已找到视频！请将验证码 §c{code} §7添加到视频标题或简介中{n}§fYou§cTube §8§l» §r§7系统将每 §c1分钟 §7自动确认 §8(§c15分钟§7后过期§8)",
+        "expired": "§c你的YouTube验证已过期...",
+        "code_not_found": "§c未在视频标题或简介中找到验证码 §c{code}§c...",
+        "not_enough_subs": "§c你的频道未达到最低订阅数要求...",
+        "tag_not_configured": "§c服务器尚未配置标签 §c{tag}§c...",
+        "success": "§7恭喜，你已获得标签 {tag} §8(§c{subs} §7订阅§8)！"
+    }
 }

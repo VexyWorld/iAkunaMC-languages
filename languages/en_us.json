@@ -4912,5 +4912,26 @@
     "saturn.tops.metric.goals": "Goals",
     "saturn.tops.page_subtitle": "{period} - Page {page}/{pages}",
     "saturn.tops.empty": "No data found for this leaderboard.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Use §8/§7{label} §8<§7link§8> §7to verify your video{n}§fYou§cTube §8§l» §r§7Put the IP §c{ip} §7in the title or description §8(§7video up to §c{days} days§8){tiers}",
+        "not_configured": "§cThe YouTube system is not configured right now...",
+        "wait": "§cPlease wait for the previous verification to finish...",
+        "invalid_link": "§cInvalid link... Use §8/§c{label} §8<§clink§8>",
+        "already_claimed": "§cThis video has already been used to claim a tag...",
+        "checking": "§7Checking video, please wait...",
+        "no_pending": "§cYou do not have any pending verification... Use §8/§c{label} §8<§clink§8>",
+        "confirming": "§7Confirming code and channel subscribers, please wait...",
+        "video_not_found": "§cVideo not found or private...",
+        "api_error": "§cAn error occurred while querying YouTube, try again later...",
+        "too_old": "§cThe video must have been posted within the last §c{days} days...",
+        "missing_ip": "§cThe IP §c{ip} §cmust be in the video title or description...",
+        "code_generated": "§7Video found! Put the code §c{code} §7in the video title or description{n}§fYou§cTube §8§l» §r§7Confirmation runs automatically every §c1 minute §8(§7expires in §c15 minutes§8)",
+        "expired": "§cYour YouTube verification has expired...",
+        "code_not_found": "§cCode §c{code} §cnot found in the video title or description...",
+        "not_enough_subs": "§cYour channel has not reached the minimum subscribers required...",
+        "tag_not_configured": "§cThe tag §c{tag} §cis not configured on the server...",
+        "success": "§7Congratulations, you received the tag {tag} §8(§c{subs} §7subscribers§8)!"
+    }
 }

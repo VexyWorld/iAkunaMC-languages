@@ -4912,5 +4912,26 @@
     "saturn.tops.metric.goals": "Gols",
     "saturn.tops.page_subtitle": "{period} - Página {page}/{pages}",
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7استخدم §8/§7{label} §8<§7الرابط§8> §7للتحقق من الفيديو{n}§fYou§cTube §8§l» §r§7ضع عنوان §c{ip} §7في العنوان أو الوصف §8(§7فيديو حتى §c{days} يوما§8){tiers}",
+        "not_configured": "§cنظام يوتيوب غير مهيأ حاليا...",
+        "wait": "§cيرجى انتظار انتهاء التحقق السابق...",
+        "invalid_link": "§cرابط غير صالح... استخدم §8/§c{label} §8<§cالرابط§8>",
+        "already_claimed": "§cتم استخدام هذا الفيديو مسبقا للحصول على وسم...",
+        "checking": "§7جاري التحقق من الفيديو، يرجى الانتظار...",
+        "no_pending": "§cليس لديك أي تحقق معلق... استخدم §8/§c{label} §8<§cالرابط§8>",
+        "confirming": "§7جاري تأكيد الرمز ومشتركي القناة، يرجى الانتظار...",
+        "video_not_found": "§cالفيديو غير موجود أو خاص...",
+        "api_error": "§cحدث خطأ أثناء الاتصال بيوتيوب، حاول لاحقا...",
+        "too_old": "§cيجب أن يكون الفيديو منشورا خلال آخر §c{days} يوما...",
+        "missing_ip": "§cيجب وضع §c{ip} §cفي عنوان الفيديو أو وصفه...",
+        "code_generated": "§7تم العثور على الفيديو! ضع الرمز §c{code} §7في عنوان الفيديو أو وصفه{n}§fYou§cTube §8§l» §r§7يتم التأكيد تلقائيا كل §c1 دقيقة §8(§7ينتهي خلال §c15 دقيقة§8)",
+        "expired": "§cانتهت صلاحية تحقق يوتيوب الخاص بك...",
+        "code_not_found": "§cالرمز §c{code} §cغير موجود في عنوان الفيديو أو وصفه...",
+        "not_enough_subs": "§cقناتك لم تصل إلى الحد الأدنى المطلوب من المشتركين...",
+        "tag_not_configured": "§cالوسم §c{tag} §cغير مهيأ في السيرفر...",
+        "success": "§7تهانينا، لقد حصلت على الوسم {tag} §8(§c{subs} §7مشترك§8)!"
+    }
 }

@@ -4912,5 +4912,26 @@
     "saturn.tops.metric.goals": "Gols",
     "saturn.tops.page_subtitle": "{period} - Página {page}/{pages}",
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7§8/§7{label} §8<§7リンク§8> §7で動画を確認します{n}§fYou§cTube §8§l» §r§7タイトルまたは概要欄にIP §c{ip} §7を記載してください §8(§c{days}日§7以内の動画§8){tiers}",
+        "not_configured": "§c現在YouTubeシステムは設定されていません...",
+        "wait": "§c前回の確認が終わるまでお待ちください...",
+        "invalid_link": "§c無効なリンクです... §8/§c{label} §8<§cリンク§8> §cを使用してください",
+        "already_claimed": "§cこの動画はすでにタグの受け取りに使用されています...",
+        "checking": "§7動画を確認しています、お待ちください...",
+        "no_pending": "§c保留中の確認がありません... §8/§c{label} §8<§cリンク§8> §cを使用してください",
+        "confirming": "§7コードと登録者数を確認しています、お待ちください...",
+        "video_not_found": "§c動画が見つからないか非公開です...",
+        "api_error": "§cYouTubeへの問い合わせ中にエラーが発生しました、後ほどお試しください...",
+        "too_old": "§c動画は§c{days}日§c以内に投稿されたものである必要があります...",
+        "missing_ip": "§c動画のタイトルまたは概要欄にIP §c{ip} §cが必要です...",
+        "code_generated": "§7動画を確認しました！タイトルまたは概要欄にコード §c{code} §7を追加してください{n}§fYou§cTube §8§l» §r§7確認は§c1分§7ごとに自動実行されます §8(§c15分§7で期限切れ§8)",
+        "expired": "§cYouTube確認の有効期限が切れました...",
+        "code_not_found": "§c動画のタイトルまたは概要欄にコード §c{code} §cが見つかりません...",
+        "not_enough_subs": "§cチャンネルの登録者数が条件を満たしていません...",
+        "tag_not_configured": "§cタグ §c{tag} §cはサーバーに設定されていません...",
+        "success": "§7おめでとうございます！タグ {tag} §8(§c{subs} §7登録者§8) §7を獲得しました！"
+    }
 }

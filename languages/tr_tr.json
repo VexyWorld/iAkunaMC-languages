@@ -4912,5 +4912,26 @@
     "saturn.tops.metric.goals": "Gols",
     "saturn.tops.page_subtitle": "{period} - Página {page}/{pages}",
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Videonu doğrulamak için §8/§7{label} §8<§7link§8> §7kullan{n}§fYou§cTube §8§l» §r§7Başlık veya açıklamaya §c{ip} §7IP'sini ekle §8(§7en fazla §c{days} günlük §7video§8){tiers}",
+        "not_configured": "§cYouTube sistemi şu anda yapılandırılmamış...",
+        "wait": "§cÖnceki doğrulamanın bitmesini bekle...",
+        "invalid_link": "§cGeçersiz link... §8/§c{label} §8<§clink§8> §ckullan",
+        "already_claimed": "§cBu video zaten bir etiket almak için kullanılmış...",
+        "checking": "§7Video kontrol ediliyor, bekle...",
+        "no_pending": "§cBekleyen doğrulaman yok... §8/§c{label} §8<§clink§8> §ckullan",
+        "confirming": "§7Kod ve kanal aboneleri doğrulanıyor, bekle...",
+        "video_not_found": "§cVideo bulunamadı veya gizli...",
+        "api_error": "§cYouTube sorgulanırken bir hata oluştu, daha sonra tekrar dene...",
+        "too_old": "§cVideo en fazla §c{days} gün §cönce yüklenmiş olmalı...",
+        "missing_ip": "§cVideo başlığında veya açıklamasında §c{ip} §cIP'si bulunmalı...",
+        "code_generated": "§7Video bulundu! §c{code} §7kodunu video başlığına veya açıklamasına ekle{n}§fYou§cTube §8§l» §r§7Doğrulama her §c1 dakikada §7otomatik yapılır §8(§c15 dakika §7içinde dolar§8)",
+        "expired": "§cYouTube doğrulamanızın süresi doldu...",
+        "code_not_found": "§cKod §c{code} §cvideo başlığında veya açıklamasında bulunamadı...",
+        "not_enough_subs": "§cKanalın gereken minimum abone sayısına ulaşmadı...",
+        "tag_not_configured": "§c{tag} §cetiketi sunucuda yapılandırılmamış...",
+        "success": "§7Tebrikler, {tag} §7etiketini aldın §8(§c{subs} §7abone§8)!"
+    }
 }

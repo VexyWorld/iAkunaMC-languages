@@ -4912,5 +4912,26 @@
     "saturn.tops.metric.goals": "Gols",
     "saturn.tops.page_subtitle": "{period} - Página {page}/{pages}",
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
-    "saturn.tops.metric.elo": "ELO"
+    "saturn.tops.metric.elo": "ELO",
+    "youtube": {
+        "_prefix": "§fYou§cTube §8§l» §r",
+        "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Utilisez §8/§7{label} §8<§7lien§8> §7pour vérifier votre vidéo{n}§fYou§cTube §8§l» §r§7Mettez l'IP §c{ip} §7dans le titre ou la description §8(§7vidéo de §c{days} jours §7max§8){tiers}",
+        "not_configured": "§cLe système YouTube n'est pas configuré pour le moment...",
+        "wait": "§cVeuillez attendre la fin de la vérification précédente...",
+        "invalid_link": "§cLien invalide... Utilisez §8/§c{label} §8<§clien§8>",
+        "already_claimed": "§cCette vidéo a déjà été utilisée pour réclamer un tag...",
+        "checking": "§7Vérification de la vidéo, veuillez patienter...",
+        "no_pending": "§cVous n'avez aucune vérification en attente... Utilisez §8/§c{label} §8<§clien§8>",
+        "confirming": "§7Confirmation du code et des abonnés de la chaîne, veuillez patienter...",
+        "video_not_found": "§cVidéo introuvable ou privée...",
+        "api_error": "§cUne erreur s'est produite lors de la requête YouTube, réessayez plus tard...",
+        "too_old": "§cLa vidéo doit avoir été publiée il y a au maximum §c{days} jours...",
+        "missing_ip": "§cL'IP §c{ip} §cdoit être dans le titre ou la description de la vidéo...",
+        "code_generated": "§7Vidéo trouvée ! Mettez le code §c{code} §7dans le titre ou la description de la vidéo{n}§fYou§cTube §8§l» §r§7La confirmation s'effectue automatiquement chaque §c1 minute §8(§7expire dans §c15 minutes§8)",
+        "expired": "§cVotre vérification YouTube a expiré...",
+        "code_not_found": "§cCode §c{code} §cintrouvable dans le titre ou la description de la vidéo...",
+        "not_enough_subs": "§cVotre chaîne n'a pas atteint le minimum d'abonnés requis...",
+        "tag_not_configured": "§cLe tag §c{tag} §cn'est pas configuré sur le serveur...",
+        "success": "§7Félicitations, vous avez reçu le tag {tag} §8(§c{subs} §7abonnés§8) !"
+    }
 }
