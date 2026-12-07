@@ -4935,5 +4935,8 @@
         "tag_not_configured": "§cA tag §c{tag} §cnão está configurada no servidor...",
         "success": "§7Parabéns, você recebeu a tag {tag} §8(§c{subs} §7inscritos§8)!"
     },
-    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fCalma aí! Reduza seu CPS, você está jogando contra um jogador no mobile..."
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fCalma aí! Reduza seu CPS, você está jogando contra um jogador no mobile...",
+    "report.paused": "§cSistema §8§l» §r§cSeus reports foram pausados pela staff por uso indevido.",
+    "report.paused_notify": "§cSistema §8§l» §r§cA staff pausou sua permissão de enviar reports.",
+    "report.unpaused_notify": "§cSistema §8§l» §r§aSua permissão de enviar reports foi liberada pela staff."
 }

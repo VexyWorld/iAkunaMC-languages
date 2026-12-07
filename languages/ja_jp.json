@@ -4935,5 +4935,8 @@
         "tag_not_configured": "§cタグ §c{tag} §cはサーバーに設定されていません...",
         "success": "§7おめでとうございます！タグ {tag} §8(§c{subs} §7登録者§8) §7を獲得しました！"
     },
-    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§f落ち着いて！モバイルプレイヤーと対戦中なのでCPSを下げてください..."
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§f落ち着いて！モバイルプレイヤーと対戦中なのでCPSを下げてください...",
+    "report.paused": "§cシステム §8§l» §r§c不適切な使用により、スタッフによって通報機能が一時停止されています。",
+    "report.paused_notify": "§cシステム §8§l» §r§cスタッフによって通報の送信が一時停止されました。",
+    "report.unpaused_notify": "§cシステム §8§l» §r§aスタッフによって通報の送信が再開されました。"
 }

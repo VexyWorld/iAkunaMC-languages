@@ -4935,5 +4935,8 @@
         "tag_not_configured": "§cLe tag §c{tag} §cn'est pas configuré sur le serveur...",
         "success": "§7Félicitations, vous avez reçu le tag {tag} §8(§c{subs} §7abonnés§8) !"
     },
-    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fDoucement ! Réduis ton CPS, tu affrontes un joueur mobile..."
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fDoucement ! Réduis ton CPS, tu affrontes un joueur mobile...",
+    "report.paused": "§cSystème §8§l» §r§cVos signalements ont été mis en pause par le staff pour abus.",
+    "report.paused_notify": "§cSystème §8§l» §r§cLe staff a mis en pause votre permission d'envoyer des signalements.",
+    "report.unpaused_notify": "§cSystème §8§l» §r§aVotre permission d'envoyer des signalements a été rétablie par le staff."
 }

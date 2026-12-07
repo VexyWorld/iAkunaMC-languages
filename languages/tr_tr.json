@@ -4935,5 +4935,8 @@
         "tag_not_configured": "§c{tag} §cetiketi sunucuda yapılandırılmamış...",
         "success": "§7Tebrikler, {tag} §7etiketini aldın §8(§c{subs} §7abone§8)!"
     },
-    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fSakin ol! CPS'ini düşür, mobil bir oyuncuya karşı oynuyorsun..."
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fSakin ol! CPS'ini düşür, mobil bir oyuncuya karşı oynuyorsun...",
+    "report.paused": "§cSistem §8§l» §r§cKötüye kullanım nedeniyle rapor gönderme iznin yetkililer tarafından duraklatıldı.",
+    "report.paused_notify": "§cSistem §8§l» §r§cYetkililer rapor gönderme iznini duraklattı.",
+    "report.unpaused_notify": "§cSistem §8§l» §r§aRapor gönderme iznin yetkililer tarafından tekrar açıldı."
 }

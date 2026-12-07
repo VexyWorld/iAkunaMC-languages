@@ -4935,5 +4935,8 @@
         "tag_not_configured": "§c服务器尚未配置标签 §c{tag}§c...",
         "success": "§7恭喜，你已获得标签 {tag} §8(§c{subs} §7订阅§8)！"
     },
-    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§f慢点！请降低你的CPS，你正在和手机端玩家对战..."
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§f慢点！请降低你的CPS，你正在和手机端玩家对战...",
+    "report.paused": "§c系统 §8§l» §r§c由于滥用举报功能，管理员已暂停你的举报权限。",
+    "report.paused_notify": "§c系统 §8§l» §r§c管理员已暂停你发送举报的权限。",
+    "report.unpaused_notify": "§c系统 §8§l» §r§a管理员已恢复你发送举报的权限。"
 }
