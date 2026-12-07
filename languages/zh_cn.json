@@ -4934,5 +4934,6 @@
         "not_enough_subs": "§c你的频道未达到最低订阅数要求...",
         "tag_not_configured": "§c服务器尚未配置标签 §c{tag}§c...",
         "success": "§7恭喜，你已获得标签 {tag} §8(§c{subs} §7订阅§8)！"
-    }
+    },
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§f慢点！请降低你的CPS，你正在和手机端玩家对战..."
 }

@@ -4934,5 +4934,6 @@
         "not_enough_subs": "§cVotre chaîne n'a pas atteint le minimum d'abonnés requis...",
         "tag_not_configured": "§cLe tag §c{tag} §cn'est pas configuré sur le serveur...",
         "success": "§7Félicitations, vous avez reçu le tag {tag} §8(§c{subs} §7abonnés§8) !"
-    }
+    },
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fDoucement ! Réduis ton CPS, tu affrontes un joueur mobile..."
 }

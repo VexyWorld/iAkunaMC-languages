@@ -4934,5 +4934,6 @@
         "not_enough_subs": "§cチャンネルの登録者数が条件を満たしていません...",
         "tag_not_configured": "§cタグ §c{tag} §cはサーバーに設定されていません...",
         "success": "§7おめでとうございます！タグ {tag} §8(§c{subs} §7登録者§8) §7を獲得しました！"
-    }
+    },
+    "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§f落ち着いて！モバイルプレイヤーと対戦中なのでCPSを下げてください..."
 }
