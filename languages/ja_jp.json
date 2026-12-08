@@ -3851,7 +3851,7 @@
         "keep_tool": "§cエンチャントを完了するにはツールを手に持ったままにしてください。",
         "already_applied": "§cこのツールには既にこのエンチャントが付いています！",
         "incompatible": "§cこのツールには適用できないエンチャントです！",
-        "success": "§e{cost} Akunas §aで {enchant} §aをツールに付与しました！",
+        "success": "§c{cost} Akunas §aで {enchant} §aをツールに付与しました！",
         "menu": {
             "_prefix": "",
             "title": "§6Survival §8§l» §r§dエンチャント",

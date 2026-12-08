@@ -3851,7 +3851,7 @@
         "keep_tool": "§cMantén la herramienta en la mano para completar el encantamiento.",
         "already_applied": "§c¡Esta herramienta ya tiene este encantamiento!",
         "incompatible": "§c¡Encantamiento incompatible con esta herramienta!",
-        "success": "§a¡Aplicaste {enchant} §aa tu herramienta por §e{cost} Akunas§a!",
+        "success": "§a¡Aplicaste {enchant} §aa tu herramienta por §c{cost} Akunas§a!",
         "menu": {
             "_prefix": "",
             "title": "§6Survival §8§l» §r§dEncantar",

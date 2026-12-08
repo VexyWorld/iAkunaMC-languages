@@ -3851,7 +3851,7 @@
         "keep_tool": "§cKeep the tool in your hand to complete the enchantment.",
         "already_applied": "§cThis tool already has this enchantment!",
         "incompatible": "§cEnchantment incompatible with this tool!",
-        "success": "§aYou applied {enchant} §ato your tool for §e{cost} Akunas§a!",
+        "success": "§aYou applied {enchant} §ato your tool for §c{cost} Akunas§a!",
         "menu": {
             "_prefix": "",
             "title": "§6Survival §8§l» §r§dEnchant",

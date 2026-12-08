@@ -3851,7 +3851,7 @@
         "keep_tool": "§cGardez l'outil en main pour terminer l'enchantement.",
         "already_applied": "§cCet outil possède déjà cet enchantement !",
         "incompatible": "§cEnchantement incompatible avec cet outil !",
-        "success": "§aVous avez appliqué {enchant} §asur votre outil pour §e{cost} Akunas§a !",
+        "success": "§aVous avez appliqué {enchant} §asur votre outil pour §c{cost} Akunas§a !",
         "menu": {
             "_prefix": "",
             "title": "§6Survival §8§l» §r§dEnchanter",

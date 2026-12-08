@@ -3851,7 +3851,7 @@
         "keep_tool": "§cBüyüyü tamamlamak için aleti elinde tut.",
         "already_applied": "§cBu alette zaten bu büyü var!",
         "incompatible": "§cBüyü bu aletle uyumlu değil!",
-        "success": "§aAletine {enchant} §abüyüsünü §e{cost} Akunas §akarşılığında ekledin!",
+        "success": "§aAletine {enchant} §abüyüsünü §c{cost} Akunas §akarşılığında ekledin!",
         "menu": {
             "_prefix": "",
             "title": "§6Survival §8§l» §r§dBüyü",

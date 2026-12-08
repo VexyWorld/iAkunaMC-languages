@@ -3851,7 +3851,7 @@
         "keep_tool": "§c请保持手中拿着该工具以完成附魔。",
         "already_applied": "§c该工具已拥有此附魔！",
         "incompatible": "§c此附魔与该工具不兼容！",
-        "success": "§a你花费 §e{cost} Akunas §a为工具附魔了 {enchant}§a！",
+        "success": "§a你花费 §c{cost} Akunas §a为工具附魔了 {enchant}§a！",
         "menu": {
             "_prefix": "",
             "title": "§6Survival §8§l» §r§d附魔",

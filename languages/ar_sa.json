@@ -3851,7 +3851,7 @@
         "keep_tool": "§cأبقِ الأداة في يدك لإتمام التطوير.",
         "already_applied": "§cهذه الأداة تحتوي بالفعل على هذا التطوير!",
         "incompatible": "§cهذا التطوير غير متوافق مع هذه الأداة!",
-        "success": "§aتم تطبيق {enchant} §aعلى أداتك مقابل §e{cost} Akunas§a!",
+        "success": "§aتم تطبيق {enchant} §aعلى أداتك مقابل §c{cost} Akunas§a!",
         "menu": {
             "_prefix": "",
             "title": "§6Survival §8§l» §r§dالتطوير",
