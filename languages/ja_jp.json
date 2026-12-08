@@ -424,8 +424,7 @@
             "success": "§9プロット §8§l» §r§9{player} §7がヘルパーになりました",
             "everyone": {
                 "success": "§9プロット §8§l» §r§7全プレイヤーがヘルパーになりました！"
-            },
-            "offline": "§cシステム §8§l» §r§cプレイヤーはオフラインです"
+            }
         },
         "removehelper": {
             "desc": "§7プロットからヘルパーを削除します",
@@ -620,7 +619,7 @@
             "neighbor_unclaimed": "§cその方向の隣接プロットは所有されていません...",
             "different_owner": "§c結合するには両方のプロットを所有している必要があります...",
             "already_merged": "§cこれらのプロットは既に結合されています...",
-            "max_merged": "§c結合できるプロットの上限（§f{max}§c個）に達しています...",
+            "max_merged": "§c結合できるプロットの上限（{max}個）に達しています...",
             "clearing": "§cいずれかのプロットが現在クリア中です...",
             "failed": "§cプロットを結合できませんでした...",
             "success": "§aプロットを結合しました！ §7グループ合計§8: §f{count} §7プロット。"
@@ -634,14 +633,14 @@
             "success": "§aプロットを分離しました！ §7元の道路と境界を復元しています..."
         },
         "worldedit": {
-            "selection_too_large": "§c選択範囲が大きすぎます（§f{volume}§cブロック）。Plot上限§8: §f{max} §cブロック。",
+            "selection_too_large": "§c選択範囲が大きすぎます（{volume}ブロック）。Plot上限§8: {max}ブロック。",
             "blocked_block": "§cこのブロックはPlotのWorldEditでは使用できません...",
             "active_task": "§c前のWorldEdit処理が完了するまでお待ちください...",
             "cooldown": "§cWorldEditを再度使用する前に数秒お待ちください...",
-            "max_blocks": "§c1回の操作の上限（§f{max}§cブロック）を超えています...",
+            "max_blocks": "§c1回の操作の上限（{max}ブロック）を超えています...",
             "outside_plot": "§c選択範囲内に建築可能な自分のプロットのブロックがありません...",
-            "expand_limit": "§c拡張後の範囲がPlotの上限（§f{max}§cブロック）を超えています...",
-            "sphere_limit": "§cPlotでの球体の最大半径は §f{max} §cです...",
+            "expand_limit": "§c拡張後の範囲がPlotの上限（{max}ブロック）を超えています...",
+            "sphere_limit": "§cPlotでの球体の最大半径は {max}です...",
             "cylinder_limit": "§cPlotでの円柱の上限§8: §f最大半径 {radius}、最大高さ {height}§c...",
             "pyramid_limit": "§cPlotでのピラミッドの上限§8: §f最大底辺 {base}、最大高さ {height}§c...",
             "box_limit": "§cPlotでのボックスの上限§8: §f各軸最大 {axis}、合計最大 {max} ブロック§c..."
@@ -1391,7 +1390,7 @@
             "usage": "§c§8/§c{label} join §8<§cモード§8> を使用してください"
         },
         "modes_list": "§7利用可能なモード§8: §f{modes}",
-        "invalid_mode": "§cモード §f{mode} §cは存在しません！",
+        "invalid_mode": "§cモード {mode}は存在しません！",
         "world_unavailable": "§cモード {mode} §cのマップは現在利用できません...",
         "joined": "§7モード {mode} §7に参加しました！",
         "joined_team": "§7チーム {team} §7でモード {mode} §7に参加しました！",
@@ -1430,8 +1429,7 @@
         "error": {
             "_prefix": "§e認証 §8§l» §r",
             "account": {
-                "_prefix": "",
-                "limit": "§e認証 §8§l» §r§c登録アカウントの上限に達しました..."
+                "_prefix": ""
             },
             "already": {
                 "haspassword": "§cすでにパスワードがあります。変更するには §8/§cパスワード変更 を使用してください...",
@@ -1498,8 +1496,7 @@
             },
             "autologin": "§7自動的にログインしました！",
             "chp": "§7パスワードが正常に変更されました！",
-            "login": "§7ログインしました！",
-            "register": "§7正常に登録されました！§c登録することで §8/§cルール §cに同意したことになります..."
+            "login": "§7ログインしました！"
         }
     },
     "automsg": {
@@ -1593,7 +1590,7 @@
         },
         "invalid_type": "§c無効な賭けタイプです... §8/§cbet で利用可能なタイプを確認してください",
         "lower": {
-            "invalid": "§c§a1 §c〜 §a{max} §cの数字を選んでください",
+            "invalid": "§c§a1 §c〜 {max}の数字を選んでください",
             "lose": "§7数字 §a{result} §7は以上です。負けです！",
             "win": "§7数字 §a{result} §7は以下です！§c{amount} コイン§7を獲得しました！"
         },
@@ -1703,32 +1700,31 @@
         "error": {
             "already_sent": "§cすでに保留中の挑戦を送信しています...",
             "challenger_busy": "§cすでに試合中または挑戦中です...",
-            "challenger_offline": "§c挑戦者 §7{player} §cがオフラインになりました...",
+            "challenger_offline": "§c挑戦者 {player}がオフラインになりました...",
             "invalid_bet": "§c無効な賭け金です...",
-            "invalid_mode": "§c無効なモード §7{mode}§c！ モード§8: §7duels§8, §7thebridge§8, §7bedwars§8, §7skywars...",
-            "invalid_rounds": "§cラウンド数は §7{min} §cから §7{max} §cの間で指定してください...",
-            "invalid_submode": "§cサブモード §7{submode} §cは無効か、{mode} と互換性がありません...",
-            "max_team_size": "§c最大チームサイズ§8: §7{max}v{max}§c...",
-            "member_busy": "§cプレイヤー §7{player} §cはすでに試合中または挑戦中です...",
+            "invalid_mode": "§c無効なモード §7{mode}§c！ モード§8: {modes}",
+            "invalid_rounds": "§cラウンド数は {min}から {max}の間で指定してください...",
+            "invalid_submode": "§cサブモード {submode}は無効か、{mode} と互換性がありません...",
+            "max_team_size": "§c最大チームサイズ§8: {max}v{max}§c...",
+            "member_busy": "§cプレイヤー {player}はすでに試合中または挑戦中です...",
             "member_offline": "§c挑戦が始まる前にパーティーメンバーがオフラインになりました...",
             "no_arena_available": "§c現在このモードを開始できる空きアリーナがありません...",
             "no_pending": "§c保留中の挑戦はありません...",
-            "no_pending_from": "§7{player} §cからの保留中の挑戦はありません...",
+            "no_pending_from": "{player}からの保留中の挑戦はありません...",
             "no_sent_invite": "§c送信中の挑戦はありません...",
-            "not_enough_akunas": "§cこの賭けには §7{bet} Akunas §cが必要です...",
+            "not_enough_akunas": "§cこの賭けには {bet} Akunas §cが必要です...",
             "not_in_challenge": "§c現在進行中の挑戦に参加していません...",
-            "player_offline": "§cプレイヤー §7{player} §cはオンラインではありません...",
             "same_party": "§c同じパーティーのメンバーには挑戦できません...",
             "self": "§c自分自身には挑戦できません...",
-            "target_busy": "§cプレイヤー §7{player} §cはすでに試合中または挑戦中です...",
-            "target_has_pending": "§cプレイヤー §7{player} §cにはすでに保留中の挑戦があります...",
-            "target_not_enough_akunas": "§cプレイヤー §7{player} §cは賭けに必要な §7{bet} Akunas §cを持っていません...",
-            "target_not_party_leader": "§7{player} §cのパーティーリーダーのみが挑戦を受け取れます...",
-            "team_size_mismatch": "§cパーティーの人数が同じである必要があります §8(§7{yours} vs {theirs}§8)§c..."
+            "target_busy": "§cプレイヤー {player}はすでに試合中または挑戦中です...",
+            "target_has_pending": "§cプレイヤー {player}にはすでに保留中の挑戦があります...",
+            "target_not_enough_akunas": "§cプレイヤー {player}は賭けに必要な {bet} Akunas §cを持っていません...",
+            "target_not_party_leader": "{player}のパーティーリーダーのみが挑戦を受け取れます...",
+            "team_size_mismatch": "§cパーティーの人数が同じである必要があります §8({yours} vs {theirs}§8)§c..."
         },
         "expired": "§c{player} §7との挑戦は期限切れになりました...",
         "finished_tie": "§7引き分け！ 最終スコア §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)§7... 賭けられた §cAkunas §7は返金されました！",
-        "finished_win": "§f{winner} §aの勝利！ 最終スコア§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7賞金§8: §e{pot} Akunas§7!",
+        "finished_win": "§f{winner} §aの勝利！ 最終スコア§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7賞金§8: §c{pot} Akunas§7!",
         "menu": {
             "_prefix": "",
             "back": "§c« 戻る",
@@ -1746,7 +1742,7 @@
         "round_finished": "§7ラウンド §e{round}§8/§e{total} §7終了！ スコア§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7次のラウンド §8(§e{next}§8/§e{total}§8) §7まであと §e{delay}s§7!",
         "round_starting": "§7{mode} でラウンド §e{round}§8/§e{total} §7を開始します §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)!",
         "sent": "§c{player} §7に {mode} §8(§f{format}§8) §7で §e{rounds} ラウンド §8(§6{bet}§8) §7の挑戦を送信しました！",
-        "status": "§7現在のラウンド§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7賭け金§8: §6{bet} Akunas",
+        "status": "§7現在のラウンド§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7賭け金§8: §c{bet} Akunas",
         "usage": "§c§8/§c{label} §8<§cプレイヤー§8> [§cduels§8|§cthebridge§8|§cbedwars§8|§cskywars§8] [§cサブモード§8] [§cラウンド 1-10§8] [§c賭け金§8] §7または §8/§c{label} §8<§caccept§8|§cdeny§8|§ccancel§8|§cstatus§8> を使用してください",
         "won_wo": "§c不戦勝 §8(§cW.O.§8)§c！ §7プレイヤー §c{quitter} §7が試合から退出しました... §a{winner} §7が勝利し、§e{pot} Akunas §7を獲得しました！",
         "loading_arena": "§7アリーナを読み込み中です。少々お待ちください..."
@@ -1789,7 +1785,7 @@
         "delete": {
             "error": "§cクラン削除エラー！",
             "success": "§7クランが正常に削除されました！",
-            "confirm": "§cクラン §6{clan} §cを削除してもよろしいですか？確認するには §8/§c{label} delete confirm §cと入力してください"
+            "confirm": "§cクラン {clan}を削除してもよろしいですか？確認するには §8/§c{label} delete confirm §cと入力してください"
         },
         "demote": {
             "broadcast": "§e{player} §7がメンバーに降格されました！",
@@ -1851,7 +1847,7 @@
             "error": "§cクラン退出エラー...",
             "owner": "§cオーナーはクランを離れることができません...",
             "success": "§7クランを正常に退出しました！",
-            "confirm": "§cクラン §6{clan} §cを脱退してもよろしいですか？確認するには §8/§c{label} leave confirm §cと入力してください"
+            "confirm": "§cクラン {clan}を脱退してもよろしいですか？確認するには §8/§c{label} leave confirm §cと入力してください"
         },
         "level_up": "§7クランがレベル §e{newLevel}§7 になりました！",
         "not_found": "§cそのクランは存在しません...",
@@ -2004,8 +2000,8 @@
                 "request"
             ],
             "_prefix": "§cシステム §8§l» §r",
-            "already": "§cすでに §b{target} §cとフレンドです...",
-            "expired": "§b{sender} §cからのフレンド申請の期限が切れました...",
+            "already": "§cすでに {target}とフレンドです...",
+            "expired": "{sender}からのフレンド申請の期限が切れました...",
             "limit": "§cフレンド数の上限 ({max}) に達しています！",
             "pending": "§cこのプレイヤーにはすでに保留中のフレンド申請があります...",
             "request": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §bフレンド申請 §8===-=-=-{n}§cシステム §8§l» §r§b{sender} §7からフレンド申請が届きました...{n}§cシステム §8§l» §r§7承認するには §a/friend aceitar§7、拒否するには §c/friend recusar §7を使用してください",
@@ -2047,7 +2043,7 @@
             "notify": "§b{friend} §7があなたをフレンドリストから削除しました...",
             "success": "§b{friend} §7をフレンドリストから削除しました...",
             "usage": "§c§8/§c{label} remover §8<§cプレイヤー§8|§c*§8> を使用してください",
-            "confirm": "§b{friend} §cをフレンドから削除してもよろしいですか？確認するには §8/§c{command} confirm §cと入力してください",
+            "confirm": "{friend}をフレンドから削除してもよろしいですか？確認するには §8/§c{command} confirm §cと入力してください",
             "confirm_all": "§cすべてのフレンドを削除してもよろしいですか？確認するには §8/§c{command} confirm §cと入力してください"
         },
         "usage": "§cシステム §8§l» §r§c§8/§c{label} §8<§cadd§8|§caceitar§8|§crecusar§8|§cremover§8|§clistar§8|§cnick§8> を使用してください"
@@ -2334,7 +2330,6 @@
             "closed": "§cこのパーティは閉鎖されています...",
             "error": "§cパーティ参加エラー...",
             "full": "§cパーティが満員です...",
-            "locked": "§cこのパーティはロックされています...",
             "not_found": "§cパーティが見つかりません...",
             "success": "§7パーティに参加しました！",
             "usage": "§c§8/§c{label} join §8<§cコード§8|§cプレイヤー§8> を使用してください"
@@ -2350,7 +2345,6 @@
         },
         "leader": {
             "_prefix": "",
-            "changed": "§dパーティ §8§l» §r§d{old_leader} §7がサーバーを離れました。新しいリーダーは §d{new_leader}§7 です！",
             "expired": "§dパーティ §8§l» §r§d{old_leader} §7が時間内に戻りませんでした。新しいリーダーは §d{new_leader}§7 です！"
         },
         "leave": {
@@ -2362,7 +2356,6 @@
         "not_leader": "§cリーダーのみ実行できます...",
         "quit": {
             "_prefix": "",
-            "notify": "§dパーティ §8§l» §r§d{player} §7がサーバーを離れてパーティを退出しました...",
             "leader_offline": "§dパーティ §8§l» §r§d{player} §7がサーバーを離れました。§d3分 §7以内に戻らないとリーダーを失います。",
             "leader_rejoined": "§dパーティ §8§l» §r§d{player} §7がサーバーに戻り、リーダーを取り戻しました！",
             "member_offline": "§dParty §8§l» §r§d{player} §7がサーバーから退出しました... §d3分以内§7に戻らないとパーティーから除外されます...",
@@ -2484,14 +2477,14 @@
         "_prefix": "§cシステム §8§l» §r",
         "disable": "§7設定を正常に無効にしました！",
         "enable": "§7設定を正常に有効にしました！",
-        "global_only": "§c設定 §e{pref} §cは全体共通のみであり、ミニゲームごとには設定できません！",
+        "global_only": "§c設定 {pref}は全体共通のみであり、ミニゲームごとには設定できません！",
         "invalid_bool": "§e{pref} §cの値が無効です！ §aon §cまたは §coff §cを使用してください",
         "invalid_minigame": "§c無効なミニゲームです！ ミニゲーム一覧§8:§7 {minigames}",
         "invalid_mode": "§e{pref} §cのモードが無効です！ モード§8: §aall§8, §bfriends§8, §dpartner§8, §eparty§8, §6clan§8, §coff",
         "invalid_scoreboard_side": "§e{pref} §cの位置が無効です！ §aright§c, §bleft §cまたは §einline §cを使用してください",
         "minigame_unset": "§b{minigame} §7の設定 §e{pref} §7は全体設定に従うようになりました！",
         "minigame_usage": "§c§8/§c{label} mg §8<§cミニゲーム§8> <§c設定§8> [§cモード§8|§creset§8] を使用してください{n}§cシステム §8§l» §r§cミニゲーム§8:§7 {minigames}{n}§cシステム §8§l» §r§c設定§8:§7 {prefs}",
-        "not_allowed_minigame": "§c設定 §e{pref} §cは §b{minigame} §cでは利用できません！ 対象ミニゲーム§8:§7 {minigames}",
+        "not_allowed_minigame": "§c設定 {pref}は {minigame}では利用できません！ 対象ミニゲーム§8:§7 {minigames}",
         "onlyvip": "§cVIP §b§l§oAstral §r§c以上のプレイヤーのみこの設定を変更できます... §o https://loja.iakunamc.com で購入",
         "reset": "§7全ての設定をデフォルトにリセットしました！",
         "reset_minigame": "§b{minigame} §7のすべてのカスタム設定を全体設定にリセットしました！",
@@ -2603,8 +2596,8 @@
         "sent": "§7§c{reason} §7の理由で §c{target} §7を正常に報告しました！",
         "usage": "§c使用法: §8/§c{label} §8<§cプレイヤー§8> <§c理由§8|§c#1-#14§8> §7(例: hack, flood, team または #5)",
         "reward": {
-            "online": "§7ありがとうございます！ 報告したプレイヤー §c{player} §7が処罰されました。 §e+{amount} Akunas §7と §b+{xp} XP §7を受け取りました！",
-            "mail": "§7§c{player} §7に対する報告により処罰が確定しました！ §e+{amount} Akunas §7と §b+{xp} XP §7を受け取りました"
+            "online": "§7ありがとうございます！ 報告したプレイヤー §c{player} §7が処罰されました。 §c+{amount} Akunas §7と §9+{xp} XP §7を受け取りました！",
+            "mail": "§7§c{player} §7に対する報告により処罰が確定しました！ §c+{amount} Akunas §7と §9+{xp} XP §7を受け取りました"
         },
         "invalid_reason": "§c無効な理由です！通報はサーバールール (§8#1§c-§8#14 §cまたは §8hack§c, §8flood§c, §8team §cなどのキーワード) に一致する必要があります - §8/§crules §cで確認してください"
     },
@@ -2772,7 +2765,6 @@
     },
     "warn": {
         "_prefix": "§cシステム §8§l» §r",
-        "active_warning": "§c{count} 件のアクティブな警告があります... §8/§cwarns §cで確認してください...",
         "received": "§7§c{reason} §7により §c{time} §7の警告を受けました{n}§cシステム §8§l» §r§c罰を避けるために §8/§cルール §cを読んでください..."
     },
     "wings": {
@@ -2790,7 +2782,7 @@
         "history": {
             "empty": "§c過去60日間の XP 履歴が見つかりませんでした...",
             "header": "§cXP §8§l» §r§c{player} §7の XP 履歴 §8(§f{page}§8/§f{max}§8)",
-            "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
+            "entry": "§8- §9+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
                 "bedwars": "BedWars 試合 / キル",
                 "skywars": "SkyWars 試合 / キル",
@@ -3460,11 +3452,7 @@
             "success": "§bEmail §8§l» §r§7メールアドレスのリンクを解除しました！",
             "confirm": "§bEmail §8§l» §r§cメール連携を解除してもよろしいですか？確認するには §8/§c{label} {action} confirm §cと入力してください"
         },
-        "2fa": {
-            "no_email": "§bEmail §8§l» §r§c最初にメールアドレスをリンクしてください...",
-            "disabled": "§bEmail §8§l» §r§7メール2FAが無効になりました",
-            "enabled": "§bEmail §8§l» §r§7メール2FAが §b{email} §7に対して有効になりました！"
-        }
+        "2fa": []
     },
     "maze": {
         "_prefix": "§5Maze §8§l» §r",
@@ -3765,10 +3753,7 @@
             "diamond": "§bダイヤモンド",
             "emerald": "§aエメラルド",
             "golden_apple": "§6金のリンゴ",
-            "nether_star": "§eネザースター",
-            "ender_eye": "§dエンダーアイ",
             "gold_ingot": "§e金インゴット",
-            "ender_pearl": "§3エンダーパール",
             "blaze_powder": "§cブレイズパウダー",
             "compass": "§7コンパス",
             "diamond_sword": "§bダイヤの剣",
@@ -3800,7 +3785,6 @@
             "must_leave_game": "§c他のプレイヤーを観戦する前に現在の試合から退出してください...",
             "disallowed_mode": "§cPlot または Survival では観戦モードを使用できません...",
             "target_not_playing": "§cこのプレイヤーは現在どのミニゲームもプレイしていません...",
-            "target_offline": "§cプレイヤー §f{player} §cが見つからないか、オフラインです...",
             "privacy": "§c{player} §cは現在の設定で観戦を許可していません...",
             "not_spectating": "§c現在誰も観戦していません..."
         },
@@ -3857,8 +3841,8 @@
     },
     "booster": {
         "_prefix": "§dBooster §8§l» §r",
-        "activated": "§aDiscordブーストありがとうございます！ §dBooster§7称号、§e+{xp}% XP§7、§e/daily +25%§7を解放しました！",
-        "monthly_claimed": "§a月間報酬を受け取りました: §e+{amount} Akunas§a！ §8(§7次回まで {time}§8)",
+        "activated": "§aDiscordブーストありがとうございます！ §dBooster§7称号、§9+{xp}% XP§7、§e/daily +25%§7を解放しました！",
+        "monthly_claimed": "§a月間報酬を受け取りました: §c+{amount} Akunas§a！ §8(§7次回まで {time}§8)",
         "expired": "§7Discordブーストが終了したため、Booster称号と特典が解除されました。"
     },
     "enchant": {
@@ -3873,8 +3857,8 @@
             "title": "§6Survival §8§l» §r§dエンチャント",
             "applied": "§a付与済み",
             "incompatible": "§cこのツールには非対応",
-            "cost": "§7費用§8: §e{cost} Akunas",
-            "cost_with_tax": "{n}§7税込§8: §e{total} Akunas",
+            "cost": "§7費用§8: §c{cost} Akunas",
+            "cost_with_tax": "{n}§7税込§8: §c{total} Akunas",
             "click_to_apply": "{n}{n}§eクリックして付与！",
             "entry": "{color}§l{name} {level}§r{n}§7{desc}{n}{n}{status}"
         },
@@ -4702,8 +4686,8 @@
     },
     "akuna": {
         "_prefix": "§cAkuna §8§l» §r",
-        "cooldown": "§c落ち着いてください！もう一度質問するには §f{wait}s §cお待ちください。ヒント: §8/§cakunas§c、§8/§cperfil §cまたは §8/§ctop §cで直接確認できます！",
-        "quota": "§c5分あたりの質問上限（§f{limit}§c回）に達しました（§f{wait}s §cお待ちください）。待たずに残高や統計、ランキングを見るには §8/§cakunas§c、§8/§cperfil §c、§8/§ctop §cを使ってください！"
+        "cooldown": "§c落ち着いてください！もう一度質問するには {wait}s §cお待ちください。ヒント: §8/§cakunas§c、§8/§cperfil §cまたは §8/§ctop §cで直接確認できます！",
+        "quota": "§c5分あたりの質問上限（{limit}回）に達しました（{wait}s §cお待ちください）。待たずに残高や統計、ランキングを見るには §8/§cakunas§c、§8/§cperfil §c、§8/§ctop §cを使ってください！"
     },
     "event": {
         "_prefix": "§bEvent §8§l» §r",
@@ -4717,7 +4701,7 @@
         "left": "§7You left the event.",
         "kicked": "§cYou were removed from the event by the staff.",
         "started": "§aThe event §f{event} §ahas started!",
-        "cancelled": "§cThe event §f{event} §cwas cancelled by the staff.",
+        "cancelled": "§cThe event {event}was cancelled by the staff.",
         "join_reminder": "§7The event §f{event} §7is open! Use §8/§bevento entrar§7.",
         "minigame": {
             "blocked": "§cMinigames are locked during the event §f{event}§c! Use §8/§bevento entrar§c."
@@ -4728,7 +4712,7 @@
         "spectate": {
             "disabled": "§cSpectator mode is disabled for this event.",
             "already_playing": "§cYou are playing in the event! Use §8/§bevento sair §cbefore spectating.",
-            "target_not_found": "§cPlayer §f{player} §cwas not found alive in the event.",
+            "target_not_found": "§cPlayer {player}was not found alive in the event.",
             "unavailable": "§cEvent location is unavailable to spectate right now.",
             "started": "§aSpectating event §f{event}§a! Use §8/§bevento sair §ato return to the lobby.",
             "left": "§7You stopped spectating the event."
@@ -4743,7 +4727,7 @@
             "enabled": "§aPvP is now §lENABLED§r§a! Good luck!",
             "not_started": "§cPvP is only enabled after the event starts.",
             "disabled": "§cPvP is disabled in this event.",
-            "wait": "§cPvP enabled in §f{time}§c!",
+            "wait": "§cPvP enabled in {time}!",
             "countdown_tip": "§bEvent §8| §ePvP in §f{time}s",
             "wrong_target": "§cYou can only attack your assigned target(s)!",
             "same_team": "§cYou cannot attack a teammate."

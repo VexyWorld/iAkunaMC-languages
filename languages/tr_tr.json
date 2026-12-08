@@ -424,8 +424,7 @@
             "success": "§9Plot §8§l» §r§9{player} §7artık plotunun yardımcısı",
             "everyone": {
                 "success": "§9Plot §8§l» §r§7Tüm oyuncular artık plotunun yardımcısı!"
-            },
-            "offline": "§cSistem §8§l» §r§cOyuncu çevrimdışı"
+            }
         },
         "removehelper": {
             "desc": "§7Plotundan bir yardımcıyı çıkarır",
@@ -620,7 +619,7 @@
             "neighbor_unclaimed": "§cBu yöndeki komşu arsanın sahibi yok...",
             "different_owner": "§cBirleştirmek için her iki arsanın da sahibi olmalısınız...",
             "already_merged": "§cBu arsalar zaten birleştirilmiş...",
-            "max_merged": "§cEn fazla §f{max} §carsa birleştirebilirsiniz...",
+            "max_merged": "§cEn fazla {max}arsa birleştirebilirsiniz...",
             "clearing": "§cArsalardan biri şu anda temizleniyor...",
             "failed": "§cArsalar birleştirilemedi...",
             "success": "§aArsalar başarıyla birleştirildi! §7Gruptaki toplam§8: §f{count} §7arsa."
@@ -634,14 +633,14 @@
             "success": "§aArsalar ayrıldı! §7Orijinal yollar ve sınırlar geri yükleniyor..."
         },
         "worldedit": {
-            "selection_too_large": "§cSeçim çok büyük (§f{volume}§c blok). Plot limiti§8: §f{max} §cblok.",
+            "selection_too_large": "§cSeçim çok büyük ({volume} blok). Plot limiti§8: {max}blok.",
             "blocked_block": "§cBu blok Plot WorldEdit içinde yasaktır...",
             "active_task": "§cÖnceki WorldEdit işleminizin bitmesini bekleyin...",
             "cooldown": "§cWorldEdit kullanmadan önce birkaç saniye bekleyin...",
-            "max_blocks": "§cİşlem başına maksimum §f{max} §cblok limiti aşıldı...",
+            "max_blocks": "§cİşlem başına maksimum {max}blok limiti aşıldı...",
             "outside_plot": "§cSeçiminizdeki hiçbir blok kendi arsanızın içinde değil...",
-            "expand_limit": "§cGenişletme Plot içindeki §f{max} §cblok limitini aşıyor...",
-            "sphere_limit": "§cPlot içinde maksimum küre yarıçapı §f{max}§c...",
+            "expand_limit": "§cGenişletme Plot içindeki {max}blok limitini aşıyor...",
+            "sphere_limit": "§cPlot içinde maksimum küre yarıçapı {max}...",
             "cylinder_limit": "§cPlot silindir limitleri§8: §fmaks. yarıçap {radius}, maks. yükseklik {height}§c...",
             "pyramid_limit": "§cPlot piramit limitleri§8: §fmaks. taban {base}, maks. yükseklik {height}§c...",
             "box_limit": "§cPlot kutu limitleri§8: §feksen başına maks. {axis} ve toplam {max} blok§c..."
@@ -1391,7 +1390,7 @@
             "usage": "§cKullanım: §8/§c{label} join §8<§cmod§8>"
         },
         "modes_list": "§7Mevcut modlar§8: §f{modes}",
-        "invalid_mode": "§c§f{mode} §cmodu mevcut değil!",
+        "invalid_mode": "§c{mode}modu mevcut değil!",
         "world_unavailable": "§c{mode} §cmodu haritası şu anda kullanılamıyor...",
         "joined": "§7{mode} §7moduna katıldın!",
         "joined_team": "§7{mode} §7moduna {team} §7takımında katıldın!",
@@ -1430,8 +1429,7 @@
         "error": {
             "_prefix": "§eAuth §8§l» §r",
             "account": {
-                "_prefix": "",
-                "limit": "§eAuth §8§l» §r§cKayıtlı hesap sınırına ulaştın..."
+                "_prefix": ""
             },
             "already": {
                 "haspassword": "§cZaten bir şifren var. Değiştirmek için §8/§cchangepassword kullan...",
@@ -1498,8 +1496,7 @@
             },
             "autologin": "§7Otomatik giriş yaptın!",
             "chp": "§7Şifren başarıyla değiştirildi!",
-            "login": "§7Giriş başarılı!",
-            "register": "§7Başarıyla kaydoldun! §cKaydolarak §8/§crules kurallarımızı kabul etmiş olursun..."
+            "login": "§7Giriş başarılı!"
         }
     },
     "automsg": {
@@ -1593,7 +1590,7 @@
         },
         "invalid_type": "§cGeçersiz bahis türü... Mevcut türleri görmek için §8/§cbet kullan",
         "lower": {
-            "invalid": "§c§a1 §cile §a{max} arasında bir sayı seç",
+            "invalid": "§c§a1 §cile {max} arasında bir sayı seç",
             "lose": "§7Sayı §a{result} §7daha yüksek veya eşit, kaybettin!",
             "win": "§7Sayı §a{result} §7daha düşük! §c{amount} Akuna kazandın!"
         },
@@ -1703,32 +1700,31 @@
         "error": {
             "already_sent": "§cZaten gönderilmiş bekleyen bir meydan okuman var...",
             "challenger_busy": "§cZaten bir maçta veya aktif bir meydan okumadasın...",
-            "challenger_offline": "§cMeydan okuyan §7{player} §cçevrimdışı oldu...",
+            "challenger_offline": "§cMeydan okuyan {player}çevrimdışı oldu...",
             "invalid_bet": "§cGeçersiz bahis miktarı...",
-            "invalid_mode": "§cGeçersiz mod §7{mode}§c! Modlar§8: §7duels§8, §7thebridge§8, §7bedwars§8, §7skywars...",
-            "invalid_rounds": "§cTur sayısı §7{min} §cile §7{max} §carasında olmalı...",
-            "invalid_submode": "§c{mode} için geçersiz veya uyumsuz alt mod §7{submode}§c...",
-            "max_team_size": "§cİzin verilen maksimum takım boyutu§8: §7{max}v{max}§c...",
-            "member_busy": "§cOyuncu §7{player} §czaten bir maçta veya meydan okumada...",
+            "invalid_mode": "§cGeçersiz mod §7{mode}§c! Modlar§8: {modes}",
+            "invalid_rounds": "§cTur sayısı {min}ile {max}arasında olmalı...",
+            "invalid_submode": "§c{mode} için geçersiz veya uyumsuz alt mod {submode}...",
+            "max_team_size": "§cİzin verilen maksimum takım boyutu§8: {max}v{max}§c...",
+            "member_busy": "§cOyuncu {player}zaten bir maçta veya meydan okumada...",
             "member_offline": "§cMeydan okuma başlamadan önce bir parti üyesi çevrimdışı oldu...",
             "no_arena_available": "§cŞu anda bu modu başlatmak için uygun arena yok...",
             "no_pending": "§cBekleyen bir meydan okuman yok...",
-            "no_pending_from": "§c§7{player} §cadlı oyuncudan bekleyen bir meydan okuman yok...",
+            "no_pending_from": "§c{player}adlı oyuncudan bekleyen bir meydan okuman yok...",
             "no_sent_invite": "§cBekleyen gönderilmiş bir meydan okuman yok...",
-            "not_enough_akunas": "§cBu bahis için §7{bet} Akunas §cgerekiyor...",
+            "not_enough_akunas": "§cBu bahis için {bet} Akunas §cgerekiyor...",
             "not_in_challenge": "§cAktif bir meydan okumada değilsin...",
-            "player_offline": "§cOyuncu §7{player} §cçevrimiçi değil...",
             "same_party": "§cAynı partideki birine meydan okuyamazsın...",
             "self": "§cKendine meydan okuyamazsın...",
-            "target_busy": "§cOyuncu §7{player} §czaten bir maçta veya meydan okumada...",
-            "target_has_pending": "§cOyuncu §7{player} §czaten bekleyen bir meydan okumaya sahip...",
-            "target_not_enough_akunas": "§cOyuncu §7{player} §cbahis için §7{bet} Akunas §csahibi değil...",
-            "target_not_party_leader": "§cYalnızca §7{player} §cpartisindeki lider meydan okuma alabilir...",
-            "team_size_mismatch": "§cPartiler aynı oyuncu sayısına sahip olmalı §8(§7{yours} vs {theirs}§8)§c..."
+            "target_busy": "§cOyuncu {player}zaten bir maçta veya meydan okumada...",
+            "target_has_pending": "§cOyuncu {player}zaten bekleyen bir meydan okumaya sahip...",
+            "target_not_enough_akunas": "§cOyuncu {player}bahis için {bet} Akunas §csahibi değil...",
+            "target_not_party_leader": "§cYalnızca {player}partisindeki lider meydan okuma alabilir...",
+            "team_size_mismatch": "§cPartiler aynı oyuncu sayısına sahip olmalı §8({yours} vs {theirs}§8)§c..."
         },
         "expired": "§7§c{player} §7ile olan meydan okumanın süresi doldu...",
         "finished_tie": "§7Meydan okuma berabere bitti! Son skor §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)§7... Bahis §cAkunas §7iade edildi!",
-        "finished_win": "§a§f{winner} §azaferi! Son skor§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7Ödül§8: §e{pot} Akunas§7!",
+        "finished_win": "§a§f{winner} §azaferi! Son skor§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7Ödül§8: §c{pot} Akunas§7!",
         "menu": {
             "_prefix": "",
             "back": "§c« Geri",
@@ -1746,7 +1742,7 @@
         "round_finished": "§7Tur §e{round}§8/§e{total} §7bitti! Skor§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7Sonraki tur §8(§e{next}§8/§e{total}§8) §e{delay}s §7içinde!",
         "round_starting": "§7{mode} §7modunda tur §e{round}§8/§e{total} §7başlıyor §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)!",
         "sent": "§7§c{player} §7adlı oyuncuya {mode} §8(§f{format}§8) §7modunda §e{rounds} tur §8(§6{bet}§8) §7için meydan okuma gönderildi!",
-        "status": "§7Mevcut tur§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7Bahis§8: §6{bet} Akunas",
+        "status": "§7Mevcut tur§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7Bahis§8: §c{bet} Akunas",
         "usage": "§cKullanım: §8/§c{label} §8<§coyuncu§8> [§cduels§8|§cthebridge§8|§cbedwars§8|§cskywars§8] [§caltmod§8] [§ctur 1-10§8] [§cbahis§8] §7veya §8/§c{label} §8<§caccept§8|§cdeny§8|§ccancel§8|§cstatus§8>",
         "won_wo": "§cHükmen §8(§cW.O.§8)§c! §7Oyuncu §c{quitter} §7maçtan ayrıldı... §a{winner} §7kazandı ve §e{pot} Akunas §7aldı!",
         "loading_arena": "§7Arena yükleniyor, lütfen biraz bekleyin..."
@@ -1789,7 +1785,7 @@
         "delete": {
             "error": "§cKlan silinirken hata!",
             "success": "§7Klan başarıyla silindi!",
-            "confirm": "§6{clan} §cklanını silmek istediğine emin misin? Onaylamak için §8/§c{label} delete confirm §cyaz"
+            "confirm": "{clan}klanını silmek istediğine emin misin? Onaylamak için §8/§c{label} delete confirm §cyaz"
         },
         "demote": {
             "broadcast": "§e{player} §7üye konumuna düşürüldü!",
@@ -1851,7 +1847,7 @@
             "error": "§cKlandan ayrılırken hata...",
             "owner": "§cKurucu klandan ayrılamaz...",
             "success": "§7Klandan başarıyla ayrıldın!",
-            "confirm": "§6{clan} §cklanından ayrılmak istediğine emin misin? Onaylamak için §8/§c{label} leave confirm §cyaz"
+            "confirm": "{clan}klanından ayrılmak istediğine emin misin? Onaylamak için §8/§c{label} leave confirm §cyaz"
         },
         "level_up": "§7Klan seviye §e{newLevel}§7 atladı!",
         "not_found": "§cBu klan mevcut değil...",
@@ -2004,8 +2000,8 @@
                 "request"
             ],
             "_prefix": "§cSystem §8§l» §r",
-            "already": "§c§b{target} §cile zaten arkadaşsın...",
-            "expired": "§c§b{sender} §cadlı oyuncunun arkadaşlık isteğinin süresi doldu...",
+            "already": "§c{target}ile zaten arkadaşsın...",
+            "expired": "§c{sender}adlı oyuncunun arkadaşlık isteğinin süresi doldu...",
             "limit": "§cArkadaş sınırına ({max}) ulaştın!",
             "pending": "§cBu oyuncunun zaten bekleyen bir arkadaşlık isteği var...",
             "request": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §bArkadaşlık İsteği §8===-=-=-{n}§cSystem §8§l» §r§b{sender} §7sana bir arkadaşlık isteği gönderdi...{n}§cSystem §8§l» §r§7Kabul etmek için §a/friend aceitar §7veya reddetmek için §c/friend recusar §7kullan",
@@ -2047,7 +2043,7 @@
             "notify": "§b{friend} §7seni arkadaş listesinden çıkardı...",
             "success": "§7§b{friend} §7adlı oyuncuyu arkadaş listenden çıkardın...",
             "usage": "§cKullanım: §8/§c{label} remover §8<§coyuncu§8|§c*§8>",
-            "confirm": "§b{friend} §ckişisini arkadaşlarından çıkarmak istediğine emin misin? Onaylamak için §8/§c{command} confirm §cyaz",
+            "confirm": "{friend}kişisini arkadaşlarından çıkarmak istediğine emin misin? Onaylamak için §8/§c{command} confirm §cyaz",
             "confirm_all": "§cTÜM arkadaşlarını çıkarmak istediğine emin misin? Onaylamak için §8/§c{command} confirm §cyaz"
         },
         "usage": "§cSystem §8§l» §r§cKullanım: §8/§c{label} §8<§cadd§8|§caceitar§8|§crecusar§8|§cremover§8|§clistar§8|§cnick§8>"
@@ -2334,7 +2330,6 @@
             "closed": "§cBu parti kapalı...",
             "error": "§cPartiye katılırken hata...",
             "full": "§cParti dolu...",
-            "locked": "§cBu parti kilitli...",
             "not_found": "§cParty bulunamadı...",
             "success": "§7Partiye katıldın!",
             "usage": "§cKullanım: §8/§c{label} join §8<§ckod§8|§coyuncu§8>"
@@ -2350,7 +2345,6 @@
         },
         "leader": {
             "_prefix": "",
-            "changed": "§dParty §8§l» §r§d{old_leader} §7sunucudan ayrıldı, yeni lider §d{new_leader}§7!",
             "expired": "§dParty §8§l» §r§d{old_leader} §7zamanında dönmedi. Yeni lider §d{new_leader}§7!"
         },
         "leave": {
@@ -2362,7 +2356,6 @@
         "not_leader": "§cYalnızca lider bunu yapabilir...",
         "quit": {
             "_prefix": "",
-            "notify": "§dParty §8§l» §r§d{player} §7sunucudan ayrıldı ve partiden çıktı...",
             "leader_offline": "§dParty §8§l» §r§d{player} §7sunucudan ayrıldı. Liderliği kaybetmemesi için §d3 dakika §7içinde dönmeli.",
             "leader_rejoined": "§dParty §8§l» §r§d{player} §7sunucuya döndü ve liderliği geri aldı!",
             "member_offline": "§dParty §8§l» §r§d{player} §7sunucudan ayrıldı... Geri dönmek için §d3 dakikası §7var, yoksa partiden çıkarılacak...",
@@ -2484,14 +2477,14 @@
         "_prefix": "§cSistem §8§l» §r",
         "disable": "§7Tercih başarıyla devre dışı bırakıldı!",
         "enable": "§7Tercih başarıyla etkinleştirildi!",
-        "global_only": "§c§e{pref} §ctercihi yalnızca geneldir ve mini oyuna göre ayarlanamaz!",
+        "global_only": "§c{pref}tercihi yalnızca geneldir ve mini oyuna göre ayarlanamaz!",
         "invalid_bool": "§c§e{pref} §ciçin geçersiz değer! §aon §cveya §coff §ckullan",
         "invalid_minigame": "§cGeçersiz mini oyun! Mini oyunlar§8:§7 {minigames}",
         "invalid_mode": "§c§e{pref} §ciçin geçersiz mod! Modlar§8: §aall§8, §bfriends§8, §dpartner§8, §eparty§8, §6clan§8, §coff",
         "invalid_scoreboard_side": "§c§e{pref} §ciçin geçersiz konum! §aright§c, §bleft §cveya §einline §ckullan",
         "minigame_unset": "§7§b{minigame} §7içindeki §e{pref} §7tercihi artık Genel varsayılanı takip ediyor!",
         "minigame_usage": "§cKullanım: §8/§c{label} mg §8<§cminigame§8> <§cpref§8> [§cmod§8|§creset§8]{n}§cSystem §8§l» §r§cMini oyunlar§8:§7 {minigames}{n}§cSystem §8§l» §r§cTercihler§8:§7 {prefs}",
-        "not_allowed_minigame": "§c§e{pref} §ctercihi §b{minigame} §ciçinde mevcut değil! İzin verilen mini oyunlar§8:§7 {minigames}",
+        "not_allowed_minigame": "§c{pref}tercihi {minigame}içinde mevcut değil! İzin verilen mini oyunlar§8:§7 {minigames}",
         "onlyvip": "§cYalnızca §b§l§oAstral §r§cvip rütbeli veya üzeri oyuncular bu tercihi değiştirebilir... §oHemen al: https://loja.iakunamc.com",
         "reset": "§7Tüm tercihler varsayılana sıfırlandı!",
         "reset_minigame": "§7§b{minigame} §7için tüm özel tercihler Genele sıfırlandı!",
@@ -2603,8 +2596,8 @@
         "sent": "§7§c{target}§7 adlı oyuncuyu §c{reason}§7 nedeniyle başarıyla bildirdin!",
         "usage": "§cKullanım: §8/§c{label} §8<§coyuncu§8> <§csebep§8|§c#1-#14§8> §7(örn: hack, küfür, team, flood veya #5)",
         "reward": {
-            "online": "§7Teşekkürler! Bildirdiğin §c{player} §7adlı oyuncu cezalandırıldı. §e+{amount} Akunas §7ve §b+{xp} XP §7kazandın!",
-            "mail": "§c{player} §7hakkındaki bildirimin ceza ile sonuçlandı! §e+{amount} Akunas §7ve §b+{xp} XP §7kazandın"
+            "online": "§7Teşekkürler! Bildirdiğin §c{player} §7adlı oyuncu cezalandırıldı. §c+{amount} Akunas §7ve §9+{xp} XP §7kazandın!",
+            "mail": "§c{player} §7hakkındaki bildirimin ceza ile sonuçlandı! §c+{amount} Akunas §7ve §9+{xp} XP §7kazandın"
         },
         "invalid_reason": "§cGeçersiz sebep! Rapor bir sunucu kuralına uymalıdır (§8#1 §c- §8#14 §cveya §8hack§c, §8flood§c, §8team §cgibi anahtar kelimeler) - Kurallar için §8/§crules §ckullanın"
     },
@@ -2772,7 +2765,6 @@
     },
     "warn": {
         "_prefix": "§cSistem §8§l» §r",
-        "active_warning": "§c{count} aktif uyarın var... Görüntülemek için §8/§cwarns kullan...",
         "received": "§7§c{time} §7süreyle §c{reason} nedeniyle uyarıldın{n}§cSistem §8§l» §r§cCezalardan kaçınmak için §8/§crules kurallarımızı okumayı unutma..."
     },
     "wings": {
@@ -2790,7 +2782,7 @@
         "history": {
             "empty": "§cSon 60 günde hiçbir XP kaydı bulunamadı...",
             "header": "§cXP §8§l» §r§c{player} §7XP Geçmişi §8(§f{page}§8/§f{max}§8)",
-            "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
+            "entry": "§8- §9+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
                 "bedwars": "BedWars maçı / öldürme",
                 "skywars": "SkyWars maçı / öldürme",
@@ -3460,11 +3452,7 @@
             "success": "§bEmail §8§l» §r§7E-posta bağlantısı başarıyla kaldırıldı!",
             "confirm": "§bEmail §8§l» §r§cE-posta bağlantısını kaldırmak istediğine emin misin? Onaylamak için §8/§c{label} {action} confirm §cyaz"
         },
-        "2fa": {
-            "no_email": "§bEmail §8§l» §r§cÖnce bir e-posta bağlamalısınız...",
-            "disabled": "§bEmail §8§l» §r§7E-posta 2FA başarıyla devre dışı bırakıldı",
-            "enabled": "§bEmail §8§l» §r§7E-posta 2FA §b{email} §7için etkinleştirildi!"
-        }
+        "2fa": []
     },
     "maze": {
         "_prefix": "§5Maze §8§l» §r",
@@ -3765,10 +3753,7 @@
             "diamond": "§bElmas",
             "emerald": "§aZümrüt",
             "golden_apple": "§6Altın Elma",
-            "nether_star": "§eNether Yıldızı",
-            "ender_eye": "§dEnder Gözü",
             "gold_ingot": "§eAltın Külçesi",
-            "ender_pearl": "§3Ender İncisi",
             "blaze_powder": "§cBlaze Tozu",
             "compass": "§7Pusula",
             "diamond_sword": "§bElmas Kılıç",
@@ -3800,7 +3785,6 @@
             "must_leave_game": "§cBaşka bir oyuncuyu izlemeden önce mevcut maçından çık...",
             "disallowed_mode": "§cPlot veya Survival modunda izleyici moduna izin verilmez...",
             "target_not_playing": "§cBu oyuncu şu anda herhangi bir mini oyunda değil...",
-            "target_offline": "§cOyuncu §f{player} §cbulunamadı veya çevrimdışı...",
             "privacy": "§c{player} §cmevcut tercihleriyle izleyicilere izin vermiyor...",
             "not_spectating": "§cŞu anda kimseyi izlemiyorsun..."
         },
@@ -3857,8 +3841,8 @@
     },
     "booster": {
         "_prefix": "§dBooster §8§l» §r",
-        "activated": "§aDiscord'u desteklediğin için teşekkürler! §dBooster §7unvanı, §e+{xp}% XP §7ve §e/daily +25% §7kazandın!",
-        "monthly_claimed": "§aAylık ödül alındı: §e+{amount} Akunas§a! §8(§7Sonraki: {time}§8)",
+        "activated": "§aDiscord'u desteklediğin için teşekkürler! §dBooster §7unvanı, §9+{xp}% XP §7ve §e/daily +25% §7kazandın!",
+        "monthly_claimed": "§aAylık ödül alındı: §c+{amount} Akunas§a! §8(§7Sonraki: {time}§8)",
         "expired": "§7Discord boost'un sona erdi, Booster unvanı ve bonusları kaldırıldı."
     },
     "enchant": {
@@ -3873,8 +3857,8 @@
             "title": "§6Survival §8§l» §r§dBüyü",
             "applied": "§aBu alette zaten var",
             "incompatible": "§cBu alet türüyle uyumsuz",
-            "cost": "§7Maliyet§8: §e{cost} Akunas",
-            "cost_with_tax": "{n}§7Vergi dahil§8: §e{total} Akunas",
+            "cost": "§7Maliyet§8: §c{cost} Akunas",
+            "cost_with_tax": "{n}§7Vergi dahil§8: §c{total} Akunas",
             "click_to_apply": "{n}{n}§eEklemek için tıkla!",
             "entry": "{color}§l{name} {level}§r{n}§7{desc}{n}{n}{status}"
         },
@@ -4702,8 +4686,8 @@
     },
     "akuna": {
         "_prefix": "§cAkuna §8§l» §r",
-        "cooldown": "§cYavaş ol! Tekrar sormak için §f{wait}s §cbekle. İpucu: doğrudan bakmak için §8/§cakunas§c, §8/§cperfil §cveya §8/§ctop §ckullan!",
-        "quota": "§c5 dakikada §f{limit} §csoru sınırına ulaştın (§f{wait}s §cbekle). Beklemeden bakiye, istatistik veya sıralama görmek için §8/§cakunas§c, §8/§cperfil §cve §8/§ctop §ckullan!"
+        "cooldown": "§cYavaş ol! Tekrar sormak için {wait}s §cbekle. İpucu: doğrudan bakmak için §8/§cakunas§c, §8/§cperfil §cveya §8/§ctop §ckullan!",
+        "quota": "§c5 dakikada {limit}soru sınırına ulaştın ({wait}s §cbekle). Beklemeden bakiye, istatistik veya sıralama görmek için §8/§cakunas§c, §8/§cperfil §cve §8/§ctop §ckullan!"
     },
     "event": {
         "_prefix": "§bEvent §8§l» §r",
@@ -4717,7 +4701,7 @@
         "left": "§7You left the event.",
         "kicked": "§cYou were removed from the event by the staff.",
         "started": "§aThe event §f{event} §ahas started!",
-        "cancelled": "§cThe event §f{event} §cwas cancelled by the staff.",
+        "cancelled": "§cThe event {event}was cancelled by the staff.",
         "join_reminder": "§7The event §f{event} §7is open! Use §8/§bevento entrar§7.",
         "minigame": {
             "blocked": "§cMinigames are locked during the event §f{event}§c! Use §8/§bevento entrar§c."
@@ -4728,7 +4712,7 @@
         "spectate": {
             "disabled": "§cSpectator mode is disabled for this event.",
             "already_playing": "§cYou are playing in the event! Use §8/§bevento sair §cbefore spectating.",
-            "target_not_found": "§cPlayer §f{player} §cwas not found alive in the event.",
+            "target_not_found": "§cPlayer {player}was not found alive in the event.",
             "unavailable": "§cEvent location is unavailable to spectate right now.",
             "started": "§aSpectating event §f{event}§a! Use §8/§bevento sair §ato return to the lobby.",
             "left": "§7You stopped spectating the event."
@@ -4743,7 +4727,7 @@
             "enabled": "§aPvP is now §lENABLED§r§a! Good luck!",
             "not_started": "§cPvP is only enabled after the event starts.",
             "disabled": "§cPvP is disabled in this event.",
-            "wait": "§cPvP enabled in §f{time}§c!",
+            "wait": "§cPvP enabled in {time}!",
             "countdown_tip": "§bEvent §8| §ePvP in §f{time}s",
             "wrong_target": "§cYou can only attack your assigned target(s)!",
             "same_team": "§cYou cannot attack a teammate."

@@ -424,8 +424,7 @@
             "success": "§9Plot §8§l» §r§9{player} §7أصبح مساعدًا لقطعتك",
             "everyone": {
                 "success": "§9Plot §8§l» §r§7جميع اللاعبين الآن مساعدون لقطعتك!"
-            },
-            "offline": "§cالنظام §8§l» §r§cاللاعب غير متصل"
+            }
         },
         "removehelper": {
             "desc": "§7يزيل مساعدًا من قطعتك",
@@ -620,7 +619,7 @@
             "neighbor_unclaimed": "§cالأرض المجاورة في هذا الاتجاه غير مملوكة...",
             "different_owner": "§cيجب أن تمتلك كلا الأرضين لدمجهما...",
             "already_merged": "§cهذه الأراضي مدمجة بالفعل...",
-            "max_merged": "§cلقد وصلت إلى الحد الأقصى وهو §f{max} §cأراضي مدمجة...",
+            "max_merged": "§cلقد وصلت إلى الحد الأقصى وهو {max}أراضي مدمجة...",
             "clearing": "§cإحدى الأراضي قيد التنظيف حالياً...",
             "failed": "§cتعذر دمج الأراضي...",
             "success": "§aتم دمج الأراضي بنجاح! §7الإجمالي في المجموعة§8: §f{count} §7أرض."
@@ -634,14 +633,14 @@
             "success": "§aتم فصل الأراضي! §7جاري استعادة الطرق والحدود الأصلية..."
         },
         "worldedit": {
-            "selection_too_large": "§cالتحديد كبير جداً (§f{volume}§c بلوك). الحد في Plot§8: §f{max} §cبلوك.",
+            "selection_too_large": "§cالتحديد كبير جداً ({volume} بلوك). الحد في Plot§8: {max}بلوك.",
             "blocked_block": "§cهذا البلوك غير مسموح به في WorldEdit داخل Plot...",
             "active_task": "§cانتظر حتى تنتهي عملية WorldEdit السابقة...",
             "cooldown": "§cانتظر بضع ثوانٍ قبل استخدام WorldEdit مرة أخرى...",
-            "max_blocks": "§cتم تجاوز الحد الأقصى البالغ §f{max} §cبلوك لكل عملية...",
+            "max_blocks": "§cتم تجاوز الحد الأقصى البالغ {max}بلوك لكل عملية...",
             "outside_plot": "§cلا يوجد أي بلوك في التحديد داخل أرض يمكنك البناء فيها...",
-            "expand_limit": "§cالتوسيع يتجاوز حد §f{max} §cبلوك في Plot...",
-            "sphere_limit": "§cالحد الأقصى لنصف قطر الكرة في Plot هو §f{max}§c...",
+            "expand_limit": "§cالتوسيع يتجاوز حد {max}بلوك في Plot...",
+            "sphere_limit": "§cالحد الأقصى لنصف قطر الكرة في Plot هو {max}...",
             "cylinder_limit": "§cحدود الأسطوانة في Plot§8: §fأقصى نصف قطر {radius}، أقصى ارتفاع {height}§c...",
             "pyramid_limit": "§cحدود الهرم في Plot§8: §fأقصى قاعدة {base}، أقصى ارتفاع {height}§c...",
             "box_limit": "§cحدود الصندوق في Plot§8: §fأقصى {axis} لكل محور و {max} بلوك إجمالاً§c..."
@@ -1391,7 +1390,7 @@
             "usage": "§cاستخدم §8/§c{label} join §8<§cالوضع§8>"
         },
         "modes_list": "§7الأوضاع المتاحة§8: §f{modes}",
-        "invalid_mode": "§cالوضع §f{mode} §cغير موجود!",
+        "invalid_mode": "§cالوضع {mode}غير موجود!",
         "world_unavailable": "§cخريطة الوضع {mode} §cغير متاحة حالياً...",
         "joined": "§7انضممت إلى وضع {mode}§7!",
         "joined_team": "§7انضممت إلى وضع {mode} §7في فريق {team}§7!",
@@ -1430,8 +1429,7 @@
         "error": {
             "_prefix": "§eAuth §8§l» §r",
             "account": {
-                "_prefix": "",
-                "limit": "§eAuth §8§l» §r§cلقد وصلت إلى الحد الأقصى للحسابات المسجلة..."
+                "_prefix": ""
             },
             "already": {
                 "haspassword": "§cلديك كلمة مرور بالفعل. لتغييرها استخدم §8/§cchangepassword...",
@@ -1498,8 +1496,7 @@
             },
             "autologin": "§7تم تسجيل دخولك تلقائيًا!",
             "chp": "§7تم تغيير كلمة المرور بنجاح!",
-            "login": "§7تم تسجيل الدخول بنجاح!",
-            "register": "§7تم تسجيلك بنجاح! §cبتسجيلك فإنك توافق على §8/§crules قوانيننا..."
+            "login": "§7تم تسجيل الدخول بنجاح!"
         }
     },
     "automsg": {
@@ -1593,7 +1590,7 @@
         },
         "invalid_type": "§cنوع رهان غير صالح... استخدم §8/§cbet لرؤية الأنواع المتاحة",
         "lower": {
-            "invalid": "§cاختر رقمًا بين §a1 §cو §a{max}",
+            "invalid": "§cاختر رقمًا بين §a1 §cو {max}",
             "lose": "§7الرقم §a{result} §7أكبر أو يساوي، لقد خسرت!",
             "win": "§7الرقم §a{result} §7أصغر! ربحت §c{amount} أكونا§7!"
         },
@@ -1703,32 +1700,31 @@
         "error": {
             "already_sent": "§cلديك بالفعل تحدٍ معلق قمت بإرساله...",
             "challenger_busy": "§cأنت بالفعل في مباراة أو تحدٍ نشط...",
-            "challenger_offline": "§cالمتحدي §7{player} §cخرج من الخادم...",
+            "challenger_offline": "§cالمتحدي {player}خرج من الخادم...",
             "invalid_bet": "§cقيمة الرهان غير صالحة...",
-            "invalid_mode": "§cالوضع §7{mode} §cغير صالح! الأوضاع§8: §7duels§8, §7thebridge§8, §7bedwars§8, §7skywars...",
-            "invalid_rounds": "§cيجب أن يكون عدد الجولات بين §7{min} §cو §7{max}§c...",
-            "invalid_submode": "§cالوضع الفرعي §7{submode} §cغير صالح أو غير متوافق مع {mode}...",
-            "max_team_size": "§cالحد الأقصى المسموح به لحجم الفريق§8: §7{max}v{max}§c...",
-            "member_busy": "§cاللاعب §7{player} §cموجود بالفعل في مباراة أو تحدٍ...",
+            "invalid_mode": "§cالوضع §7{mode} §cغير صالح! الأوضاع§8: {modes}",
+            "invalid_rounds": "§cيجب أن يكون عدد الجولات بين {min}و {max}...",
+            "invalid_submode": "§cالوضع الفرعي {submode}غير صالح أو غير متوافق مع {mode}...",
+            "max_team_size": "§cالحد الأقصى المسموح به لحجم الفريق§8: {max}v{max}§c...",
+            "member_busy": "§cاللاعب {player}موجود بالفعل في مباراة أو تحدٍ...",
             "member_offline": "§cخرج أحد أعضاء المجموعة قبل بدء التحدي...",
             "no_arena_available": "§cلا توجد ساحة متاحة لبدء هذا الوضع الآن...",
             "no_pending": "§cليس لديك أي تحديات معلقة...",
-            "no_pending_from": "§cليس لديك تحدٍ معلق من §7{player}§c...",
+            "no_pending_from": "§cليس لديك تحدٍ معلق من {player}...",
             "no_sent_invite": "§cلم ترسل أي تحدٍ معلق...",
-            "not_enough_akunas": "§cتحتاج إلى §7{bet} Akunas §cلهذا الرهان...",
+            "not_enough_akunas": "§cتحتاج إلى {bet} Akunas §cلهذا الرهان...",
             "not_in_challenge": "§cأنت لست في تحدٍ نشط...",
-            "player_offline": "§cاللاعب §7{player} §cغير متصل...",
             "same_party": "§cلا يمكنك تحدي شخص في نفس المجموعة...",
             "self": "§cلا يمكنك تحدي نفسك...",
-            "target_busy": "§cاللاعب §7{player} §cموجود بالفعل في مباراة أو تحدٍ...",
-            "target_has_pending": "§cاللاعب §7{player} §cلديه بالفعل تحدٍ معلق...",
-            "target_not_enough_akunas": "§cاللاعب §7{player} §cلا يملك §7{bet} Akunas §cللرهان...",
-            "target_not_party_leader": "§cفقط قائد مجموعة §7{player} §cيمكنه تلقي التحديات...",
-            "team_size_mismatch": "§cيجب أن تحتوي المجموعات على نفس عدد اللاعبين §8(§7{yours} ضد {theirs}§8)§c..."
+            "target_busy": "§cاللاعب {player}موجود بالفعل في مباراة أو تحدٍ...",
+            "target_has_pending": "§cاللاعب {player}لديه بالفعل تحدٍ معلق...",
+            "target_not_enough_akunas": "§cاللاعب {player}لا يملك {bet} Akunas §cللرهان...",
+            "target_not_party_leader": "§cفقط قائد مجموعة {player}يمكنه تلقي التحديات...",
+            "team_size_mismatch": "§cيجب أن تحتوي المجموعات على نفس عدد اللاعبين §8({yours} ضد {theirs}§8)§c..."
         },
         "expired": "§7انتهت صلاحية التحدي مع §c{player}§7...",
         "finished_tie": "§7انتهى التحدي بالتعادل! النتيجة النهائية §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)§7... تمت إعادة §cAkunas §7المرصودة للرهان!",
-        "finished_win": "§aالفوز لـ §f{winner}§a! النتيجة النهائية§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7الجائزة§8: §e{pot} Akunas§7!",
+        "finished_win": "§aالفوز لـ §f{winner}§a! النتيجة النهائية§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7الجائزة§8: §c{pot} Akunas§7!",
         "menu": {
             "_prefix": "",
             "back": "§c« رجوع",
@@ -1746,7 +1742,7 @@
         "round_finished": "§7انتهت الجولة §e{round}§8/§e{total}§7! النتيجة§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7الجولة التالية §8(§e{next}§8/§e{total}§8) §7خلال §e{delay}s§7!",
         "round_starting": "§7بدء الجولة §e{round}§8/§e{total} §7في {mode} §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)!",
         "sent": "§7تم إرسال التحدي إلى §c{player} §7في {mode} §8(§f{format}§8) §7لمدة §e{rounds} جولة §8(§6{bet}§8)!",
-        "status": "§7الجولة الحالية§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7الرهان§8: §6{bet} Akunas",
+        "status": "§7الجولة الحالية§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7الرهان§8: §c{bet} Akunas",
         "usage": "§cاستخدم §8/§c{label} §8<§cلاعب§8> [§cduels§8|§cthebridge§8|§cbedwars§8|§cskywars§8] [§cالوضع الفرعي§8] [§cالجولات 1-10§8] [§cالرهان§8] §7أو §8/§c{label} §8<§caccept§8|§cdeny§8|§ccancel§8|§cstatus§8>",
         "won_wo": "§cانسحاب §8(§cW.O.§8)§c! §7غادر اللاعب §c{quitter} §7المباراة... فاز §a{winner} §7وحصل على §e{pot} Akunas§7!",
         "loading_arena": "§7جاري تحميل الساحة، يرجى الانتظار لحظة..."
@@ -1789,7 +1785,7 @@
         "delete": {
             "error": "§cخطأ في حذف الكلان!",
             "success": "§7تم حذف الكلان بنجاح!",
-            "confirm": "§cهل أنت متأكد من حذف الكلان §6{clan}§c؟ اكتب §8/§c{label} delete confirm §cللتأكيد"
+            "confirm": "§cهل أنت متأكد من حذف الكلان {clan}؟ اكتب §8/§c{label} delete confirm §cللتأكيد"
         },
         "demote": {
             "broadcast": "§e{player} §7تم تخفيض رتبته إلى عضو!",
@@ -1851,7 +1847,7 @@
             "error": "§cخطأ في مغادرة الكلان...",
             "owner": "§cلا يمكن للمالك مغادرة الكلان...",
             "success": "§7غادرت الكلان بنجاح!",
-            "confirm": "§cهل أنت متأكد من مغادرة الكلان §6{clan}§c؟ اكتب §8/§c{label} leave confirm §cللتأكيد"
+            "confirm": "§cهل أنت متأكد من مغادرة الكلان {clan}؟ اكتب §8/§c{label} leave confirm §cللتأكيد"
         },
         "level_up": "§7رفع الكلان مستواه إلى §e{newLevel}§7!",
         "not_found": "§cهذا الكلان غير موجود...",
@@ -2004,8 +2000,8 @@
                 "request"
             ],
             "_prefix": "§cالنظام §8§l» §r",
-            "already": "§cأنت بالفعل صديق لـ §b{target}§c...",
-            "expired": "§cانتهت صلاحية طلب الصداقة من §b{sender}§c...",
+            "already": "§cأنت بالفعل صديق لـ {target}...",
+            "expired": "§cانتهت صلاحية طلب الصداقة من {sender}...",
             "limit": "§cلقد وصلت إلى الحد الأقصى للأصدقاء ({max})!",
             "pending": "§cهذا اللاعب لديه بالفعل طلب صداقة معلق...",
             "request": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §bطلب صداقة §8===-=-=-{n}§cالنظام §8§l» §r§b{sender} §7أرسل لك طلب صداقة...{n}§cالنظام §8§l» §r§7استخدم §a/friend aceitar §7للقبول أو §c/friend recusar §7للرفض",
@@ -2047,7 +2043,7 @@
             "notify": "§b{friend} §7أزالك من قائمة أصدقائه...",
             "success": "§7لقد أزلت §b{friend} §7من قائمة أصدقائك...",
             "usage": "§cاستخدم §8/§c{label} remover §8<§cلاعب§8|§c*§8>",
-            "confirm": "§cهل أنت متأكد من إزالة §b{friend} §cمن قائمة الأصدقاء؟ اكتب §8/§c{command} confirm §cللتأكيد",
+            "confirm": "§cهل أنت متأكد من إزالة {friend}من قائمة الأصدقاء؟ اكتب §8/§c{command} confirm §cللتأكيد",
             "confirm_all": "§cهل أنت متأكد من إزالة جميع أصدقائك؟ اكتب §8/§c{command} confirm §cللتأكيد"
         },
         "usage": "§cالنظام §8§l» §r§cاستخدم §8/§c{label} §8<§cadd§8|§caceitar§8|§crecusar§8|§cremover§8|§clistar§8|§cnick§8>"
@@ -2334,7 +2330,6 @@
             "closed": "§cهذه المجموعة مغلقة...",
             "error": "§cخطأ في الانضمام للمجموعة...",
             "full": "§cالمجموعة مكتملة...",
-            "locked": "§cهذه المجموعة مقفلة...",
             "not_found": "§cالمجموعة غير موجودة...",
             "success": "§7انضممت إلى المجموعة!",
             "usage": "§cاستخدم §8/§c{label} join §8<§cالكود§8|§cاللاعب§8>"
@@ -2350,7 +2345,6 @@
         },
         "leader": {
             "_prefix": "",
-            "changed": "§dالمجموعة §8§l» §r§d{old_leader} §7غادر الخادم، القائد الجديد هو §d{new_leader}§7!",
             "expired": "§dالمجموعة §8§l» §r§d{old_leader} §7لم يعد في الوقت المناسب. القائد الجديد هو §d{new_leader}§7!"
         },
         "leave": {
@@ -2362,7 +2356,6 @@
         "not_leader": "§cفقط القائد يمكنه فعل ذلك...",
         "quit": {
             "_prefix": "",
-            "notify": "§dالمجموعة §8§l» §r§d{player} §7غادر الخادم وخرج من المجموعة...",
             "leader_offline": "§dالمجموعة §8§l» §r§d{player} §7غادر الخادم. لديه §d3 دقائق §7للعودة وإلا سيفقد القيادة.",
             "leader_rejoined": "§dالمجموعة §8§l» §r§d{player} §7عاد إلى الخادم واستعاد القيادة!",
             "member_offline": "§dParty §8§l» §r§d{player} §7غادر السيرفر... لديه §d3 دقائق §7للعودة وإلا سيتم إزالته من البارتي...",
@@ -2484,14 +2477,14 @@
         "_prefix": "§cالنظام §8§l» §r",
         "disable": "§7تم تعطيل التفضيل بنجاح!",
         "enable": "§7تم تفعيل التفضيل بنجاح!",
-        "global_only": "§cالتفضيل §e{pref} §cعام فقط ولا يمكن تخصيصه لكل لعبة مصغرة!",
+        "global_only": "§cالتفضيل {pref}عام فقط ولا يمكن تخصيصه لكل لعبة مصغرة!",
         "invalid_bool": "§cقيمة غير صالحة لـ §e{pref}§c! استخدم §aon §cأو §coff",
         "invalid_minigame": "§cلعبة مصغرة غير صالحة! الألعاب المصغرة§8:§7 {minigames}",
         "invalid_mode": "§cوضع غير صالح لـ §e{pref}§c! الأوضاع§8: §aall§8, §bfriends§8, §dpartner§8, §eparty§8, §6clan§8, §coff",
         "invalid_scoreboard_side": "§cموضع غير صالح لـ §e{pref}§c! استخدم §aright§c أو §bleft §cأو §einline",
         "minigame_unset": "§7التفضيل §e{pref} §7في §b{minigame} §7يتبع الآن الإعداد العام الافتراضي!",
         "minigame_usage": "§cاستخدم §8/§c{label} mg §8<§cاللعبة_المصغرة§8> <§cالتفضيل§8> [§cالوضع§8|§creset§8]{n}§cالنظام §8§l» §r§cالألعاب المصغرة§8:§7 {minigames}{n}§cالنظام §8§l» §r§cالتفضيلات§8:§7 {prefs}",
-        "not_allowed_minigame": "§cالتفضيل §e{pref} §cغير متاح في §b{minigame}§c! الألعاب المصغرة المسموح بها§8:§7 {minigames}",
+        "not_allowed_minigame": "§cالتفضيل {pref}غير متاح في {minigame}! الألعاب المصغرة المسموح بها§8:§7 {minigames}",
         "onlyvip": "§cفقط اللاعبون برتبة §b§l§oAstral §r§cفي أي فئة أو أعلى يمكنهم تغيير هذا التفضيل... §oاحصل عليها من https://loja.iakunamc.com",
         "reset": "§7تمت إعادة جميع التفضيلات إلى الافتراضي!",
         "reset_minigame": "§7تمت إعادة تعيين جميع التفضيلات المخصصة لـ §b{minigame} §7إلى الإعداد العام!",
@@ -2603,8 +2596,8 @@
         "sent": "§7لقد أبلغت عن §c{target} §7بسبب §c{reason} §7بنجاح!",
         "usage": "§cالاستخدام: §8/§c{label} §8<§cلاعب§8> <§cالسبب§8|§c#1-#14§8> §7(مثال: hack, flood, team أو #5)",
         "reward": {
-            "online": "§7شكراً لك! تمت معاقبة اللاعب §c{player} §7الذي أبلغت عنه. حصلت على §e+{amount} Akunas §7و §b+{xp} XP§7!",
-            "mail": "§7بلاغك ضد §c{player} §7أدى إلى عقوبة! حصلت على §e+{amount} Akunas §7و §b+{xp} XP§7"
+            "online": "§7شكراً لك! تمت معاقبة اللاعب §c{player} §7الذي أبلغت عنه. حصلت على §c+{amount} Akunas §7و §9+{xp} XP§7!",
+            "mail": "§7بلاغك ضد §c{player} §7أدى إلى عقوبة! حصلت على §c+{amount} Akunas §7و §9+{xp} XP§7"
         },
         "invalid_reason": "§cسبب غير صالح! يجب أن يطابق البلاغ إحدى قواعد السيرفر (§8#1 §cإلى §8#14 §cأو كلمة مفتاحية مثل §8hack§c, §8flood§c, §8team§c) - استخدم §8/§crules §cللمراجعة"
     },
@@ -2772,7 +2765,6 @@
     },
     "warn": {
         "_prefix": "§cالنظام §8§l» §r",
-        "active_warning": "§cلديك {count} تحذير/تحذيرات نشطة... استخدم §8/§cwarns للعرض...",
         "received": "§7تم تحذيرك لمدة §c{time} §7بسبب §c{reason}{n}§cالنظام §8§l» §r§cتذكر قراءة §8/§crules قوانيننا لتجنب العقوبات..."
     },
     "wings": {
@@ -2790,7 +2782,7 @@
         "history": {
             "empty": "§cلم يتم العثور على سجلات XP في آخر 60 يوماً...",
             "header": "§cXP §8§l» §r§7سجل XP للاعب §c{player} §8(§f{page}§8/§f{max}§8)",
-            "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
+            "entry": "§8- §9+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
                 "bedwars": "مباراة / قتل في BedWars",
                 "skywars": "مباراة / قتل في SkyWars",
@@ -3460,11 +3452,7 @@
             "success": "§bEmail §8§l» §r§7تم إلغاء ربط البريد الإلكتروني بنجاح!",
             "confirm": "§bEmail §8§l» §r§cهل أنت متأكد من إلغاء ربط البريد الإلكتروني؟ اكتب §8/§c{label} {action} confirm §cللتأكيد"
         },
-        "2fa": {
-            "no_email": "§bEmail §8§l» §r§cيجب عليك ربط بريد إلكتروني أولاً...",
-            "disabled": "§bEmail §8§l» §r§7تم تعطيل المصادقة الثنائية عبر البريد الإلكتروني بنجاح",
-            "enabled": "§bEmail §8§l» §r§7تم تفعيل المصادقة الثنائية عبر البريد الإلكتروني لـ §b{email}§7!"
-        }
+        "2fa": []
     },
     "maze": {
         "_prefix": "§5Maze §8§l» §r",
@@ -3765,10 +3753,7 @@
             "diamond": "§bألماس",
             "emerald": "§aزمرد",
             "golden_apple": "§6تفاحة ذهبية",
-            "nether_star": "§eنجمة النذر",
-            "ender_eye": "§dعين إندر",
             "gold_ingot": "§eسبيكة ذهب",
-            "ender_pearl": "§3لؤلؤة إندر",
             "blaze_powder": "§cمسحوق بليز",
             "compass": "§7بوصلة",
             "diamond_sword": "§bسيف ألماسي",
@@ -3800,7 +3785,6 @@
             "must_leave_game": "§cغادر مباراتك الحالية قبل مشاهدة لاعب آخر...",
             "disallowed_mode": "§cوضع المشاهدة غير مسموح به في Plot أو Survival...",
             "target_not_playing": "§cهذا اللاعب ليس في أي لعبة مصغرة الآن...",
-            "target_offline": "§cاللاعب §f{player} §cغير موجود أو غير متصل...",
             "privacy": "§c{player} §cلا يسمح بالمشاهدين حسب تفضيلاته الحالية...",
             "not_spectating": "§cأنت لا تشاهد أي شخص الآن..."
         },
@@ -3857,8 +3841,8 @@
     },
     "booster": {
         "_prefix": "§dBooster §8§l» §r",
-        "activated": "§aشكراً لدعمك في Discord! §7لقد حصلت على لقب §dBooster§7، و§e+{xp}% XP §7و§e+25% في /daily§7!",
-        "monthly_claimed": "§aتم استلام المكافأة الشهرية: §e+{amount} Akunas§a! §8(§7القادمة بعد {time}§8)",
+        "activated": "§aشكراً لدعمك في Discord! §7لقد حصلت على لقب §dBooster§7، و§9+{xp}% XP §7و§e+25% في /daily§7!",
+        "monthly_claimed": "§aتم استلام المكافأة الشهرية: §c+{amount} Akunas§a! §8(§7القادمة بعد {time}§8)",
         "expired": "§7انتهى دعم Discord الخاص بك، تم إزالة لقب ومزايا Booster."
     },
     "enchant": {
@@ -3873,8 +3857,8 @@
             "title": "§6Survival §8§l» §r§dالتطوير",
             "applied": "§aمطبق بالفعل",
             "incompatible": "§cغير متوافق مع هذه الأداة",
-            "cost": "§7التكلفة§8: §e{cost} Akunas",
-            "cost_with_tax": "{n}§7مع الضريبة§8: §e{total} Akunas",
+            "cost": "§7التكلفة§8: §c{cost} Akunas",
+            "cost_with_tax": "{n}§7مع الضريبة§8: §c{total} Akunas",
             "click_to_apply": "{n}{n}§eاضغط للتطبيق!",
             "entry": "{color}§l{name} {level}§r{n}§7{desc}{n}{n}{status}"
         },
@@ -4702,8 +4686,8 @@
     },
     "akuna": {
         "_prefix": "§cAkuna §8§l» §r",
-        "cooldown": "§cتمهل! انتظر §f{wait}s §cللسؤال مجددًا. نصيحة: استخدم §8/§cakunas§c و §8/§cperfil §cأو §8/§ctop §cللتحقق مباشرة!",
-        "quota": "§cلقد وصلت إلى الحد الأقصى وهو §f{limit} §cأسئلة كل 5 دقائق (انتظر §f{wait}s§c). لعرض الرصيد أو الإحصائيات أو الترتيب دون انتظار، استخدم §8/§cakunas§c و §8/§cperfil §cو §8/§ctop§c!"
+        "cooldown": "§cتمهل! انتظر {wait}s §cللسؤال مجددًا. نصيحة: استخدم §8/§cakunas§c و §8/§cperfil §cأو §8/§ctop §cللتحقق مباشرة!",
+        "quota": "§cلقد وصلت إلى الحد الأقصى وهو {limit}أسئلة كل 5 دقائق (انتظر {wait}s§c). لعرض الرصيد أو الإحصائيات أو الترتيب دون انتظار، استخدم §8/§cakunas§c و §8/§cperfil §cو §8/§ctop§c!"
     },
     "event": {
         "_prefix": "§bEvent §8§l» §r",
@@ -4717,7 +4701,7 @@
         "left": "§7You left the event.",
         "kicked": "§cYou were removed from the event by the staff.",
         "started": "§aThe event §f{event} §ahas started!",
-        "cancelled": "§cThe event §f{event} §cwas cancelled by the staff.",
+        "cancelled": "§cThe event {event}was cancelled by the staff.",
         "join_reminder": "§7The event §f{event} §7is open! Use §8/§bevento entrar§7.",
         "minigame": {
             "blocked": "§cMinigames are locked during the event §f{event}§c! Use §8/§bevento entrar§c."
@@ -4728,7 +4712,7 @@
         "spectate": {
             "disabled": "§cSpectator mode is disabled for this event.",
             "already_playing": "§cYou are playing in the event! Use §8/§bevento sair §cbefore spectating.",
-            "target_not_found": "§cPlayer §f{player} §cwas not found alive in the event.",
+            "target_not_found": "§cPlayer {player}was not found alive in the event.",
             "unavailable": "§cEvent location is unavailable to spectate right now.",
             "started": "§aSpectating event §f{event}§a! Use §8/§bevento sair §ato return to the lobby.",
             "left": "§7You stopped spectating the event."
@@ -4743,7 +4727,7 @@
             "enabled": "§aPvP is now §lENABLED§r§a! Good luck!",
             "not_started": "§cPvP is only enabled after the event starts.",
             "disabled": "§cPvP is disabled in this event.",
-            "wait": "§cPvP enabled in §f{time}§c!",
+            "wait": "§cPvP enabled in {time}!",
             "countdown_tip": "§bEvent §8| §ePvP in §f{time}s",
             "wrong_target": "§cYou can only attack your assigned target(s)!",
             "same_team": "§cYou cannot attack a teammate."

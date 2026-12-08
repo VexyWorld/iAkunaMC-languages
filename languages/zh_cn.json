@@ -424,8 +424,7 @@
             "success": "§9地块 §8§l» §r§9{player} §7现在是您地块的帮手",
             "everyone": {
                 "success": "§9地块 §8§l» §r§7所有玩家现在都是您地块的帮手！"
-            },
-            "offline": "§c系统 §8§l» §r§c玩家离线"
+            }
         },
         "removehelper": {
             "desc": "§7从您的地块移除帮手",
@@ -620,7 +619,7 @@
             "neighbor_unclaimed": "§c该方向的相邻地皮尚未被认领...",
             "different_owner": "§c你必须同时拥有这两块地皮才能合并...",
             "already_merged": "§c这些地皮已经合并过了...",
-            "max_merged": "§c已达到最多合并 §f{max} §c块地皮的上限...",
+            "max_merged": "§c已达到最多合并 {max}块地皮的上限...",
             "clearing": "§c其中一块地皮正在清理中...",
             "failed": "§c无法合并地皮...",
             "success": "§a地皮合并成功！ §7当前合并总数§8: §f{count} §7块地皮。"
@@ -634,14 +633,14 @@
             "success": "§a地皮已拆分！ §7正在恢复原始道路和边界..."
         },
         "worldedit": {
-            "selection_too_large": "§c选区过大（§f{volume}§c 个方块）。地皮上限§8: §f{max} §c个方块。",
+            "selection_too_large": "§c选区过大（{volume} 个方块）。地皮上限§8: {max}个方块。",
             "blocked_block": "§c该方块不允许在地皮 WorldEdit 中使用...",
             "active_task": "§c请等待你上一个 WorldEdit 操作完成...",
             "cooldown": "§c请等待几秒后再使用 WorldEdit...",
-            "max_blocks": "§c已超过单次操作最多 §f{max} §c个方块的限制...",
+            "max_blocks": "§c已超过单次操作最多 {max}个方块的限制...",
             "outside_plot": "§c选区内没有任何方块位于你有权建造的地皮内...",
-            "expand_limit": "§c扩展后的范围超过了地皮 §f{max} §c个方块的限制...",
-            "sphere_limit": "§c地皮中球体的最大半径为 §f{max}§c...",
+            "expand_limit": "§c扩展后的范围超过了地皮 {max}个方块的限制...",
+            "sphere_limit": "§c地皮中球体的最大半径为 {max}...",
             "cylinder_limit": "§c地皮中圆柱体限制§8: §f最大半径 {radius}，最大高度 {height}§c...",
             "pyramid_limit": "§c地皮中金字塔限制§8: §f最大底边 {base}，最大高度 {height}§c...",
             "box_limit": "§c地皮中长方体限制§8: §f每轴最大 {axis}，总计最多 {max} 个方块§c..."
@@ -1391,7 +1390,7 @@
             "usage": "§c使用 §8/§c{label} join §8<§c模式§8>"
         },
         "modes_list": "§7可用模式§8: §f{modes}",
-        "invalid_mode": "§c模式 §f{mode} §c不存在！",
+        "invalid_mode": "§c模式 {mode}不存在！",
         "world_unavailable": "§c模式 {mode} §c的地图当前不可用...",
         "joined": "§7您已加入 {mode} §7模式！",
         "joined_team": "§7您已加入 {mode} §7模式的 {team} §7队伍！",
@@ -1430,8 +1429,7 @@
         "error": {
             "_prefix": "§e认证 §8§l» §r",
             "account": {
-                "_prefix": "",
-                "limit": "§e认证 §8§l» §r§c您已达到注册账户的上限..."
+                "_prefix": ""
             },
             "already": {
                 "haspassword": "§c您已有密码。如需修改请使用 §8/§c改密...",
@@ -1498,8 +1496,7 @@
             },
             "autologin": "§7您已自动登录！",
             "chp": "§7密码修改成功！",
-            "login": "§7登录成功！",
-            "register": "§7注册成功！§c注册即表示您同意我们的 §8/§c规则..."
+            "login": "§7登录成功！"
         }
     },
     "automsg": {
@@ -1593,7 +1590,7 @@
         },
         "invalid_type": "§c无效的投注类型... 使用 §8/§cbet 查看可用类型",
         "lower": {
-            "invalid": "§c请选择 §a1 §c到 §a{max} §c之间的数字",
+            "invalid": "§c请选择 §a1 §c到 {max}之间的数字",
             "lose": "§7数字 §a{result} §7更大或相等，您输了！",
             "win": "§7数字 §a{result} §7更小！您赢得了 §c{amount} 金币§7！"
         },
@@ -1703,32 +1700,31 @@
         "error": {
             "already_sent": "§c您已有一个已发送的待处理挑战...",
             "challenger_busy": "§c您已经在比赛或进行中的挑战里了...",
-            "challenger_offline": "§c挑战者 §7{player} §c已离线...",
+            "challenger_offline": "§c挑战者 {player}已离线...",
             "invalid_bet": "§c无效的赌注金额...",
-            "invalid_mode": "§c无效的模式 §7{mode}§c！模式§8: §7duels§8, §7thebridge§8, §7bedwars§8, §7skywars...",
-            "invalid_rounds": "§c回合数必须在 §7{min} §c到 §7{max} §c之间...",
-            "invalid_submode": "§c子模式 §7{submode} §c无效或与 {mode} 不兼容...",
-            "max_team_size": "§c允许的最大队伍规模§8: §7{max}v{max}§c...",
-            "member_busy": "§c玩家 §7{player} §c已经在比赛或挑战中...",
+            "invalid_mode": "§c无效的模式 §7{mode}§c！模式§8: {modes}",
+            "invalid_rounds": "§c回合数必须在 {min}到 {max}之间...",
+            "invalid_submode": "§c子模式 {submode}无效或与 {mode} 不兼容...",
+            "max_team_size": "§c允许的最大队伍规模§8: {max}v{max}§c...",
+            "member_busy": "§c玩家 {player}已经在比赛或挑战中...",
             "member_offline": "§c一名队伍成员在挑战开始前离线了...",
             "no_arena_available": "§c当前没有可用的竞技场来开始此模式...",
             "no_pending": "§c您没有待处理的挑战...",
-            "no_pending_from": "§c您没有来自 §7{player} §c的待处理挑战...",
+            "no_pending_from": "§c您没有来自 {player}的待处理挑战...",
             "no_sent_invite": "§c您没有已发送的待处理挑战...",
-            "not_enough_akunas": "§c您需要 §7{bet} Akunas §c才能参与此赌注...",
+            "not_enough_akunas": "§c您需要 {bet} Akunas §c才能参与此赌注...",
             "not_in_challenge": "§c您不在进行中的挑战里...",
-            "player_offline": "§c玩家 §7{player} §c不在线...",
             "same_party": "§c您不能挑战同一队伍中的成员...",
             "self": "§c您不能挑战自己...",
-            "target_busy": "§c玩家 §7{player} §c已经在比赛或挑战中...",
-            "target_has_pending": "§c玩家 §7{player} §c已有一个待处理的挑战...",
-            "target_not_enough_akunas": "§c玩家 §7{player} §c没有足够的 §7{bet} Akunas §c来下注...",
-            "target_not_party_leader": "§c只有 §7{player} §c的队长才能接收挑战...",
-            "team_size_mismatch": "§c双方队伍人数必须相同 §8(§7{yours} vs {theirs}§8)§c..."
+            "target_busy": "§c玩家 {player}已经在比赛或挑战中...",
+            "target_has_pending": "§c玩家 {player}已有一个待处理的挑战...",
+            "target_not_enough_akunas": "§c玩家 {player}没有足够的 {bet} Akunas §c来下注...",
+            "target_not_party_leader": "§c只有 {player}的队长才能接收挑战...",
+            "team_size_mismatch": "§c双方队伍人数必须相同 §8({yours} vs {theirs}§8)§c..."
         },
         "expired": "§7与 §c{player} §7的挑战已过期...",
         "finished_tie": "§7挑战平局！最终比分 §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)§7... 下注的 §cAkunas §7已退还！",
-        "finished_win": "§f{winner} §a获胜！最终比分§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7奖金§8: §e{pot} Akunas§7!",
+        "finished_win": "§f{winner} §a获胜！最终比分§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7奖金§8: §c{pot} Akunas§7!",
         "menu": {
             "_prefix": "",
             "back": "§c« 返回",
@@ -1746,7 +1742,7 @@
         "round_finished": "§7第 §e{round}§8/§e{total} §7回合结束！比分§8: §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8- §7下一回合 §8(§e{next}§8/§e{total}§8) §7将在 §e{delay}s §7后开始！",
         "round_starting": "§7正在开始 {mode} 的第 §e{round}§8/§e{total} §7回合 §8(§f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b}§8)!",
         "sent": "§7已向 §c{player} §7发送 {mode} §8(§f{format}§8) §7的 §e{rounds} 回合 §8(§6{bet}§8) §7挑战！",
-        "status": "§7当前回合§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7赌注§8: §6{bet} Akunas",
+        "status": "§7当前回合§8: §e{round}§8/§e{total} §8| §f{leader_a} §c{score_a} §7x §9{score_b} §f{leader_b} §8| §7赌注§8: §c{bet} Akunas",
         "usage": "§c使用 §8/§c{label} §8<§c玩家§8> [§cduels§8|§cthebridge§8|§cbedwars§8|§cskywars§8] [§c子模式§8] [§c回合 1-10§8] [§c赌注§8] §7或 §8/§c{label} §8<§caccept§8|§cdeny§8|§ccancel§8|§cstatus§8>",
         "won_wo": "§c弃权胜 §8(§cW.O.§8)§c！§7玩家 §c{quitter} §7退出了比赛... §a{winner} §7获胜并赢得了 §e{pot} Akunas§7!",
         "loading_arena": "§7正在加载竞技场，请稍候..."
@@ -1789,7 +1785,7 @@
         "delete": {
             "error": "§c删除战队时出错！",
             "success": "§7战队已成功删除！",
-            "confirm": "§c确定要删除公会 §6{clan} §c吗？请输入 §8/§c{label} delete confirm §c确认"
+            "confirm": "§c确定要删除公会 {clan}吗？请输入 §8/§c{label} delete confirm §c确认"
         },
         "demote": {
             "broadcast": "§e{player} §7已被降为普通成员！",
@@ -1851,7 +1847,7 @@
             "error": "§c退出战队时出错...",
             "owner": "§c队长不能离开战队...",
             "success": "§7您已成功退出战队！",
-            "confirm": "§c确定要退出公会 §6{clan} §c吗？请输入 §8/§c{label} leave confirm §c确认"
+            "confirm": "§c确定要退出公会 {clan}吗？请输入 §8/§c{label} leave confirm §c确认"
         },
         "level_up": "§7战队升级到了 §e{newLevel}§7 级！",
         "not_found": "§c该战队不存在...",
@@ -2004,8 +2000,8 @@
                 "request"
             ],
             "_prefix": "§c系统 §8§l» §r",
-            "already": "§c您已经是 §b{target} §c的好友了...",
-            "expired": "§c来自 §b{sender} §c的好友请求已过期...",
+            "already": "§c您已经是 {target}的好友了...",
+            "expired": "§c来自 {sender}的好友请求已过期...",
             "limit": "§c您的好友数量已达上限 ({max})！",
             "pending": "§c该玩家已有待处理的好友请求...",
             "request": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §b好友请求 §8===-=-=-{n}§c系统 §8§l» §r§b{sender} §7向您发送了好友请求...{n}§c系统 §8§l» §r§7使用 §a/friend aceitar §7接受或使用 §c/friend recusar §7拒绝",
@@ -2047,7 +2043,7 @@
             "notify": "§b{friend} §7将您从好友列表中移除了...",
             "success": "§7您已将 §b{friend} §7从好友列表中移除...",
             "usage": "§c使用 §8/§c{label} remover §8<§c玩家§8|§c*§8>",
-            "confirm": "§c确定要将 §b{friend} §c移出好友列表吗？请输入 §8/§c{command} confirm §c确认",
+            "confirm": "§c确定要将 {friend}移出好友列表吗？请输入 §8/§c{command} confirm §c确认",
             "confirm_all": "§c确定要删除所有好友吗？请输入 §8/§c{command} confirm §c确认"
         },
         "usage": "§c系统 §8§l» §r§c使用 §8/§c{label} §8<§cadd§8|§caceitar§8|§crecusar§8|§cremover§8|§clistar§8|§cnick§8>"
@@ -2334,7 +2330,6 @@
             "closed": "§c此队伍已关闭...",
             "error": "§c加入队伍时出错...",
             "full": "§c队伍已满...",
-            "locked": "§c此队伍已锁定...",
             "not_found": "§c未找到队伍...",
             "success": "§7您加入了队伍！",
             "usage": "§c使用 §8/§c{label} join §8<§c代码§8|§c玩家§8>"
@@ -2350,7 +2345,6 @@
         },
         "leader": {
             "_prefix": "",
-            "changed": "§d队伍 §8§l» §r§d{old_leader} §7离开了服务器，新队长是 §d{new_leader}§7！",
             "expired": "§d队伍 §8§l» §r§d{old_leader} §7未及时返回。新队长是 §d{new_leader}§7！"
         },
         "leave": {
@@ -2362,7 +2356,6 @@
         "not_leader": "§c只有队长才能执行此操作...",
         "quit": {
             "_prefix": "",
-            "notify": "§d队伍 §8§l» §r§d{player} §7离开了服务器并退出了队伍...",
             "leader_offline": "§d队伍 §8§l» §r§d{player} §7离开了服务器。他有 §d3分钟 §7返回，否则将失去队长身份。",
             "leader_rejoined": "§d队伍 §8§l» §r§d{player} §7返回了服务器并恢复了队长身份！",
             "member_offline": "§dParty §8§l» §r§d{player} §7离开了服务器... 他有 §d3分钟 §7时间返回，否则将被移出队伍...",
@@ -2484,14 +2477,14 @@
         "_prefix": "§c系统 §8§l» §r",
         "disable": "§7偏好已成功关闭！",
         "enable": "§7偏好已成功开启！",
-        "global_only": "§c偏好设置 §e{pref} §c仅限全局，无法按小游戏单独配置！",
+        "global_only": "§c偏好设置 {pref}仅限全局，无法按小游戏单独配置！",
         "invalid_bool": "§e{pref} §c的值无效！请使用 §aon §c或 §coff",
         "invalid_minigame": "§c无效的小游戏！可用小游戏§8:§7 {minigames}",
         "invalid_mode": "§e{pref} §c的模式无效！可用模式§8: §aall§8, §bfriends§8, §dpartner§8, §eparty§8, §6clan§8, §coff",
         "invalid_scoreboard_side": "§e{pref} §c的位置无效！请使用 §aright§c, §bleft §c或 §einline",
         "minigame_unset": "§b{minigame} §7中的偏好设置 §e{pref} §7现在恢复跟随全局默认设置！",
         "minigame_usage": "§c使用 §8/§c{label} mg §8<§c小游戏§8> <§c偏好§8> [§c模式§8|§creset§8]{n}§c系统 §8§l» §r§c小游戏§8:§7 {minigames}{n}§c系统 §8§l» §r§c偏好设置§8:§7 {prefs}",
-        "not_allowed_minigame": "§c偏好设置 §e{pref} §c在 §b{minigame} §c中不可用！允许的小游戏§8:§7 {minigames}",
+        "not_allowed_minigame": "§c偏好设置 {pref}在 {minigame}中不可用！允许的小游戏§8:§7 {minigames}",
         "onlyvip": "§c只有拥有VIP §b§l§oAstral §r§c或以上的玩家才能修改此偏好... §o请在 https://loja.iakunamc.com 购买",
         "reset": "§7所有偏好已重置为默认！",
         "reset_minigame": "§b{minigame} §7的所有自定义偏好设置已重置为全局设置！",
@@ -2603,8 +2596,8 @@
         "sent": "§7您已成功以 §c{reason} §7为由举报了 §c{target}§7！",
         "usage": "§c用法: §8/§c{label} §8<§c玩家§8> <§c原因§8|§c#1-#14§8> §7(例如: hack, flood, team 或 #5)",
         "reward": {
-            "online": "§7感谢你的举报！ 你举报的玩家 §c{player} §7已受到处罚。 你获得了 §e+{amount} Akunas §7和 §b+{xp} XP§7！",
-            "mail": "§7你对 §c{player} §7的举报已核实并处罚！ 你获得了 §e+{amount} Akunas §7和 §b+{xp} XP§7"
+            "online": "§7感谢你的举报！ 你举报的玩家 §c{player} §7已受到处罚。 你获得了 §c+{amount} Akunas §7和 §9+{xp} XP§7！",
+            "mail": "§7你对 §c{player} §7的举报已核实并处罚！ 你获得了 §c+{amount} Akunas §7和 §9+{xp} XP§7"
         },
         "invalid_reason": "§c原因无效！举报必须符合服务器规则 (§8#1§c-§8#14 §c或关键词如 §8hack§c, §8flood§c, §8team§c) - 请使用 §8/§crules §c查看"
     },
@@ -2772,7 +2765,6 @@
     },
     "warn": {
         "_prefix": "§c系统 §8§l» §r",
-        "active_warning": "§c您有 {count} 条活跃警告... 使用 §8/§cwarns 查看...",
         "received": "§7您因 §c{reason} §7收到了 §c{time} §7的警告{n}§c系统 §8§l» §r§c请记得阅读我们的 §8/§c规则 以避免处罚..."
     },
     "wings": {
@@ -2790,7 +2782,7 @@
         "history": {
             "empty": "§c过去 60 天内未找到任何 XP 记录...",
             "header": "§cXP §8§l» §r§c{player} §7的 XP 记录 §8(§f{page}§8/§f{max}§8)",
-            "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
+            "entry": "§8- §9+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
                 "bedwars": "BedWars 比赛 / 击杀",
                 "skywars": "SkyWars 比赛 / 击杀",
@@ -3460,11 +3452,7 @@
             "success": "§bEmail §8§l» §r§7邮箱已成功解绑！",
             "confirm": "§bEmail §8§l» §r§c确定要解绑邮箱吗？请输入 §8/§c{label} {action} confirm §c确认"
         },
-        "2fa": {
-            "no_email": "§bEmail §8§l» §r§c请先绑定邮箱...",
-            "disabled": "§bEmail §8§l» §r§7邮箱双重认证已禁用",
-            "enabled": "§bEmail §8§l» §r§7邮箱双重认证已为 §b{email}§7 启用！"
-        }
+        "2fa": []
     },
     "maze": {
         "_prefix": "§5Maze §8§l» §r",
@@ -3765,10 +3753,7 @@
             "diamond": "§b钻石",
             "emerald": "§a绿宝石",
             "golden_apple": "§6金苹果",
-            "nether_star": "§e下界之星",
-            "ender_eye": "§d末影之眼",
             "gold_ingot": "§e金锭",
-            "ender_pearl": "§3末影珍珠",
             "blaze_powder": "§c烈焰粉",
             "compass": "§7指南针",
             "diamond_sword": "§b钻石剑",
@@ -3800,7 +3785,6 @@
             "must_leave_game": "§c请先离开当前的比赛再观战其他玩家...",
             "disallowed_mode": "§c在 Plot 或 Survival 中不允许使用观战模式...",
             "target_not_playing": "§c该玩家当前不在任何小游戏中...",
-            "target_offline": "§c未找到玩家 §f{player} §c或该玩家已离线...",
             "privacy": "§c{player} §c当前的偏好设置不允许他人观战...",
             "not_spectating": "§c您当前没有在观战任何人..."
         },
@@ -3857,8 +3841,8 @@
     },
     "booster": {
         "_prefix": "§dBooster §8§l» §r",
-        "activated": "§a感谢助力我们的 Discord！§7已解锁 §dBooster §7称号、§e+{xp}% XP §7和 §e/daily +25%§7！",
-        "monthly_claimed": "§a已领取每月奖励：§e+{amount} Akunas§a！§8(§7下次领取：{time}§8)",
+        "activated": "§a感谢助力我们的 Discord！§7已解锁 §dBooster §7称号、§9+{xp}% XP §7和 §e/daily +25%§7！",
+        "monthly_claimed": "§a已领取每月奖励：§c+{amount} Akunas§a！§8(§7下次领取：{time}§8)",
         "expired": "§7你的 Discord 助力已过期，Booster 称号和加成已移除。"
     },
     "enchant": {
@@ -3873,8 +3857,8 @@
             "title": "§6Survival §8§l» §r§d附魔",
             "applied": "§a已应用到此工具",
             "incompatible": "§c与此工具不兼容",
-            "cost": "§7费用§8: §e{cost} Akunas",
-            "cost_with_tax": "{n}§7含税§8: §e{total} Akunas",
+            "cost": "§7费用§8: §c{cost} Akunas",
+            "cost_with_tax": "{n}§7含税§8: §c{total} Akunas",
             "click_to_apply": "{n}{n}§e点击应用！",
             "entry": "{color}§l{name} {level}§r{n}§7{desc}{n}{n}{status}"
         },
@@ -4702,8 +4686,8 @@
     },
     "akuna": {
         "_prefix": "§cAkuna §8§l» §r",
-        "cooldown": "§c别急！请等待 §f{wait}s §c后再提问。提示：使用 §8/§cakunas§c、§8/§cperfil §c或 §8/§ctop §c可直接查询！",
-        "quota": "§c您已达到每5分钟 §f{limit} §c次提问的上限（请等待 §f{wait}s§c）。无需等待即可查看余额、数据或排行榜，请使用 §8/§cakunas§c、§8/§cperfil §c和 §8/§ctop§c！"
+        "cooldown": "§c别急！请等待 {wait}s §c后再提问。提示：使用 §8/§cakunas§c、§8/§cperfil §c或 §8/§ctop §c可直接查询！",
+        "quota": "§c您已达到每5分钟 {limit}次提问的上限（请等待 {wait}s§c）。无需等待即可查看余额、数据或排行榜，请使用 §8/§cakunas§c、§8/§cperfil §c和 §8/§ctop§c！"
     },
     "event": {
         "_prefix": "§bEvent §8§l» §r",
@@ -4717,7 +4701,7 @@
         "left": "§7You left the event.",
         "kicked": "§cYou were removed from the event by the staff.",
         "started": "§aThe event §f{event} §ahas started!",
-        "cancelled": "§cThe event §f{event} §cwas cancelled by the staff.",
+        "cancelled": "§cThe event {event}was cancelled by the staff.",
         "join_reminder": "§7The event §f{event} §7is open! Use §8/§bevento entrar§7.",
         "minigame": {
             "blocked": "§cMinigames are locked during the event §f{event}§c! Use §8/§bevento entrar§c."
@@ -4728,7 +4712,7 @@
         "spectate": {
             "disabled": "§cSpectator mode is disabled for this event.",
             "already_playing": "§cYou are playing in the event! Use §8/§bevento sair §cbefore spectating.",
-            "target_not_found": "§cPlayer §f{player} §cwas not found alive in the event.",
+            "target_not_found": "§cPlayer {player}was not found alive in the event.",
             "unavailable": "§cEvent location is unavailable to spectate right now.",
             "started": "§aSpectating event §f{event}§a! Use §8/§bevento sair §ato return to the lobby.",
             "left": "§7You stopped spectating the event."
@@ -4743,7 +4727,7 @@
             "enabled": "§aPvP is now §lENABLED§r§a! Good luck!",
             "not_started": "§cPvP is only enabled after the event starts.",
             "disabled": "§cPvP is disabled in this event.",
-            "wait": "§cPvP enabled in §f{time}§c!",
+            "wait": "§cPvP enabled in {time}!",
             "countdown_tip": "§bEvent §8| §ePvP in §f{time}s",
             "wrong_target": "§cYou can only attack your assigned target(s)!",
             "same_team": "§cYou cannot attack a teammate."
