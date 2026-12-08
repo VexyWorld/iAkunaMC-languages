@@ -25,8 +25,8 @@
             "fell_void_final": "{victim} §r§7は虚空に落ちました §8(§cファイナルキル§8)",
             "infected_by": "{victim} §r§7は {killer} §r§7に感染されました",
             "eliminated_by": "{victim} §r§7は {killer} §r§7に排除されました",
-            "team_eliminated": "§cBed§fWars §8§l» §r§7チーム {team} §r§7が敗退しました！",
-            "enderchest_drop": "§cBed§fWars §8§l» §r§7{player} §7のエンダーチェストのアイテムがチームの炉にドロップされました！"
+            "team_eliminated": "§7チーム {team} §r§7が敗退しました！",
+            "enderchest_drop": "§7{player} §7のエンダーチェストのアイテムがチームの炉にドロップされました！"
         },
         "bed": {
             "_prefix": "§cBed§fWars §8§l» §r",
@@ -390,6 +390,9 @@
         }
     },
     "plot": {
+        "_noprefix": [
+            "popup"
+        ],
         "popup": {
             "_prefix": "§9プロット §8§l» §r",
             "owner": "§7所有者§8:§9 {owner} §8- §7評価§8:§9 {rating}",
@@ -925,7 +928,7 @@
         "nav": {
             "back": "§c« メニューに戻る",
             "prev_page": "§a« 前のページ",
-            "current_page": "§8» §f現在のページ",
+            "current_page": "§8§l» §r§f現在のページ",
             "next_page": "§a次のページ »"
         },
         "cost_label": "§c{cost} Akunas"
@@ -942,7 +945,7 @@
         "_prefix": "§a経済 §8§l» §r",
         "tax_applied": "§c手数料 {tax} Akunas が適用されました... 合計引き落とし: {total} Akunas",
         "history": {
-            "empty": "§6経済 §8§l» §r§c過去60日間の取引履歴が見つかりませんでした...",
+            "empty": "§c過去60日間の取引履歴が見つかりませんでした...",
             "header": "§6経済 §8§l» §r§6{player} §7の残高履歴 §8(§f{page}§8/§f{max}§8)",
             "entry_gain": "§8- §a+{amount} Akunas §8| §f{reason} §8(§7残高: {balance} §8| §7{date}§8)",
             "entry_loss": "§8- §c-{amount} Akunas §8| §f{reason} §8(§7残高: {balance} §8| §7{date}§8)",
@@ -1136,7 +1139,7 @@
         },
         "nav": {
             "prev_page": "§a« 前のページ",
-            "current_page": "§8» §f現在のページ",
+            "current_page": "§8§l» §r§f現在のページ",
             "next_page": "§a次のページ »"
         }
     },
@@ -1271,7 +1274,7 @@
         },
         "nav": {
             "prev_page": "§a« 前のページ",
-            "current_page": "§8» §f現在のページ",
+            "current_page": "§8§l» §r§f現在のページ",
             "next_page": "§a次のページ »"
         }
     },
@@ -1356,7 +1359,7 @@
             "bot_easy": "§aイージーBot",
             "bot_hacker": "§5ハッカーBot",
             "bot_hard": "§cハードBot",
-            "bot_item": "§cDuels vs Bot{n}§7AIと練習する{n}{n}§eクリックして難易度を選択",
+            "bot_item": "§2Duels vs Bot{n}§7AIと練習する{n}{n}§eクリックして難易度を選択",
             "bot_kit_item": "{label} §8({difficulty}§8){n}{n}§eクリックして開始",
             "bot_kit_title": "§2Bot {difficulty} §8§l» §r§7キット選択",
             "bot_medium": "§eノーマルBot",
@@ -1364,10 +1367,10 @@
             "bridge_item": "§cThe§9Bridge{n}§7プレイ中§8: §f{playing}{n}{n}§eクリックしてプレイ",
             "challenge_hint": "§2Duels §8§l» §r§7§8/§eduelar §8<§eプレイヤー§8> §7または §8/§edesafiar §8<§eプレイヤー§8> <§eモード§8> §8[§eラウンド数§8] [§e賭け金§8] を使用してください",
             "challenge_item": "§eプレイヤーに挑戦{n}§7ラウンド数と賭け金を設定してデュエルを作成{n}{n}§f§8/§eduelar §8<§eプレイヤー§8> を使用",
-            "format_1v1": "§aDuels 1v1",
+            "format_1v1": "§2Duels 1v1",
             "format_2v2": "§2Duels 2v2",
-            "format_3v3": "§eDuels 3v3",
-            "format_4v4": "§cDuels 4v4",
+            "format_3v3": "§2Duels 3v3",
+            "format_4v4": "§2Duels 4v4",
             "format_item": "{label}{n}§7プレイ中§8: §f{playing}{n}{n}§eクリックしてモードを選択",
             "format_title": "§2Duels {format} §8§l» §r§7モード選択",
             "mode_item": "{label} {format}{n}§7プレイ中§8: §f{playing}{n}{n}§eクリックして待機列に参加",
@@ -1558,7 +1561,7 @@
             "usage": "§c§8/§c{label} open §8<§c名前§8> を使用してください"
         },
         "usage": "§c§8/§c{label} §8<§cbuy§8|§copen§8|§cdelete§8|§clist§8> を使用してください",
-        "list_none": "§cシステム §8§l» §r§cバックパックがありません..."
+        "list_none": "§cバックパックがありません..."
     },
     "balance": {
         "_prefix": "§a経済 §8§l» §r",
@@ -1997,6 +2000,9 @@
             "success": "§b{friend} §7とフレンドになりました！"
         },
         "add": {
+            "_noprefix": [
+                "request"
+            ],
             "_prefix": "§cシステム §8§l» §r",
             "already": "§cすでに §b{target} §cとフレンドです...",
             "expired": "§b{sender} §cからのフレンド申請の期限が切れました...",
@@ -2380,12 +2386,15 @@
             "usage": "§c§8/§c{label} type §8<§cpublic§8|§cprivate§8|§cclosed§8> を使用してください"
         },
         "invite": {
+            "_noprefix": [
+                "received"
+            ],
             "already_in_party": "§cそのプレイヤーはすでにパーティにいます...",
             "already_invited": "§cそのプレイヤーはすでに招待されています...",
-            "expired": "§dパーティ §8§l» §r§c§d{sender} §7からの招待が期限切れになりました...",
+            "expired": "§c§d{sender} §7からの招待が期限切れになりました...",
             "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §dパーティ招待§8===-=-=-{n}§dパーティ §8§l» §r§d{player} §7があなたをパーティに招待しました...{n}§dパーティ §8§l» §r§7§a/party 承諾 §7で承諾するか §c/party 拒否 §7で拒否してください",
             "self": "§c自分を招待することはできません...",
-            "sent": "§dパーティ §8§l» §r§7招待を §d{player}§7 に送りました！",
+            "sent": "§7招待を §d{player}§7 に送りました！",
             "usage": "§c§8/§c{label} invite §8<§cプレイヤー§8> を使用してください"
         },
         "accept": {
@@ -2393,7 +2402,7 @@
         },
         "deny": {
             "none": "§c保留中のパーティ招待がありません...",
-            "notify": "§dパーティ §8§l» §r§d{player} §7が招待を断りました...",
+            "notify": "§d{player} §7が招待を断りました...",
             "success": "§7招待を断りました！"
         },
         "usage": "§c§8/§c{label} §8<§ccreate§8|§cjoin§8|§cleave§8|§ckick§8|§ctransfer§8|§cchat§8|§cinfo§8|§ctype§8|§cinvite§8|§caccept§8|§cdeny§8> を使用してください"
@@ -2421,15 +2430,15 @@
     },
     "pin": {
         "add": {
-            "already": "§3Pin §8§l» §r§c既にPINが設定されています...",
-            "success": "§3Pin §8§l» §r§7PINが正常に追加されました！",
-            "usage": "§3Pin §8§l» §r§c使用法: §8/§c{label} add §8<§c4桁のPIN§8>",
+            "already": "§c既にPINが設定されています...",
+            "success": "§7PINが正常に追加されました！",
+            "usage": "§c使用法: §8/§c{label} add §8<§c4桁のPIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "change": {
-            "incorrect": "§3Pin §8§l» §r§c現在のPINが間違っています...",
-            "success": "§3Pin §8§l» §r§7PINが正常に変更されました！",
-            "usage": "§3Pin §8§l» §r§c使用法: §8/§c{label} change §8<§c現在のPIN§8> <§c新しいPIN§8>",
+            "incorrect": "§c現在のPINが間違っています...",
+            "success": "§7PINが正常に変更されました！",
+            "usage": "§c使用法: §8/§c{label} change §8<§c現在のPIN§8> <§c新しいPIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "discord": {
@@ -2453,9 +2462,9 @@
             "login": "§3Pin §8§l» §r§7認証を完了するには、チャットでPINを入力してください"
         },
         "remove": {
-            "incorrect": "§3Pin §8§l» §r§cPINが間違っています...",
-            "nopin": "§3Pin §8§l» §r§cPINが設定されていません...",
-            "success": "§3Pin §8§l» §r§7PINが正常に削除されました！",
+            "incorrect": "§cPINが間違っています...",
+            "nopin": "§cPINが設定されていません...",
+            "success": "§7PINが正常に削除されました！",
             "usage": "§c使用法: §8/§c{label} remove §8<§c現在のPIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
@@ -2584,7 +2593,7 @@
         "not_in_survival": "§cサバイバルモードにいません...",
         "not_repairable": "§cこのアイテムは修理できません...",
         "success": "§7§6{item} §7を修理して §6{durability} §7耐久度を回復しました。費用: §c{cost} コイン§7！",
-        "success_all": "§6修理 §8§l» §r§7§6{items} §7個のアイテムを修理して合計 §6{durability} §7耐久度を回復しました。費用: §c{cost} コイン§7！"
+        "success_all": "§7§6{items} §7個のアイテムを修理して合計 §6{durability} §7耐久度を回復しました。費用: §c{cost} コイン§7！"
     },
     "report": {
         "_prefix": "§cシステム §8§l» §r",
@@ -2621,7 +2630,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7キル数§8:§b {kills}{n}{right}§8§l» §r§7デス数§8:§b {deaths}{n}{right}§8§l» §r§7連勝数§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §f情報 §8===-=-=-=-{n}§cシステム §8» §r§7IP§8:§c iakunamc.com{n}§cシステム §8» §r§7ポート§8:§c 19132{n}{n}§cシステム §8» §r§7公式サイト§8:§c https://www.iakunamc.com{n}§cシステム §8» §r§7スタッフ応募§8:§c https://staff.iakunamc.com{n}§cシステム §8» §r§7ストア§8:§c https://loja.iakunamc.com{n}§cシステム §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 登録者 §a+ §7プロモーション動画{n}§fMini§cYT §8» §r§750 登録者 §a+ §7プロモーション動画{n}§cYT§fmirin §8» §r§70 登録者 §a+ §7プロモーション動画{n}§c注意 §8» §r§7タイトル/説明にIPを入れ、月に1回サーバーを宣伝してランクを維持してください{n}§fYou§cTube §8» §r§7§8/§7yt §8<§7リンク§8> §7でタグを自動受け取り",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §f情報 §8===-=-=-=-{n}§cシステム §8§l» §r§7IP§8:§c iakunamc.com{n}§cシステム §8§l» §r§7ポート§8:§c 19132{n}{n}§cシステム §8§l» §r§7公式サイト§8:§c https://www.iakunamc.com{n}§cシステム §8§l» §r§7スタッフ応募§8:§c https://staff.iakunamc.com{n}§cシステム §8§l» §r§7ストア§8:§c https://loja.iakunamc.com{n}§cシステム §8§l» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8§l» §r§7300 登録者 §a+ §7プロモーション動画{n}§fMini§cYT §8§l» §r§750 登録者 §a+ §7プロモーション動画{n}§cYT§fmirin §8§l» §r§70 登録者 §a+ §7プロモーション動画{n}§c注意 §8§l» §r§7タイトル/説明にIPを入れ、月に1回サーバーを宣伝してランクを維持してください{n}§fYou§cTube §8§l» §r§7§8/§7yt §8<§7リンク§8> §7でタグを自動受け取り",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cサーバーはメンテナンス中です{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cサーバーが強制シャットダウンされました...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cシステム §8§l» §r§7サーバーがDDoS攻撃を受けています...{n}§7プロテクションは既に緩和中です。必要な保護が有効になりましたが、遅延や切断が発生する可能性があります{n}§cシステム §8§l» §r§7サポート§8: §chttps://discord.iakunamc.com",
@@ -2726,7 +2735,7 @@
         "player": "§1{sender} §8§l»§r§7 あなた§8:§7 {msg}",
         "sender": "§7あなた §8§l»§r§1 {player}§8:§7 {msg}",
         "usage": "§c§8/§c{label} §8<§cプレイヤー§8> <§cメッセージ§8> を使用してください",
-        "disabled_me": "§1テル §8§l» §r§cテルが無効になっています..."
+        "disabled_me": "§cテルが無効になっています..."
     },
     "tempban": {
         "broadcast": "§cシステム §8§l» §r§c{target} §7は §c{reason} §7により §c{time} §7の一時BANをされました",
@@ -2779,7 +2788,7 @@
         "levelup": "§7おめでとう！§9レベル {newLevel} §7に達しました",
         "temp_multiplier": "§7§9{boost}倍 §7の一時ブーストが §9{time} §7間有効です",
         "history": {
-            "empty": "§cXP §8§l» §r§c過去60日間の XP 履歴が見つかりませんでした...",
+            "empty": "§c過去60日間の XP 履歴が見つかりませんでした...",
             "header": "§cXP §8§l» §r§c{player} §7の XP 履歴 §8(§f{page}§8/§f{max}§8)",
             "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
@@ -2804,7 +2813,7 @@
         "offlineplayer": "§cプレイヤーはオフラインです",
         "command": "§cエラーが発生しました！",
         "noperm": "§cこのコマンドを使用する権限がありません...",
-        "invalid_page": "§cシステム §8§l» §r§c無効なページです。ページ数は §c{total} §cページのみです..."
+        "invalid_page": "§c無効なページです。ページ数は §c{total} §cページのみです..."
     },
     "tags": {
         "_prefix": "§bTags §8§l» §r",
@@ -3279,6 +3288,9 @@
         }
     },
     "cageswindow": {
+        "_noprefix": [
+            "title"
+        ],
         "_prefix": "§cケージ §8§l» §r",
         "invalid_minigame": "§cCages §8§l» §r§c無効なミニゲーム... 使用可能§8:§7 {minigames}",
         "title": "§7ケージ",
@@ -3728,7 +3740,7 @@
             "failed": "§cCaptcha認証に何度も失敗しました..."
         },
         "tip": {
-            "timer": "§9Captcha §8§l» §r§7残り時間§8:§c {seconds}s"
+            "timer": "§7残り時間§8:§c {seconds}s"
         },
         "map": {
             "item_name": "§eCaptchaマップ"
@@ -4915,6 +4927,9 @@
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
     "saturn.tops.metric.elo": "ELO",
     "youtube": {
+        "_noprefix": [
+            "usage"
+        ],
         "_prefix": "§fYou§cTube §8§l» §r",
         "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7§8/§7{label} §8<§7リンク§8> §7で動画を確認します{n}§fYou§cTube §8§l» §r§7タイトルまたは概要欄にIP §c{ip} §7を記載してください §8(§c{days}日§7以内の動画§8){tiers}",
         "not_configured": "§c現在YouTubeシステムは設定されていません...",

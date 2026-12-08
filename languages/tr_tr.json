@@ -25,8 +25,8 @@
             "fell_void_final": "{victim} §r§7boşluğa düştü §8(§cSon Öldürme§8)",
             "infected_by": "{victim} §r§7tarafından enfekte edildi {killer}",
             "eliminated_by": "{victim} §r§7tarafından elendi {killer}",
-            "team_eliminated": "§cBed§fWars §8§l» §r§7{team} §r§7takımı elendi!",
-            "enderchest_drop": "§cBed§fWars §8§l» §r§7{player} adlı oyuncunun ender sandığı eşyaları takım demirci ocağına düştü!"
+            "team_eliminated": "§7{team} §r§7takımı elendi!",
+            "enderchest_drop": "§7{player} adlı oyuncunun ender sandığı eşyaları takım demirci ocağına düştü!"
         },
         "bed": {
             "_prefix": "§cBed§fWars §8§l» §r",
@@ -87,7 +87,7 @@
         "custom": {
             "vip_only": "§cBed§fWars §8§l» §r§cYalnızca §7§o§lGalaxy§r§a+§c veya üzeri rütbeli oyuncular özel oda oluşturabilir! §oHemen al: https://loja.iakunamc.com",
             "created": "§cBed§fWars §8§l» §r§7Özel oda başarıyla oluşturuldu!",
-            "code": "§cBed§fWars §8§l» §r§7Oda kodu: §c{code}",
+            "code": "§cBed§fWars §8§l» §r§7Oda kodu§8: §c{code}",
             "join_hint": "§cBed§fWars §8§l» §r§7Diğer oyuncular §8/§7bw join §c{code} ile katılabilir",
             "create_failed": "§cBed§fWars §8§l» §r§cÖzel oda oluşturulamadı...",
             "settings_ignored": "§cBed§fWars §8§l» §r§cBazı ayarlar yok sayıldı...",
@@ -298,7 +298,7 @@
             "confirm_button": "§aOnayla",
             "cancel_button": "§cİptal"
         },
-        "tracker": "§8§l» §r§7Takip ediliyor §b{player} §8§l» §r§7Mesafe: §b{distance} §7blok",
+        "tracker": "§8§l» §r§7Takip ediliyor §b{player} §8§l» §r§7Mesafe§8: §b{distance} §7blok",
         "rejoin": {
             "_prefix": "§fSky§bWars §8§l» §r",
             "pending": "§7Devam eden bir maçtan ayrıldın...",
@@ -390,6 +390,9 @@
         }
     },
     "plot": {
+        "_noprefix": [
+            "popup"
+        ],
         "popup": {
             "_prefix": "§9Plot §8§l» §r",
             "owner": "§7Sahibi §9{owner} §8- §7Puan§8:§9 {rating}",
@@ -925,7 +928,7 @@
         "nav": {
             "back": "§c« Menüye dön",
             "prev_page": "§a« Önceki Sayfa",
-            "current_page": "§8» §fGeçerli sayfa",
+            "current_page": "§8§l» §r§fGeçerli sayfa",
             "next_page": "§aSonraki Sayfa »"
         },
         "cost_label": "§c{cost} Akuna"
@@ -942,7 +945,7 @@
         "_prefix": "§aEkonomi §8§l» §r",
         "tax_applied": "§c{tax} Akuna vergi uygulandı... Toplam borç: {total} Akuna",
         "history": {
-            "empty": "§6Ekonomi §8§l» §r§cSon 60 günde hiçbir işlem bulunamadı...",
+            "empty": "§cSon 60 günde hiçbir işlem bulunamadı...",
             "header": "§6Ekonomi §8§l» §r§6{player} §7İşlem Geçmişi §8(§f{page}§8/§f{max}§8)",
             "entry_gain": "§8- §a+{amount} Akunas §8| §f{reason} §8(§7Bakiye: {balance} §8| §7{date}§8)",
             "entry_loss": "§8- §c-{amount} Akunas §8| §f{reason} §8(§7Bakiye: {balance} §8| §7{date}§8)",
@@ -1136,7 +1139,7 @@
         },
         "nav": {
             "prev_page": "§a« Önceki Sayfa",
-            "current_page": "§8» §fGeçerli sayfa",
+            "current_page": "§8§l» §r§fGeçerli sayfa",
             "next_page": "§aSonraki Sayfa »"
         }
     },
@@ -1271,7 +1274,7 @@
         },
         "nav": {
             "prev_page": "§a« Önceki Sayfa",
-            "current_page": "§8» §fGeçerli sayfa",
+            "current_page": "§8§l» §r§fGeçerli sayfa",
             "next_page": "§aSonraki Sayfa »"
         }
     },
@@ -1356,7 +1359,7 @@
             "bot_easy": "§aKolay Bot",
             "bot_hacker": "§5Hacker Bot",
             "bot_hard": "§cZor Bot",
-            "bot_item": "§c§2Duels §cvs Bot{n}§7Yapay zekaya karşı antrenman yap{n}{n}§eZorluk seçmek için tıkla",
+            "bot_item": "§2§2Duels §cvs Bot{n}§7Yapay zekaya karşı antrenman yap{n}{n}§eZorluk seçmek için tıkla",
             "bot_kit_item": "{label} §8({difficulty}§8){n}{n}§eBaşlamak için tıkla",
             "bot_kit_title": "§2Bot {difficulty} §8§l» §r§7Kit Seç",
             "bot_medium": "§eOrta Bot",
@@ -1364,10 +1367,10 @@
             "bridge_item": "§cThe§9Bridge{n}§7Oynayan§8: §f{playing}{n}{n}§eOynamak için tıkla",
             "challenge_hint": "§2Duels §8§l» §r§7§8/§eduelar §8<§eoyuncu§8> §7veya §8/§edesafiar §8<§eoyuncu§8> <§emod§8> §8[§etur§8] [§ebahis§8] §7kullan",
             "challenge_item": "§eOyuncuya Meydan Oku{n}§7Turlu ve bahisli düellolar oluştur{n}{n}§f§8/§eduelar §8<§eoyuncu§8> §fkullan",
-            "format_1v1": "§aDüellolar 1v1",
+            "format_1v1": "§2Düellolar 1v1",
             "format_2v2": "§2Düellolar 2v2",
-            "format_3v3": "§eDüellolar 3v3",
-            "format_4v4": "§cDüellolar 4v4",
+            "format_3v3": "§2Düellolar 3v3",
+            "format_4v4": "§2Düellolar 4v4",
             "format_item": "{label}{n}§7Oynayan§8: §f{playing}{n}{n}§eMod seçmek için tıkla",
             "format_title": "§2Duels {format} §8§l» §r§7Mod Seç",
             "mode_item": "{label} {format}{n}§7Oynayan§8: §f{playing}{n}{n}§eSıraya katılmak için tıkla",
@@ -1558,7 +1561,7 @@
             "usage": "§cKullanım: §8/§c{label} open §8<§cisim§8>"
         },
         "usage": "§cKullanım: §8/§c{label} §8<§cbuy§8|§copen§8|§cdelete§8|§clist§8>",
-        "list_none": "§cSistem §8§l» §r§cHiç sırt çantan yok..."
+        "list_none": "§cHiç sırt çantan yok..."
     },
     "balance": {
         "_prefix": "§aEkonomi §8§l» §r",
@@ -1997,6 +2000,9 @@
             "success": "§7Sen ve §b{friend} §7artık arkadaşsınız!"
         },
         "add": {
+            "_noprefix": [
+                "request"
+            ],
             "_prefix": "§cSystem §8§l» §r",
             "already": "§c§b{target} §cile zaten arkadaşsın...",
             "expired": "§c§b{sender} §cadlı oyuncunun arkadaşlık isteğinin süresi doldu...",
@@ -2380,12 +2386,15 @@
             "usage": "§cKullanım: §8/§c{label} type §8<§cpublic§8|§cprivate§8|§cclosed§8>"
         },
         "invite": {
+            "_noprefix": [
+                "received"
+            ],
             "already_in_party": "§cBu oyuncu zaten bir partide...",
             "already_invited": "§cBu oyuncu zaten davet edildi...",
-            "expired": "§dParty §8§l» §r§c§d{sender} adlı oyuncudan gelen davetin süresi doldu...",
+            "expired": "§c§d{sender} adlı oyuncudan gelen davetin süresi doldu...",
             "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §dParty Daveti§8===-=-=-{n}§dParty §8§l» §r§d{player} §7seni partisine davet etti...{n}§dParty §8§l» §r§7Kabul için §a/party accept, red için §c/party deny kullan",
             "self": "§cKendini davet edemezsin...",
-            "sent": "§dParty §8§l» §r§7Davet §d{player}§7 adlı oyuncuya gönderildi!",
+            "sent": "§7Davet §d{player}§7 adlı oyuncuya gönderildi!",
             "usage": "§cKullanım: §8/§c{label} invite §8<§coyuncu§8>"
         },
         "accept": {
@@ -2393,7 +2402,7 @@
         },
         "deny": {
             "none": "§cBekleyen bir party davetin yok...",
-            "notify": "§dParty §8§l» §r§d{player} §7davetini reddetti...",
+            "notify": "§d{player} §7davetini reddetti...",
             "success": "§7Davet reddedildi!"
         },
         "usage": "§cKullanım: §8/§c{label} §8<§ccreate§8|§cjoin§8|§cleave§8|§ckick§8|§ctransfer§8|§cchat§8|§cinfo§8|§ctype§8|§cinvite§8|§caccept§8|§cdeny§8>"
@@ -2421,15 +2430,15 @@
     },
     "pin": {
         "add": {
-            "already": "§3Pin §8§l» §r§cZaten bir PIN'iniz var...",
-            "success": "§3Pin §8§l» §r§7PIN başarıyla eklendi!",
-            "usage": "§3Pin §8§l» §r§cKullanım: §8/§c{label} add §8<§c4 haneli PIN§8>",
+            "already": "§cZaten bir PIN'iniz var...",
+            "success": "§7PIN başarıyla eklendi!",
+            "usage": "§cKullanım: §8/§c{label} add §8<§c4 haneli PIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "change": {
-            "incorrect": "§3Pin §8§l» §r§cMevcut PIN yanlış...",
-            "success": "§3Pin §8§l» §r§7PIN başarıyla değiştirildi!",
-            "usage": "§3Pin §8§l» §r§cKullanım: §8/§c{label} change §8<§cmevcut PIN§8> <§cyeni PIN§8>",
+            "incorrect": "§cMevcut PIN yanlış...",
+            "success": "§7PIN başarıyla değiştirildi!",
+            "usage": "§cKullanım: §8/§c{label} change §8<§cmevcut PIN§8> <§cyeni PIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "discord": {
@@ -2453,9 +2462,9 @@
             "login": "§3Pin §8§l» §r§7Kimlik doğrulamayı tamamlamak için PIN'inizi sohbete yazın"
         },
         "remove": {
-            "incorrect": "§3Pin §8§l» §r§cYanlış PIN...",
-            "nopin": "§3Pin §8§l» §r§cPIN'iniz yok...",
-            "success": "§3Pin §8§l» §r§7PIN başarıyla kaldırıldı!",
+            "incorrect": "§cYanlış PIN...",
+            "nopin": "§cPIN'iniz yok...",
+            "success": "§7PIN başarıyla kaldırıldı!",
             "usage": "§cKullanım: §8/§c{label} remove §8<§cmevcut PIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
@@ -2584,7 +2593,7 @@
         "not_in_survival": "§cHayatta kalma modunda değilsin...",
         "not_repairable": "§cBu eşya onarılamaz...",
         "success": "§7§6{item} §7onarıldı ve §6{durability} §7dayanıklılık geri kazanıldı. Ücret: §c{cost} Akuna§7!",
-        "success_all": "§6Onarım §8§l» §r§7§6{items} §7eşya onarıldı ve toplam §6{durability} §7dayanıklılık geri kazanıldı. Ücret: §c{cost} Akuna§7!"
+        "success_all": "§7§6{items} §7eşya onarıldı ve toplam §6{durability} §7dayanıklılık geri kazanıldı. Ücret: §c{cost} Akuna§7!"
     },
     "report": {
         "_prefix": "§cSistem §8§l» §r",
@@ -2621,7 +2630,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7Öldürme§8:§b {kills}{n}{right}§8§l» §r§7Ölüm§8:§b {deaths}{n}{right}§8§l» §r§7Seri§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fBilgi §8===-=-=-=-{n}§cSistem §8» §r§7IP§8:§c iakunamc.com{n}§cSistem §8» §r§7Port§8:§c 19132{n}{n}§cSistem §8» §r§7Web sitesi§8:§c https://www.iakunamc.com{n}§cSistem §8» §r§7Yetkili Başvurusu§8:§c https://staff.iakunamc.com{n}§cSistem §8» §r§7Market§8:§c https://loja.iakunamc.com{n}§cSistem §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 abone §a+ §7Tanıtım videosu{n}§fMini§cYT §8» §r§750 abone §a+ §7Tanıtım videosu{n}§cYT§fmirin §8» §r§70 abone §a+ §7Tanıtım videosu{n}§cNotlar §8» §r§7IP'yi başlığa/açıklamaya koy ve rütbeni korumak için ayda bir sunucuyu tanıt{n}§fYou§cTube §8» §r§7Etiketini otomatik almak için §8/§7yt §8<§7link§8> §7kullan",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fBilgi §8===-=-=-=-{n}§cSistem §8§l» §r§7IP§8:§c iakunamc.com{n}§cSistem §8§l» §r§7Port§8:§c 19132{n}{n}§cSistem §8§l» §r§7Web sitesi§8:§c https://www.iakunamc.com{n}§cSistem §8§l» §r§7Yetkili Başvurusu§8:§c https://staff.iakunamc.com{n}§cSistem §8§l» §r§7Market§8:§c https://loja.iakunamc.com{n}§cSistem §8§l» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8§l» §r§7300 abone §a+ §7Tanıtım videosu{n}§fMini§cYT §8§l» §r§750 abone §a+ §7Tanıtım videosu{n}§cYT§fmirin §8§l» §r§70 abone §a+ §7Tanıtım videosu{n}§cNotlar §8§l» §r§7IP'yi başlığa/açıklamaya koy ve rütbeni korumak için ayda bir sunucuyu tanıt{n}§fYou§cTube §8§l» §r§7Etiketini otomatik almak için §8/§7yt §8<§7link§8> §7kullan",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSunucu bakımda{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSunucu zorunlu bir kapanma yaşadı...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSistem §8§l» §r§7Sunucu şu anda DDoS saldırısı altında...{n}§7Korumamız saldırıyı hafifletiyor. Gerekli korumalar etkinleştirildi ancak hala gecikme veya kopma olabilir{n}§cSistem §8§l» §r§7Destek§8: §chttps://discord.iakunamc.com",
@@ -2700,8 +2709,8 @@
         "pending": "§cBu oyuncunun zaten bekleyen bir taşıma isteği var...",
         "request": {
             "_prefix": "",
-            "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §6Taşıma İsteği §8===-=-=-{n}§cSistem §8§l » §r§6{sender} §7seni taşımak istiyor...{n}§cSistem §8§l » §r§7Kabul için §a/sitaccept, red için §c/sitdeny kullan",
-            "sent": "§cSistem §8§l » §r§7Taşıma isteği §c{target}§7 adlı oyuncuya gönderildi!"
+            "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §6Taşıma İsteği §8===-=-=-{n}§cSistem §8§l »§r §r§6{sender} §7seni taşımak istiyor...{n}§cSistem §8§l »§r §r§7Kabul için §a/sitaccept, red için §c/sitdeny kullan",
+            "sent": "§cSistem §8§l »§r §r§7Taşıma isteği §c{target}§7 adlı oyuncuya gönderildi!"
         },
         "self": "§cKendine istek gönderemezsin...",
         "success": "§7Başarıyla oturdun!",
@@ -2726,7 +2735,7 @@
         "player": "§1{sender} §8§l»§r§7 Sen§8:§7 {msg}",
         "sender": "§7Sen §8§l»§r§1 {player}§8:§7 {msg}",
         "usage": "§cKullanım: §8/§c{label} §8<§coyuncu§8> <§cmesaj§8>",
-        "disabled_me": "§1Tell §8§l» §r§cTell'in devre dışı..."
+        "disabled_me": "§cTell'in devre dışı..."
     },
     "tempban": {
         "broadcast": "§cSistem §8§l» §r§c{target} §7§c{time} §7süreyle §c{reason} nedeniyle §cgeçici olarak yasaklandı",
@@ -2779,7 +2788,7 @@
         "levelup": "§7Tebrikler! §9{newLevel}. seviyeye ulaştın",
         "temp_multiplier": "§7§9{time} §7süreyle geçici bir §9{boost}x §7çoğaltıcın var",
         "history": {
-            "empty": "§cXP §8§l» §r§cSon 60 günde hiçbir XP kaydı bulunamadı...",
+            "empty": "§cSon 60 günde hiçbir XP kaydı bulunamadı...",
             "header": "§cXP §8§l» §r§c{player} §7XP Geçmişi §8(§f{page}§8/§f{max}§8)",
             "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
@@ -2804,7 +2813,7 @@
         "offlineplayer": "§cOyuncu çevrimdışı",
         "command": "§cAh hayır, bir hata oluştu!",
         "noperm": "§cBu komutu kullanma yetkin yok...",
-        "invalid_page": "§cSistem §8§l» §r§cGeçersiz sayfa, yalnızca §c{total} §csayfa var..."
+        "invalid_page": "§cGeçersiz sayfa, yalnızca §c{total} §csayfa var..."
     },
     "tags": {
         "_prefix": "§bTags §8§l» §r",
@@ -3279,6 +3288,9 @@
         }
     },
     "cageswindow": {
+        "_noprefix": [
+            "title"
+        ],
         "_prefix": "§cKafesler §8§l» §r",
         "invalid_minigame": "§cGeçersiz minigame... Mevcut§8:§7 {minigames}",
         "title": "§7Kafesler",
@@ -3728,7 +3740,7 @@
             "failed": "§cCaptcha'yı çok fazla kez yanlış yaptın..."
         },
         "tip": {
-            "timer": "§9Captcha §8§l» §r§7Kalan süre§8:§c {seconds}s"
+            "timer": "§7Kalan süre§8:§c {seconds}s"
         },
         "map": {
             "item_name": "§eCaptcha Haritası"
@@ -3808,8 +3820,8 @@
             "title": "§8Oyuncuya Işınlan",
             "no_players": "§cIşınlanacak hayatta oyuncu yok...",
             "team_icon": "{team} §7({count})",
-            "team_player_head": "{team} §8- §f{player}{n}§7Can: §c{hp} HP{n}§eIşınlanmak için tıkla",
-            "player_head": "§a{player}{n}§7Can: §c{hp} HP{n}§eIşınlanmak için tıkla",
+            "team_player_head": "{team} §8- §f{player}{n}§7Can§8: §c{hp} HP{n}§eIşınlanmak için tıkla",
+            "player_head": "§a{player}{n}§7Can§8: §c{hp} HP{n}§eIşınlanmak için tıkla",
             "player_unavailable": "§cBu oyuncu artık müsait değil..."
         },
         "teleported": "§e{player} §aoyuncusuna ışınlandın!"
@@ -4915,6 +4927,9 @@
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
     "saturn.tops.metric.elo": "ELO",
     "youtube": {
+        "_noprefix": [
+            "usage"
+        ],
         "_prefix": "§fYou§cTube §8§l» §r",
         "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Videonu doğrulamak için §8/§7{label} §8<§7link§8> §7kullan{n}§fYou§cTube §8§l» §r§7Başlık veya açıklamaya §c{ip} §7IP'sini ekle §8(§7en fazla §c{days} günlük §7video§8){tiers}",
         "not_configured": "§cYouTube sistemi şu anda yapılandırılmamış...",

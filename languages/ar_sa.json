@@ -25,8 +25,8 @@
             "fell_void_final": "§7سقط {victim} §r§7في الفراغ §8(§cقتلة نهائية§8)",
             "infected_by": "§7أُصيب {victim} §r§7بالعدوى من {killer}",
             "eliminated_by": "§7تم القضاء على {victim} §r§7بواسطة {killer}",
-            "team_eliminated": "§cBed§fWars §8§l» §r§7تم القضاء على فريق {team} §r§7!",
-            "enderchest_drop": "§cBed§fWars §8§l» §r§7سقطت أغراض صندوق النهاية الخاص بـ {player} §7عند منصة الفريق!"
+            "team_eliminated": "§7تم القضاء على فريق {team} §r§7!",
+            "enderchest_drop": "§7سقطت أغراض صندوق النهاية الخاص بـ {player} §7عند منصة الفريق!"
         },
         "bed": {
             "_prefix": "§cBed§fWars §8§l» §r",
@@ -390,6 +390,9 @@
         }
     },
     "plot": {
+        "_noprefix": [
+            "popup"
+        ],
         "popup": {
             "_prefix": "§9Plot §8§l» §r",
             "owner": "§7ملكية §9{owner} §8- §7التقييم§8:§9 {rating}",
@@ -925,7 +928,7 @@
         "nav": {
             "back": "§c« العودة للقائمة",
             "prev_page": "§a« الصفحة السابقة",
-            "current_page": "§8» §fالصفحة الحالية",
+            "current_page": "§8§l» §r§fالصفحة الحالية",
             "next_page": "§aالصفحة التالية »"
         },
         "cost_label": "§c{cost} أكونا"
@@ -942,7 +945,7 @@
         "_prefix": "§aالاقتصاد §8§l» §r",
         "tax_applied": "§cتم تطبيق ضريبة قدرها {tax} أكونا... إجمالي المخصوم: {total} أكونا",
         "history": {
-            "empty": "§6الاقتصاد §8§l» §r§cلم يتم العثور على معاملات في آخر 60 يوماً...",
+            "empty": "§cلم يتم العثور على معاملات في آخر 60 يوماً...",
             "header": "§6الاقتصاد §8§l» §r§7سجل معاملات §6{player} §8(§f{page}§8/§f{max}§8)",
             "entry_gain": "§8- §a+{amount} Akunas §8| §f{reason} §8(§7الرصيد: {balance} §8| §7{date}§8)",
             "entry_loss": "§8- §c-{amount} Akunas §8| §f{reason} §8(§7الرصيد: {balance} §8| §7{date}§8)",
@@ -1136,7 +1139,7 @@
         },
         "nav": {
             "prev_page": "§a« الصفحة السابقة",
-            "current_page": "§8» §fالصفحة الحالية",
+            "current_page": "§8§l» §r§fالصفحة الحالية",
             "next_page": "§aالصفحة التالية »"
         }
     },
@@ -1271,7 +1274,7 @@
         },
         "nav": {
             "prev_page": "§a« الصفحة السابقة",
-            "current_page": "§8» §fالصفحة الحالية",
+            "current_page": "§8§l» §r§fالصفحة الحالية",
             "next_page": "§aالصفحة التالية »"
         }
     },
@@ -1356,7 +1359,7 @@
             "bot_easy": "§aبوت سهل",
             "bot_hacker": "§5بوت هاكر",
             "bot_hard": "§cبوت صعب",
-            "bot_item": "§cمبارزات ضد البوت{n}§7تدرب ضد الذكاء الاصطناعي{n}{n}§eانقر لاختيار الصعوبة",
+            "bot_item": "§2مبارزات ضد البوت{n}§7تدرب ضد الذكاء الاصطناعي{n}{n}§eانقر لاختيار الصعوبة",
             "bot_kit_item": "{label} §8({difficulty}§8){n}{n}§eانقر للبدء",
             "bot_kit_title": "§2بوت {difficulty} §8§l» §r§7اختر العتاد",
             "bot_medium": "§eبوت متوسط",
@@ -1364,10 +1367,10 @@
             "bridge_item": "§cThe§9Bridge{n}§7يلعبون§8: §f{playing}{n}{n}§eانقر للعب",
             "challenge_hint": "§2Duels §8§l» §r§7استخدم §8/§eduelar §8<§eلاعب§8> §7أو §8/§edesafiar §8<§eلاعب§8> <§eالوضع§8> §8[§eالجولات§8] [§eالرهان§8]",
             "challenge_item": "§eتحدي لاعب{n}§7أنشئ مبارزات بجولات ورهانات{n}{n}§fاستخدم §8/§eduelar §8<§eلاعب§8>",
-            "format_1v1": "§aDuels 1v1",
+            "format_1v1": "§2Duels 1v1",
             "format_2v2": "§2Duels 2v2",
-            "format_3v3": "§eDuels 3v3",
-            "format_4v4": "§cDuels 4v4",
+            "format_3v3": "§2Duels 3v3",
+            "format_4v4": "§2Duels 4v4",
             "format_item": "{label}{n}§7يلعبون§8: §f{playing}{n}{n}§eانقر لاختيار الوضع",
             "format_title": "§2Duels {format} §8§l» §r§7اختر الوضع",
             "mode_item": "{label} {format}{n}§7يلعبون§8: §f{playing}{n}{n}§eانقر للانضمام للطابور",
@@ -1558,7 +1561,7 @@
             "usage": "§cاستخدم §8/§c{label} open §8<§cاسم§8>"
         },
         "usage": "§cاستخدم §8/§c{label} §8<§cbuy§8|§copen§8|§cdelete§8|§clist§8>",
-        "list_none": "§cالنظام §8§l» §r§cليس لديك أي حقيبة..."
+        "list_none": "§cليس لديك أي حقيبة..."
     },
     "balance": {
         "_prefix": "§aالاقتصاد §8§l» §r",
@@ -1997,6 +2000,9 @@
             "success": "§7أنت و §b{friend} §7أصبحتما صديقين الآن!"
         },
         "add": {
+            "_noprefix": [
+                "request"
+            ],
             "_prefix": "§cالنظام §8§l» §r",
             "already": "§cأنت بالفعل صديق لـ §b{target}§c...",
             "expired": "§cانتهت صلاحية طلب الصداقة من §b{sender}§c...",
@@ -2380,12 +2386,15 @@
             "usage": "§cاستخدم §8/§c{label} type §8<§cpublic§8|§cprivate§8|§cclosed§8>"
         },
         "invite": {
+            "_noprefix": [
+                "received"
+            ],
             "already_in_party": "§cهذا اللاعب في مجموعة بالفعل...",
             "already_invited": "§cهذا اللاعب تمت دعوته بالفعل...",
-            "expired": "§dالمجموعة §8§l» §r§cانتهت صلاحية دعوة §d{sender}§7...",
+            "expired": "§cانتهت صلاحية دعوة §d{sender}§7...",
             "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §dدعوة مجموعة§8===-=-=-{n}§dالمجموعة §8§l» §r§d{player} §7دعاك إلى مجموعته...{n}§dالمجموعة §8§l» §r§7استخدم §a/party accept للقبول §7أو §c/party deny للرفض",
             "self": "§cلا يمكنك دعوة نفسك...",
-            "sent": "§dالمجموعة §8§l» §r§7تم إرسال الدعوة إلى §d{player}§7!",
+            "sent": "§7تم إرسال الدعوة إلى §d{player}§7!",
             "usage": "§cاستخدم §8/§c{label} invite §8<§cلاعب§8>"
         },
         "accept": {
@@ -2393,7 +2402,7 @@
         },
         "deny": {
             "none": "§cليس لديك أي دعوة مجموعة معلقة...",
-            "notify": "§dالمجموعة §8§l» §r§d{player} §7رفض دعوتك...",
+            "notify": "§d{player} §7رفض دعوتك...",
             "success": "§7تم رفض الدعوة!"
         },
         "usage": "§cاستخدم §8/§c{label} §8<§ccreate§8|§cjoin§8|§cleave§8|§ckick§8|§ctransfer§8|§cchat§8|§cinfo§8|§ctype§8|§cinvite§8|§caccept§8|§cdeny§8>"
@@ -2421,15 +2430,15 @@
     },
     "pin": {
         "add": {
-            "already": "§3Pin §8§l» §r§cلديك بالفعل رقم PIN...",
-            "success": "§3Pin §8§l» §r§7تمت إضافة PIN بنجاح!",
-            "usage": "§3Pin §8§l» §r§cاستخدم §8/§c{label} add §8<§cرمز PIN المكون من 4 أرقام§8>",
+            "already": "§cلديك بالفعل رقم PIN...",
+            "success": "§7تمت إضافة PIN بنجاح!",
+            "usage": "§cاستخدم §8/§c{label} add §8<§cرمز PIN المكون من 4 أرقام§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "change": {
-            "incorrect": "§3Pin §8§l» §r§cرمز PIN الحالي غير صحيح...",
-            "success": "§3Pin §8§l» §r§7تم تغيير PIN بنجاح!",
-            "usage": "§3Pin §8§l» §r§cاستخدم §8/§c{label} change §8<§cPIN الحالي§8> <§cPIN الجديد§8>",
+            "incorrect": "§cرمز PIN الحالي غير صحيح...",
+            "success": "§7تم تغيير PIN بنجاح!",
+            "usage": "§cاستخدم §8/§c{label} change §8<§cPIN الحالي§8> <§cPIN الجديد§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "discord": {
@@ -2453,9 +2462,9 @@
             "login": "§3Pin §8§l» §r§7أدخل رقم PIN الخاص بك في الدردشة لإكمال المصادقة"
         },
         "remove": {
-            "incorrect": "§3Pin §8§l» §r§cرمز PIN غير صحيح...",
-            "nopin": "§3Pin §8§l» §r§cليس لديك رقم PIN...",
-            "success": "§3Pin §8§l» §r§7تمت إزالة PIN بنجاح!",
+            "incorrect": "§cرمز PIN غير صحيح...",
+            "nopin": "§cليس لديك رقم PIN...",
+            "success": "§7تمت إزالة PIN بنجاح!",
             "usage": "§cاستخدم §8/§c{label} remove §8<§cPIN الحالي§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
@@ -2584,7 +2593,7 @@
         "not_in_survival": "§cأنت لست في طور البقاء...",
         "not_repairable": "§cهذه الأداة لا يمكن إصلاحها...",
         "success": "§7أصلحت §6{item} §7واستعدت §6{durability} §7متانة مقابل §c{cost} أكونا§7!",
-        "success_all": "§6الإصلاح §8§l» §r§7أصلحت §6{items} §7أدوات واستعدت §6{durability} §7متانة إجمالية مقابل §c{cost} أكونا§7!"
+        "success_all": "§7أصلحت §6{items} §7أدوات واستعدت §6{durability} §7متانة إجمالية مقابل §c{cost} أكونا§7!"
     },
     "report": {
         "_prefix": "§cالنظام §8§l» §r",
@@ -2621,7 +2630,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7القتلى§8:§b {kills}{n}{right}§8§l» §r§7الوفيات§8:§b {deaths}{n}{right}§8§l» §r§7السلسلة§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fمعلومات §8===-=-=-=-{n}§cالنظام §8» §r§7IP§8:§c iakunamc.com{n}§cالنظام §8» §r§7المنفذ§8:§c 19132{n}{n}§cالنظام §8» §r§7الموقع§8:§c https://www.iakunamc.com{n}§cالنظام §8» §r§7طلب انضمام للطاقم§8:§c https://staff.iakunamc.com{n}§cالنظام §8» §r§7المتجر§8:§c https://loja.iakunamc.com{n}§cالنظام §8» §r§7الديسكورد§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 مشترك §a+ §7فيديو ترويجي{n}§fMini§cYT §8» §r§750 مشترك §a+ §7فيديو ترويجي{n}§cYT§fmirin §8» §r§70 مشترك §a+ §7فيديو ترويجي{n}§cملاحظات §8» §r§7ضع IP في العنوان/الوصف وروج للخادم مرة شهريًا للحفاظ على رتبتك{n}§fYou§cTube §8» §r§7استخدم §8/§7yt §8<§7الرابط§8> §7للحصول على الوسم تلقائيا",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fمعلومات §8===-=-=-=-{n}§cالنظام §8§l» §r§7IP§8:§c iakunamc.com{n}§cالنظام §8§l» §r§7المنفذ§8:§c 19132{n}{n}§cالنظام §8§l» §r§7الموقع§8:§c https://www.iakunamc.com{n}§cالنظام §8§l» §r§7طلب انضمام للطاقم§8:§c https://staff.iakunamc.com{n}§cالنظام §8§l» §r§7المتجر§8:§c https://loja.iakunamc.com{n}§cالنظام §8§l» §r§7الديسكورد§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8§l» §r§7300 مشترك §a+ §7فيديو ترويجي{n}§fMini§cYT §8§l» §r§750 مشترك §a+ §7فيديو ترويجي{n}§cYT§fmirin §8§l» §r§70 مشترك §a+ §7فيديو ترويجي{n}§cملاحظات §8§l» §r§7ضع IP في العنوان/الوصف وروج للخادم مرة شهريًا للحفاظ على رتبتك{n}§fYou§cTube §8§l» §r§7استخدم §8/§7yt §8<§7الرابط§8> §7للحصول على الوسم تلقائيا",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cالخادم تحت الصيانة{n}§cالديسكورد: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cتعرض الخادم لإيقاف قسري...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cالنظام §8§l» §r§7الخادم يتعرض حاليًا لهجوم DDoS...{n}§7حمايتنا تخفف الهجوم بالفعل. تم تفعيل الحماية اللازمة، لكن قد يستمر وجود تأخير أو انقطاع{n}§cالنظام §8§l» §r§7الدعم§8: §chttps://discord.iakunamc.com",
@@ -2649,8 +2658,8 @@
             "success": "§7اشتريت §e{quantity}§7x {item} مقابل §c{price} أكونا §7من §e{owner}",
             "_prefix": "§eالمتجر §8§l» §r"
         },
-        "chest_access_denied": "§eالمتجر §8§l» §r§cفقط مالك المتجر يمكنه الوصول لهذا الصندوق...",
-        "chest_not_found": "§eالمتجر §8§l» §r§cصندوق المتجر غير موجود...",
+        "chest_access_denied": "§cفقط مالك المتجر يمكنه الوصول لهذا الصندوق...",
+        "chest_not_found": "§cصندوق المتجر غير موجود...",
         "create": {
             "chest_not_found": "§cضع صندوقًا خلف/تحت اللافتة...",
             "error": "§cخطأ في إنشاء المتجر...",
@@ -2660,16 +2669,16 @@
             "success": "§7تم إنشاء المتجر بنجاح!",
             "_prefix": "§eالمتجر §8§l» §r"
         },
-        "inventory_full": "§eالمتجر §8§l» §r§cالحقيبة ممتلئة...",
-        "not_in_survival": "§eالمتجر §8§l» §r§cأنت لست في طور البقاء...",
+        "inventory_full": "§cالحقيبة ممتلئة...",
+        "not_in_survival": "§cأنت لست في طور البقاء...",
         "owner": {
             "notify_purchase": "§e{seller} §7باع §e{quantity}§7x {item} مقابل §c{price} أكونا§7!",
             "notify_sale": "§e{buyer} §7اشترى §e{quantity}§7x {item} مقابل §c{price} أكونا§7!",
             "_prefix": "§eالمتجر §8§l» §r"
         },
-        "purchase_error": "§eالمتجر §8§l» §r§cخطأ في معالجة الشراء...",
-        "purchase_summary": "§eالمتجر §8§l» §r§7اشتريت {items} بمجموع §c{total} أكونا§7!",
-        "self_interact": "§eالمتجر §8§l» §r§cلا يمكنك التفاعل مع متجرك الخاص...",
+        "purchase_error": "§cخطأ في معالجة الشراء...",
+        "purchase_summary": "§7اشتريت {items} بمجموع §c{total} أكونا§7!",
+        "self_interact": "§cلا يمكنك التفاعل مع متجرك الخاص...",
         "sell": {
             "chest_full": "§cصندوق المتجر ممتلئ...",
             "insufficient_items": "§cليس لديك عناصر كافية...",
@@ -2726,7 +2735,7 @@
         "player": "§1{sender} §8§l»§r§7 أنت§8:§7 {msg}",
         "sender": "§7أنت §8§l»§r§1 {player}§8:§7 {msg}",
         "usage": "§cاستخدم §8/§c{label} §8<§cلاعب§8> <§cرسالة§8>",
-        "disabled_me": "§1الهمس §8§l» §r§cهمسك معطل..."
+        "disabled_me": "§cهمسك معطل..."
     },
     "tempban": {
         "broadcast": "§cالنظام §8§l» §r§c{target} §7تم §cحظره مؤقتًا §7لمدة §c{time} §7بسبب §c{reason}",
@@ -2779,7 +2788,7 @@
         "levelup": "§7تهانينا! وصلت إلى المستوى §9{newLevel}",
         "temp_multiplier": "§7لديك دفعة مؤقتة §9{boost}x §7نشطة لمدة §9{time}",
         "history": {
-            "empty": "§cXP §8§l» §r§cلم يتم العثور على سجلات XP في آخر 60 يوماً...",
+            "empty": "§cلم يتم العثور على سجلات XP في آخر 60 يوماً...",
             "header": "§cXP §8§l» §r§7سجل XP للاعب §c{player} §8(§f{page}§8/§f{max}§8)",
             "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
@@ -2804,7 +2813,7 @@
         "offlineplayer": "§cاللاعب غير متصل",
         "command": "§cحدث خطأ!",
         "noperm": "§cليس لديك صلاحية لاستخدام هذا الأمر...",
-        "invalid_page": "§cالنظام §8§l» §r§cصفحة غير صالحة، يوجد §c{total} §cصفحات فقط..."
+        "invalid_page": "§cصفحة غير صالحة، يوجد §c{total} §cصفحات فقط..."
     },
     "tags": {
         "_prefix": "§bTags §8§l» §r",
@@ -3279,6 +3288,9 @@
         }
     },
     "cageswindow": {
+        "_noprefix": [
+            "title"
+        ],
         "_prefix": "§cالأقفاص §8§l» §r",
         "invalid_minigame": "§cلعبة غير صالحة... المتاحة§8:§7 {minigames}",
         "title": "§7الأقفاص",
@@ -3728,7 +3740,7 @@
             "failed": "§cلقد فشلت في الكابتشا مرات عديدة..."
         },
         "tip": {
-            "timer": "§9Captcha §8§l» §r§7الوقت المتبقي§8:§c {seconds}s"
+            "timer": "§7الوقت المتبقي§8:§c {seconds}s"
         },
         "map": {
             "item_name": "§eخريطة الكابتشا"
@@ -4915,6 +4927,9 @@
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
     "saturn.tops.metric.elo": "ELO",
     "youtube": {
+        "_noprefix": [
+            "usage"
+        ],
         "_prefix": "§fYou§cTube §8§l» §r",
         "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7استخدم §8/§7{label} §8<§7الرابط§8> §7للتحقق من الفيديو{n}§fYou§cTube §8§l» §r§7ضع عنوان §c{ip} §7في العنوان أو الوصف §8(§7فيديو حتى §c{days} يوما§8){tiers}",
         "not_configured": "§cنظام يوتيوب غير مهيأ حاليا...",

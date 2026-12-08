@@ -25,8 +25,8 @@
             "fell_void_final": "{victim} §r§7est tombé(e) dans le vide §8(§cKill Final§8)",
             "infected_by": "{victim} §r§7a été infecté(e) par {killer}",
             "eliminated_by": "{victim} §r§7a été éliminé(e) par {killer}",
-            "team_eliminated": "§cBed§fWars §8§l» §r§7L'équipe {team} §r§7a été éliminée!",
-            "enderchest_drop": "§cBed§fWars §8§l» §r§7Les objets de l'enderchest de {player} §7ont été déposés dans la forge!"
+            "team_eliminated": "§7L'équipe {team} §r§7a été éliminée!",
+            "enderchest_drop": "§7Les objets de l'enderchest de {player} §7ont été déposés dans la forge!"
         },
         "bed": {
             "_prefix": "§cBed§fWars §8§l» §r",
@@ -87,7 +87,7 @@
         "custom": {
             "vip_only": "§cBed§fWars §8§l» §r§cSeuls les joueurs avec le vip §7§o§lGalaxy§r§a+§c ou supérieur peuvent créer des salles personnalisées! §oAcquérez le vôtre sur https://loja.iakunamc.com",
             "created": "§cBed§fWars §8§l» §r§7Salle personnalisée créée avec succès!",
-            "code": "§cBed§fWars §8§l» §r§7Code de la salle: §c{code}",
+            "code": "§cBed§fWars §8§l» §r§7Code de la salle§8: §c{code}",
             "join_hint": "§cBed§fWars §8§l» §r§7D'autres joueurs peuvent rejoindre avec §8/§7bw rejoindre §c{code}",
             "create_failed": "§cBed§fWars §8§l» §r§cImpossible de créer la salle personnalisée...",
             "settings_ignored": "§cBed§fWars §8§l» §r§cCertains paramètres ont été ignorés...",
@@ -298,7 +298,7 @@
             "confirm_button": "§aConfirmer",
             "cancel_button": "§cAnnuler"
         },
-        "tracker": "§8§l» §r§7Suivi de §b{player} §8§l» §r§7Distance: §b{distance} §7blocs",
+        "tracker": "§8§l» §r§7Suivi de §b{player} §8§l» §r§7Distance§8: §b{distance} §7blocs",
         "rejoin": {
             "_prefix": "§fSky§bWars §8§l» §r",
             "pending": "§7Vous avez quitté une partie en cours...",
@@ -390,6 +390,9 @@
         }
     },
     "plot": {
+        "_noprefix": [
+            "popup"
+        ],
         "popup": {
             "_prefix": "§9Plot §8§l» §r",
             "owner": "§7Propriété de §9{owner} §8- §7Note§8:§9 {rating}",
@@ -925,7 +928,7 @@
         "nav": {
             "back": "§c« Retour au menu",
             "prev_page": "§a« Page Précédente",
-            "current_page": "§8» §fPage actuelle",
+            "current_page": "§8§l» §r§fPage actuelle",
             "next_page": "§aPage Suivante »"
         },
         "cost_label": "§c{cost} Akunas"
@@ -942,7 +945,7 @@
         "_prefix": "§aÉconomie §8§l» §r",
         "tax_applied": "§cUne taxe de {tax} Akunas a été appliquée... Total débité: {total} Akunas",
         "history": {
-            "empty": "§6Économie §8§l» §r§cAucune transaction trouvée au cours des 60 derniers jours...",
+            "empty": "§cAucune transaction trouvée au cours des 60 derniers jours...",
             "header": "§6Économie §8§l» §r§7Historique de §6{player} §8(§f{page}§8/§f{max}§8)",
             "entry_gain": "§8- §a+{amount} Akunas §8| §f{reason} §8(§7Solde: {balance} §8| §7{date}§8)",
             "entry_loss": "§8- §c-{amount} Akunas §8| §f{reason} §8(§7Solde: {balance} §8| §7{date}§8)",
@@ -1136,7 +1139,7 @@
         },
         "nav": {
             "prev_page": "§a« Page précédente",
-            "current_page": "§8» §fPage actuelle",
+            "current_page": "§8§l» §r§fPage actuelle",
             "next_page": "§aPage suivante »"
         }
     },
@@ -1271,7 +1274,7 @@
         },
         "nav": {
             "prev_page": "§a« Page précédente",
-            "current_page": "§8» §fPage actuelle",
+            "current_page": "§8§l» §r§fPage actuelle",
             "next_page": "§aPage suivante »"
         }
     },
@@ -1356,7 +1359,7 @@
             "bot_easy": "§aBot Facile",
             "bot_hacker": "§5Bot Hacker",
             "bot_hard": "§cBot Difficile",
-            "bot_item": "§c§2Duels §cvs Bot{n}§7Entraînez-vous contre l'IA{n}{n}§eCliquez pour choisir la difficulté",
+            "bot_item": "§2§2Duels §cvs Bot{n}§7Entraînez-vous contre l'IA{n}{n}§eCliquez pour choisir la difficulté",
             "bot_kit_item": "{label} §8({difficulty}§8){n}{n}§eCliquez pour commencer",
             "bot_kit_title": "§2Bot {difficulty} §8§l» §r§7Choisir un Kit",
             "bot_medium": "§eBot Moyen",
@@ -1364,10 +1367,10 @@
             "bridge_item": "§cThe§9Bridge{n}§7En jeu§8: §f{playing}{n}{n}§eCliquez pour jouer",
             "challenge_hint": "§2Duels §8§l» §r§7Utilisez §8/§eduelar §8<§ejoueur§8> §7ou §8/§edesafiar §8<§ejoueur§8> <§emode§8> §8[§emanches§8] [§emise§8]",
             "challenge_item": "§eDéfier un Joueur{n}§7Créez des duels avec manches et mise{n}{n}§fUtilisez §8/§eduelar §8<§ejoueur§8>",
-            "format_1v1": "§aDuels 1v1",
+            "format_1v1": "§2Duels 1v1",
             "format_2v2": "§2Duels 2v2",
-            "format_3v3": "§eDuels 3v3",
-            "format_4v4": "§cDuels 4v4",
+            "format_3v3": "§2Duels 3v3",
+            "format_4v4": "§2Duels 4v4",
             "format_item": "{label}{n}§7En jeu§8: §f{playing}{n}{n}§eCliquez pour choisir le mode",
             "format_title": "§2Duels {format} §8§l» §r§7Choisir un Mode",
             "mode_item": "{label} {format}{n}§7En jeu§8: §f{playing}{n}{n}§eCliquez pour rejoindre la file",
@@ -1558,7 +1561,7 @@
             "usage": "§cUtilisez §8/§c{label} open §8<§cnom§8>"
         },
         "usage": "§cUtilisez §8/§c{label} §8<§cbuy§8|§copen§8|§cdelete§8|§clist§8>",
-        "list_none": "§cSystème §8§l» §r§cVous ne possédez aucun sac..."
+        "list_none": "§cVous ne possédez aucun sac..."
     },
     "balance": {
         "_prefix": "§aÉconomie §8§l» §r",
@@ -1997,6 +2000,9 @@
             "success": "§7Vous et §b{friend} §7êtes maintenant amis!"
         },
         "add": {
+            "_noprefix": [
+                "request"
+            ],
             "_prefix": "§cSystem §8§l» §r",
             "already": "§cVous êtes déjà ami(e) avec §b{target}§c...",
             "expired": "§cLa demande d'ami de §b{sender} §ca expiré...",
@@ -2380,12 +2386,15 @@
             "usage": "§cUtilisez §8/§c{label} type §8<§cpublic§8|§cprivate§8|§cclosed§8>"
         },
         "invite": {
+            "_noprefix": [
+                "received"
+            ],
             "already_in_party": "§cCe joueur est déjà dans une party...",
             "already_invited": "§cCe joueur a déjà été invité...",
-            "expired": "§dParty §8§l» §r§cL'invitation de §d{sender} §7a expiré...",
+            "expired": "§cL'invitation de §d{sender} §7a expiré...",
             "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §dInvitation de Party§8===-=-=-{n}§dParty §8§l» §r§d{player} §7vous a invité dans la party...{n}§dParty §8§l» §r§7Utilisez §a/party aceitar §7pour accepter §7ou §c/party recusar §7pour refuser",
             "self": "§cVous ne pouvez pas vous inviter...",
-            "sent": "§dParty §8§l» §r§7Invitation envoyée à §d{player}§7!",
+            "sent": "§7Invitation envoyée à §d{player}§7!",
             "usage": "§cUtilisez §8/§c{label} invite §8<§cjoueur§8>"
         },
         "accept": {
@@ -2393,7 +2402,7 @@
         },
         "deny": {
             "none": "§cVous n'avez aucune invitation de party en attente...",
-            "notify": "§dParty §8§l» §r§d{player} §7a refusé votre invitation...",
+            "notify": "§d{player} §7a refusé votre invitation...",
             "success": "§7Invitation refusée!"
         },
         "usage": "§cUtilisez §8/§c{label} §8<§ccreate§8|§cjoin§8|§cleave§8|§ckick§8|§ctransfer§8|§cchat§8|§cinfo§8|§ctype§8|§cinvite§8|§caccept§8|§cdeny§8>"
@@ -2421,15 +2430,15 @@
     },
     "pin": {
         "add": {
-            "already": "§3Pin §8§l» §r§cVous avez déjà un PIN...",
-            "success": "§3Pin §8§l» §r§7PIN ajouté avec succès !",
-            "usage": "§3Pin §8§l» §r§cUtilisez §8/§c{label} add §8<§cPIN à 4 chiffres§8>",
+            "already": "§cVous avez déjà un PIN...",
+            "success": "§7PIN ajouté avec succès !",
+            "usage": "§cUtilisez §8/§c{label} add §8<§cPIN à 4 chiffres§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "change": {
-            "incorrect": "§3Pin §8§l» §r§cPIN actuel incorrect...",
-            "success": "§3Pin §8§l» §r§7PIN modifié avec succès !",
-            "usage": "§3Pin §8§l» §r§cUtilisez §8/§c{label} change §8<§cPIN actuel§8> <§cnouveau PIN§8>",
+            "incorrect": "§cPIN actuel incorrect...",
+            "success": "§7PIN modifié avec succès !",
+            "usage": "§cUtilisez §8/§c{label} change §8<§cPIN actuel§8> <§cnouveau PIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "discord": {
@@ -2453,9 +2462,9 @@
             "login": "§3Pin §8§l» §r§7Entrez votre PIN dans le chat pour compléter l'authentification"
         },
         "remove": {
-            "incorrect": "§3Pin §8§l» §r§cPIN incorrect...",
-            "nopin": "§3Pin §8§l» §r§cVous n'avez pas de PIN...",
-            "success": "§3Pin §8§l» §r§7PIN supprimé avec succès !",
+            "incorrect": "§cPIN incorrect...",
+            "nopin": "§cVous n'avez pas de PIN...",
+            "success": "§7PIN supprimé avec succès !",
             "usage": "§cUtilisez §8/§c{label} remove §8<§cPIN actuel§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
@@ -2584,7 +2593,7 @@
         "not_in_survival": "§cVous n'êtes pas en survie...",
         "not_repairable": "§cCet objet ne peut pas être réparé...",
         "success": "§7Vous avez réparé §6{item} §7et récupéré §6{durability} §7de durabilité pour §c{cost} Akunas§7!",
-        "success_all": "§6Réparation §8§l» §r§7Vous avez réparé §6{items} §7objets et récupéré §6{durability} §7de durabilité totale pour §c{cost} Akunas§7!"
+        "success_all": "§7Vous avez réparé §6{items} §7objets et récupéré §6{durability} §7de durabilité totale pour §c{cost} Akunas§7!"
     },
     "report": {
         "_prefix": "§cSystème §8§l» §r",
@@ -2621,7 +2630,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7Kills§8:§b {kills}{n}{right}§8§l» §r§7Morts§8:§b {deaths}{n}{right}§8§l» §r§7Série§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformation §8===-=-=-=-{n}§cSystème §8» §r§7IP§8:§c iakunamc.com{n}§cSystème §8» §r§7Port§8:§c 19132{n}{n}§cSystème §8» §r§7Site web§8:§c https://www.iakunamc.com{n}§cSystème §8» §r§7Candidature Staff§8:§c https://staff.iakunamc.com{n}§cSystème §8» §r§7Boutique§8:§c https://loja.iakunamc.com{n}§cSystème §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 abonnés §a+ §7Vidéo promotionnelle{n}§fMini§cYT §8» §r§750 abonnés §a+ §7Vidéo promotionnelle{n}§cYT§fmirin §8» §r§70 abonné §a+ §7Vidéo promotionnelle{n}§cNotes §8» §r§7Mettez l'IP dans le titre/description et promouvez le serveur une fois par mois pour conserver votre grade{n}§fYou§cTube §8» §r§7Utilisez §8/§7yt §8<§7lien§8> §7pour récupérer votre tag automatiquement",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformation §8===-=-=-=-{n}§cSystème §8§l» §r§7IP§8:§c iakunamc.com{n}§cSystème §8§l» §r§7Port§8:§c 19132{n}{n}§cSystème §8§l» §r§7Site web§8:§c https://www.iakunamc.com{n}§cSystème §8§l» §r§7Candidature Staff§8:§c https://staff.iakunamc.com{n}§cSystème §8§l» §r§7Boutique§8:§c https://loja.iakunamc.com{n}§cSystème §8§l» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8§l» §r§7300 abonnés §a+ §7Vidéo promotionnelle{n}§fMini§cYT §8§l» §r§750 abonnés §a+ §7Vidéo promotionnelle{n}§cYT§fmirin §8§l» §r§70 abonné §a+ §7Vidéo promotionnelle{n}§cNotes §8§l» §r§7Mettez l'IP dans le titre/description et promouvez le serveur une fois par mois pour conserver votre grade{n}§fYou§cTube §8§l» §r§7Utilisez §8/§7yt §8<§7lien§8> §7pour récupérer votre tag automatiquement",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cServeur en maintenance{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cLe serveur a subi un arrêt forcé...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSystème §8§l» §r§7Le serveur subit une attaque DDoS...{n}§7Notre protection atténue déjà l'attaque. Les protections nécessaires ont été activées, mais il peut encore y avoir du lag ou des déconnexions{n}§cSystème §8§l» §r§7Support§8: §chttps://discord.iakunamc.com",
@@ -2726,7 +2735,7 @@
         "player": "§1{sender} §8§l»§r§7 Vous§8:§7 {msg}",
         "sender": "§7Vous §8§l»§r§1 {player}§8:§7 {msg}",
         "usage": "§cUtilisez §8/§c{label} §8<§cjoueur§8> <§cmessage§8>",
-        "disabled_me": "§1Tell §8§l» §r§cVotre tell est désactivé..."
+        "disabled_me": "§cVotre tell est désactivé..."
     },
     "tempban": {
         "broadcast": "§cSystème §8§l» §r§c{target} §7a été §cbanni(e) temporairement §7pour §c{time} §7à cause de §c{reason}",
@@ -2779,7 +2788,7 @@
         "levelup": "§7Félicitations! Vous avez atteint le §9niveau {newLevel}",
         "temp_multiplier": "§7Vous avez un boost temporaire de §9{boost}x §7actif pendant §9{time}",
         "history": {
-            "empty": "§cXP §8§l» §r§cAucun historique d'XP trouvé au cours des 60 derniers jours...",
+            "empty": "§cAucun historique d'XP trouvé au cours des 60 derniers jours...",
             "header": "§cXP §8§l» §r§7Historique d'XP de §c{player} §8(§f{page}§8/§f{max}§8)",
             "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
@@ -2804,7 +2813,7 @@
         "offlineplayer": "§cJoueur hors ligne",
         "command": "§cOh non, une erreur s'est produite!",
         "noperm": "§cVous n'avez pas la permission d'utiliser cette commande...",
-        "invalid_page": "§cSystème §8§l» §r§cPage invalide, il y a seulement §c{total} §cpages..."
+        "invalid_page": "§cPage invalide, il y a seulement §c{total} §cpages..."
     },
     "tags": {
         "_prefix": "§bTags §8§l» §r",
@@ -3279,8 +3288,11 @@
         }
     },
     "cageswindow": {
+        "_noprefix": [
+            "title"
+        ],
         "_prefix": "§cCages §8§l» §r",
-        "invalid_minigame": "§cCages §8§l» §r§cMini-jeu invalide... Disponibles§8:§7 {minigames}",
+        "invalid_minigame": "§cMini-jeu invalide... Disponibles§8:§7 {minigames}",
         "title": "§7Cages",
         "disable": {
             "_prefix": "",
@@ -3728,7 +3740,7 @@
             "failed": "§cVous avez échoué au captcha trop de fois..."
         },
         "tip": {
-            "timer": "§9Captcha §8§l» §r§7Temps restant§8:§c {seconds}s"
+            "timer": "§7Temps restant§8:§c {seconds}s"
         },
         "map": {
             "item_name": "§eCarte du Captcha"
@@ -3808,8 +3820,8 @@
             "title": "§8Se téléporter au Joueur",
             "no_players": "§cIl n'y a aucun joueur en vie vers qui se téléporter...",
             "team_icon": "{team} §7({count})",
-            "team_player_head": "{team} §8- §f{player}{n}§7Vie: §c{hp} HP{n}§eCliquez pour vous téléporter",
-            "player_head": "§a{player}{n}§7Vie: §c{hp} HP{n}§eCliquez pour vous téléporter",
+            "team_player_head": "{team} §8- §f{player}{n}§7Vie§8: §c{hp} HP{n}§eCliquez pour vous téléporter",
+            "player_head": "§a{player}{n}§7Vie§8: §c{hp} HP{n}§eCliquez pour vous téléporter",
             "player_unavailable": "§cCe joueur n'est plus disponible..."
         },
         "teleported": "§aTéléporté vers §e{player}§a!"
@@ -4915,6 +4927,9 @@
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
     "saturn.tops.metric.elo": "ELO",
     "youtube": {
+        "_noprefix": [
+            "usage"
+        ],
         "_prefix": "§fYou§cTube §8§l» §r",
         "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Utilisez §8/§7{label} §8<§7lien§8> §7pour vérifier votre vidéo{n}§fYou§cTube §8§l» §r§7Mettez l'IP §c{ip} §7dans le titre ou la description §8(§7vidéo de §c{days} jours §7max§8){tiers}",
         "not_configured": "§cLe système YouTube n'est pas configuré pour le moment...",

@@ -25,8 +25,8 @@
             "fell_void_final": "{victim} §r§7упал(а) в пустоту §8(§cФинальный Килл§8)",
             "infected_by": "{victim} §r§7был(а) заражён(а) игроком {killer}",
             "eliminated_by": "{victim} §r§7был(а) устранён(а) игроком {killer}",
-            "team_eliminated": "§cBed§fWars §8§l» §r§7Команда {team} §r§7была устранена!",
-            "enderchest_drop": "§cBed§fWars §8§l» §r§7Предметы из эндер-сундука {player} §7были выброшены в кузницу команды!"
+            "team_eliminated": "§7Команда {team} §r§7была устранена!",
+            "enderchest_drop": "§7Предметы из эндер-сундука {player} §7были выброшены в кузницу команды!"
         },
         "bed": {
             "_prefix": "§cBed§fWars §8§l» §r",
@@ -390,6 +390,9 @@
         }
     },
     "plot": {
+        "_noprefix": [
+            "popup"
+        ],
         "popup": {
             "_prefix": "§9Участок §8§l» §r",
             "owner": "§7Собственность §9{owner} §8- §7Оценка§8:§9 {rating}",
@@ -925,7 +928,7 @@
         "nav": {
             "back": "§c« Назад в меню",
             "prev_page": "§a« Предыдущая страница",
-            "current_page": "§8» §fТекущая страница",
+            "current_page": "§8§l» §r§fТекущая страница",
             "next_page": "§aСледующая страница »"
         },
         "cost_label": "§c{cost} Акун"
@@ -942,7 +945,7 @@
         "_prefix": "§aЭкономика §8§l» §r",
         "tax_applied": "§cНалог {tax} Акun применён... Всего списано: {total} Акun",
         "history": {
-            "empty": "§6Экономика §8§l» §r§cЗа последние 60 дней транзакций не найдено...",
+            "empty": "§cЗа последние 60 дней транзакций не найдено...",
             "header": "§6Экономика §8§l» §r§7История баланса §6{player} §8(§f{page}§8/§f{max}§8)",
             "entry_gain": "§8- §a+{amount} Akunas §8| §f{reason} §8(§7Баланс: {balance} §8| §7{date}§8)",
             "entry_loss": "§8- §c-{amount} Akunas §8| §f{reason} §8(§7Баланс: {balance} §8| §7{date}§8)",
@@ -1136,7 +1139,7 @@
         },
         "nav": {
             "prev_page": "§a« Предыдущая страница",
-            "current_page": "§8» §fТекущая страница",
+            "current_page": "§8§l» §r§fТекущая страница",
             "next_page": "§aСледующая страница »"
         }
     },
@@ -1271,7 +1274,7 @@
         },
         "nav": {
             "prev_page": "§a« Предыдущая страница",
-            "current_page": "§8» §fТекущая страница",
+            "current_page": "§8§l» §r§fТекущая страница",
             "next_page": "§aСледующая страница »"
         }
     },
@@ -1356,7 +1359,7 @@
             "bot_easy": "§aЛёгкий Бот",
             "bot_hacker": "§5Хакер Бот",
             "bot_hard": "§cСложный Бот",
-            "bot_item": "§c§2Duels §cvs Bot{n}§7Тренировка против ИИ{n}{n}§eНажмите для выбора сложности",
+            "bot_item": "§2§2Duels §cvs Bot{n}§7Тренировка против ИИ{n}{n}§eНажмите для выбора сложности",
             "bot_kit_item": "{label} §8({difficulty}§8){n}{n}§eНажмите для старта",
             "bot_kit_title": "§2Бот {difficulty} §8§l» §r§7Выбор Кита",
             "bot_medium": "§eСредний Бот",
@@ -1364,10 +1367,10 @@
             "bridge_item": "§cThe§9Bridge{n}§7Играют§8: §f{playing}{n}{n}§eНажмите, чтобы играть",
             "challenge_hint": "§2Duels §8§l» §r§7Используйте §8/§eduelar §8<§eигрок§8> §7или §8/§edesafiar §8<§eигрок§8> <§eрежим§8> §8[§eраунды§8] [§eставка§8]",
             "challenge_item": "§eВызвать Игрока{n}§7Создавайте дуэли с раундами и ставками{n}{n}§fИспользуйте §8/§eduelar §8<§eигрок§8>",
-            "format_1v1": "§aDuels 1v1",
+            "format_1v1": "§2Duels 1v1",
             "format_2v2": "§2Duels 2v2",
-            "format_3v3": "§eDuels 3v3",
-            "format_4v4": "§cDuels 4v4",
+            "format_3v3": "§2Duels 3v3",
+            "format_4v4": "§2Duels 4v4",
             "format_item": "{label}{n}§7Играют§8: §f{playing}{n}{n}§eНажмите для выбора режима",
             "format_title": "§2Duels {format} §8§l» §r§7Выбор Режима",
             "mode_item": "{label} {format}{n}§7Играют§8: §f{playing}{n}{n}§eНажмите, чтобы встать в очередь",
@@ -1558,7 +1561,7 @@
             "usage": "§cИспользуйте §8/§c{label} open §8<§cимя§8>"
         },
         "usage": "§cИспользуйте §8/§c{label} §8<§cbuy§8|§copen§8|§cdelete§8|§clist§8>",
-        "list_none": "§cСистема §8§l» §r§cУ вас нет ни одного рюкзака..."
+        "list_none": "§cУ вас нет ни одного рюкзака..."
     },
     "balance": {
         "_prefix": "§aЭкономика §8§l» §r",
@@ -1997,6 +2000,9 @@
             "success": "§7Вы и §b{friend} §7теперь друзья!"
         },
         "add": {
+            "_noprefix": [
+                "request"
+            ],
             "_prefix": "§cSystem §8§l» §r",
             "already": "§cВы уже дружите с §b{target}§c...",
             "expired": "§cСрок запроса в друзья от §b{sender} §cистёк...",
@@ -2380,12 +2386,15 @@
             "usage": "§cИспользуйте §8/§c{label} type §8<§cpublic§8|§cprivate§8|§cclosed§8>"
         },
         "invite": {
+            "_noprefix": [
+                "received"
+            ],
             "already_in_party": "§cЭтот игрок уже состоит в пати...",
             "already_invited": "§cЭтот игрок уже был приглашён...",
-            "expired": "§dПати §8§l» §r§cПриглашение от §d{sender} §7истекло...",
+            "expired": "§cПриглашение от §d{sender} §7истекло...",
             "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §dПриглашение в пати§8===-=-=-{n}§dПати §8§l» §r§d{player} §7приглашает вас в пати...{n}§dПати §8§l» §r§7Используйте §a/party принять §7или §c/party отклонить §7для отклонения",
             "self": "§cВы не можете пригласить себя...",
-            "sent": "§dПати §8§l» §r§7Приглашение отправлено §d{player}§7!",
+            "sent": "§7Приглашение отправлено §d{player}§7!",
             "usage": "§cИспользуйте §8/§c{label} invite §8<§cигрок§8>"
         },
         "accept": {
@@ -2393,7 +2402,7 @@
         },
         "deny": {
             "none": "§cУ вас нет ожидающих приглашений в пати...",
-            "notify": "§dПати §8§l» §r§d{player} §7отклонил(а) ваше приглашение...",
+            "notify": "§d{player} §7отклонил(а) ваше приглашение...",
             "success": "§7Приглашение отклонено!"
         },
         "usage": "§cИспользуйте §8/§c{label} §8<§ccreate§8|§cjoin§8|§cleave§8|§ckick§8|§ctransfer§8|§cchat§8|§cinfo§8|§ctype§8|§cinvite§8|§caccept§8|§cdeny§8>"
@@ -2421,15 +2430,15 @@
     },
     "pin": {
         "add": {
-            "already": "§3Pin §8§l» §r§cУ вас уже есть PIN...",
-            "success": "§3Pin §8§l» §r§7PIN успешно добавлен!",
-            "usage": "§3Pin §8§l» §r§cИспользуйте §8/§c{label} add §8<§c4-значный PIN§8>",
+            "already": "§cУ вас уже есть PIN...",
+            "success": "§7PIN успешно добавлен!",
+            "usage": "§cИспользуйте §8/§c{label} add §8<§c4-значный PIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "change": {
-            "incorrect": "§3Pin §8§l» §r§cТекущий PIN неверен...",
-            "success": "§3Pin §8§l» §r§7PIN успешно изменён!",
-            "usage": "§3Pin §8§l» §r§cИспользуйте §8/§c{label} change §8<§cтекущий PIN§8> <§cновый PIN§8>",
+            "incorrect": "§cТекущий PIN неверен...",
+            "success": "§7PIN успешно изменён!",
+            "usage": "§cИспользуйте §8/§c{label} change §8<§cтекущий PIN§8> <§cновый PIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "discord": {
@@ -2453,9 +2462,9 @@
             "login": "§3Pin §8§l» §r§7Введите ваш PIN в чат для завершения аутентификации"
         },
         "remove": {
-            "incorrect": "§3Pin §8§l» §r§cНеверный PIN...",
-            "nopin": "§3Pin §8§l» §r§cУ вас нет PIN...",
-            "success": "§3Pin §8§l» §r§7PIN успешно удалён!",
+            "incorrect": "§cНеверный PIN...",
+            "nopin": "§cУ вас нет PIN...",
+            "success": "§7PIN успешно удалён!",
             "usage": "§cИспользуйте §8/§c{label} remove §8<§cтекущий PIN§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
@@ -2584,7 +2593,7 @@
         "not_in_survival": "§cВы не в режиме выживания...",
         "not_repairable": "§cЭтот предмет нельзя починить...",
         "success": "§7Вы починили §6{item} §7и восстановили §6{durability} §7прочности за §c{cost} Акун§7!",
-        "success_all": "§6Ремонт §8§l» §r§7Вы починили §6{items} §7предметов и восстановили §6{durability} §7прочности за §c{cost} Акун§7!"
+        "success_all": "§7Вы починили §6{items} §7предметов и восстановили §6{durability} §7прочности за §c{cost} Акун§7!"
     },
     "report": {
         "_prefix": "§cСистема §8§l» §r",
@@ -2621,7 +2630,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7Убийства§8:§b {kills}{n}{right}§8§l» §r§7Смерти§8:§b {deaths}{n}{right}§8§l» §r§7Серия§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fИнформация §8===-=-=-=-{n}§cСистема §8» §r§7IP§8:§c iakunamc.com{n}§cСистема §8» §r§7Порт§8:§c 19132{n}{n}§cСистема §8» §r§7Сайт§8:§c https://www.iakunamc.com{n}§cСистема §8» §r§7Заявка в Staff§8:§c https://staff.iakunamc.com{n}§cСистема §8» §r§7Магазин§8:§c https://loja.iakunamc.com{n}§cСистема §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 подписчиков §a+ §7Рекламное видео{n}§fMini§cYT §8» §r§750 подписчиков §a+ §7Рекламное видео{n}§cYT§fmirin §8» §r§70 подписчиков §a+ §7Рекламное видео{n}§cПримечания §8» §r§7Укажите IP в названии/описании и продвигайте сервер раз в месяц, чтобы сохранить свой ранг{n}§fYou§cTube §8» §r§7Используйте §8/§7yt §8<§7ссылка§8> §7для автоматического получения тега",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fИнформация §8===-=-=-=-{n}§cСистема §8§l» §r§7IP§8:§c iakunamc.com{n}§cСистема §8§l» §r§7Порт§8:§c 19132{n}{n}§cСистема §8§l» §r§7Сайт§8:§c https://www.iakunamc.com{n}§cСистема §8§l» §r§7Заявка в Staff§8:§c https://staff.iakunamc.com{n}§cСистема §8§l» §r§7Магазин§8:§c https://loja.iakunamc.com{n}§cСистема §8§l» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8§l» §r§7300 подписчиков §a+ §7Рекламное видео{n}§fMini§cYT §8§l» §r§750 подписчиков §a+ §7Рекламное видео{n}§cYT§fmirin §8§l» §r§70 подписчиков §a+ §7Рекламное видео{n}§cПримечания §8§l» §r§7Укажите IP в названии/описании и продвигайте сервер раз в месяц, чтобы сохранить свой ранг{n}§fYou§cTube §8§l» §r§7Используйте §8/§7yt §8<§7ссылка§8> §7для автоматического получения тега",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cСервер на техническом обслуживании{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cСервер был принудительно остановлен...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cСистема §8§l» §r§7Сервер находится под DDoS-атакой...{n}§7Наша защита уже смягчает атаку. Необходимые меры приняты, но возможны задержки или отключения{n}§cСистема §8§l» §r§7Поддержка§8: §chttps://discord.iakunamc.com",
@@ -2726,7 +2735,7 @@
         "player": "§1{sender} §8§l»§r§7 Вы§8:§7 {msg}",
         "sender": "§7Вы §8§l»§r§1 {player}§8:§7 {msg}",
         "usage": "§cИспользуйте §8/§c{label} §8<§cигрок§8> <§cсообщение§8>",
-        "disabled_me": "§1Телл §8§l» §r§cВаш телл отключён..."
+        "disabled_me": "§cВаш телл отключён..."
     },
     "tempban": {
         "broadcast": "§cСистема §8§l» §r§c{target} §7был(а) §cвременно забанен(а) §7на §c{time} §7по причине §c{reason}",
@@ -2779,7 +2788,7 @@
         "levelup": "§7Поздравляем! Вы достигли §9уровня {newLevel}",
         "temp_multiplier": "§7У вас активен временный буст §9{boost}x §7на §9{time}",
         "history": {
-            "empty": "§cXP §8§l» §r§cЗа последние 60 дней записей XP не найдено...",
+            "empty": "§cЗа последние 60 дней записей XP не найдено...",
             "header": "§cXP §8§l» §r§7История XP игрока §c{player} §8(§f{page}§8/§f{max}§8)",
             "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
@@ -2804,7 +2813,7 @@
         "offlineplayer": "§cИгрок offline",
         "command": "§cОй, произошла ошибка!",
         "noperm": "§cУ вас нет прав для использования этой команды...",
-        "invalid_page": "§cСистема §8§l» §r§cНеверная страница, всего §c{total} §cстраниц..."
+        "invalid_page": "§cНеверная страница, всего §c{total} §cстраниц..."
     },
     "tags": {
         "_prefix": "§bTags §8§l» §r",
@@ -3279,6 +3288,9 @@
         }
     },
     "cageswindow": {
+        "_noprefix": [
+            "title"
+        ],
         "_prefix": "§cКлетки §8§l» §r",
         "invalid_minigame": "§cCages §8§l» §r§cНеверная миниигра... Доступные§8:§7 {minigames}",
         "title": "§7Клетки",
@@ -3728,7 +3740,7 @@
             "failed": "§cВы слишком много раз ошиблись при вводе капчи..."
         },
         "tip": {
-            "timer": "§9Captcha §8§l» §r§7Осталось времени§8:§c {seconds}с"
+            "timer": "§7Осталось времени§8:§c {seconds}с"
         },
         "map": {
             "item_name": "§eКарта Капчи"
@@ -4915,6 +4927,9 @@
     "saturn.tops.empty": "Nenhum dado encontrado para este ranking.",
     "saturn.tops.metric.elo": "ELO",
     "youtube": {
+        "_noprefix": [
+            "usage"
+        ],
         "_prefix": "§fYou§cTube §8§l» §r",
         "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Используйте §8/§7{label} §8<§7ссылка§8> §7для проверки видео{n}§fYou§cTube §8§l» §r§7Укажите IP §c{ip} §7в названии или описании §8(§7видео не старше §c{days} дней§8){tiers}",
         "not_configured": "§cСистема YouTube сейчас не настроена...",

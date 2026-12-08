@@ -25,8 +25,8 @@
             "fell_void_final": "{victim} §r§7fell into the void §8(§cFinal Kill§8)",
             "infected_by": "{victim} §r§7was infected by {killer}",
             "eliminated_by": "{victim} §r§7was eliminated by {killer}",
-            "team_eliminated": "§cBed§fWars §8§l» §r§7The {team} §r§7team was eliminated!",
-            "enderchest_drop": "§cBed§fWars §8§l» §r§7{player}'s §7enderchest items were dropped at the team forge!"
+            "team_eliminated": "§7The {team} §r§7team was eliminated!",
+            "enderchest_drop": "§7{player}'s §7enderchest items were dropped at the team forge!"
         },
         "bed": {
             "_prefix": "§cBed§fWars §8§l» §r",
@@ -87,7 +87,7 @@
         "custom": {
             "vip_only": "§cBed§fWars §8§l» §r§cOnly players with §7§o§lGalaxy§r§a+§c rank or higher can create custom rooms! §oGet yours at https://loja.iakunamc.com",
             "created": "§cBed§fWars §8§l» §r§7Custom room created successfully!",
-            "code": "§cBed§fWars §8§l» §r§7Room code: §c{code}",
+            "code": "§cBed§fWars §8§l» §r§7Room code§8: §c{code}",
             "join_hint": "§cBed§fWars §8§l» §r§7Other players can join using §8/§7bw join §c{code}",
             "create_failed": "§cBed§fWars §8§l» §r§cCould not create the custom room...",
             "settings_ignored": "§cBed§fWars §8§l» §r§cSome settings were ignored...",
@@ -298,7 +298,7 @@
             "confirm_button": "§aConfirm",
             "cancel_button": "§cCancel"
         },
-        "tracker": "§8§l» §r§7Tracking §b{player} §8§l» §r§7Distance: §b{distance} §7blocks",
+        "tracker": "§8§l» §r§7Tracking §b{player} §8§l» §r§7Distance§8: §b{distance} §7blocks",
         "rejoin": {
             "_prefix": "§fSky§bWars §8§l» §r",
             "pending": "§7You left an ongoing match...",
@@ -390,6 +390,9 @@
         }
     },
     "plot": {
+        "_noprefix": [
+            "popup"
+        ],
         "popup": {
             "_prefix": "§9Plot §8§l» §r",
             "owner": "§7Owned by §9{owner} §8- §7Rating§8:§9 {rating}",
@@ -925,7 +928,7 @@
         "nav": {
             "back": "§c« Back to menu",
             "prev_page": "§a« Previous Page",
-            "current_page": "§8» §fCurrent page",
+            "current_page": "§8§l» §r§fCurrent page",
             "next_page": "§aNext Page »"
         },
         "cost_label": "§c{cost} Akunas"
@@ -942,7 +945,7 @@
         "_prefix": "§aEconomy §8§l» §r",
         "tax_applied": "§cA tax of {tax} Akunas was applied... Total debited: {total} Akunas",
         "history": {
-            "empty": "§6Economy §8§l» §r§cNo transactions found in the last 60 days...",
+            "empty": "§cNo transactions found in the last 60 days...",
             "header": "§6Economy §8§l» §r§7Balance History of §6{player} §8(§f{page}§8/§f{max}§8)",
             "entry_gain": "§8- §a+{amount} Akunas §8| §f{reason} §8(§7Balance: {balance} §8| §7{date}§8)",
             "entry_loss": "§8- §c-{amount} Akunas §8| §f{reason} §8(§7Balance: {balance} §8| §7{date}§8)",
@@ -1102,7 +1105,7 @@
             "active": "§7Active§8: §a{active}"
         },
         "skill": {
-            "not_found": "§aSkills §8§l» §r§cSkill not found..."
+            "not_found": "§cSkill not found..."
         },
         "cooldown": {
             "tntegg": "§cTntegg skill is on cooldown...",
@@ -1136,7 +1139,7 @@
         },
         "nav": {
             "prev_page": "§a« Previous Page",
-            "current_page": "§8» §fCurrent Page",
+            "current_page": "§8§l» §r§fCurrent Page",
             "next_page": "§aNext Page »"
         }
     },
@@ -1271,7 +1274,7 @@
         },
         "nav": {
             "prev_page": "§a« Previous Page",
-            "current_page": "§8» §fCurrent Page",
+            "current_page": "§8§l» §r§fCurrent Page",
             "next_page": "§aNext Page »"
         }
     },
@@ -1356,7 +1359,7 @@
             "bot_easy": "§aEasy Bot",
             "bot_hacker": "§5Hacker Bot",
             "bot_hard": "§cHard Bot",
-            "bot_item": "§cDuels vs Bot{n}§7Practice against AI{n}{n}§eClick to choose difficulty",
+            "bot_item": "§2Duels vs Bot{n}§7Practice against AI{n}{n}§eClick to choose difficulty",
             "bot_kit_item": "{label} §8({difficulty}§8){n}{n}§eClick to start",
             "bot_kit_title": "§2Bot {difficulty} §8§l» §r§7Choose Kit",
             "bot_medium": "§eMedium Bot",
@@ -1364,10 +1367,10 @@
             "bridge_item": "§cThe§9Bridge{n}§7Playing§8: §f{playing}{n}{n}§eClick to play",
             "challenge_hint": "§2Duels §8§l» §r§7Use §8/§eduelar §8<§eplayer§8> §7or §8/§edesafiar §8<§eplayer§8> <§emode§8> §8[§erounds§8] [§ebet§8]",
             "challenge_item": "§eChallenge Player{n}§7Create duels with rounds and bets{n}{n}§fUse §8/§eduelar §8<§eplayer§8>",
-            "format_1v1": "§aDuels 1v1",
+            "format_1v1": "§2Duels 1v1",
             "format_2v2": "§2Duels 2v2",
-            "format_3v3": "§eDuels 3v3",
-            "format_4v4": "§cDuels 4v4",
+            "format_3v3": "§2Duels 3v3",
+            "format_4v4": "§2Duels 4v4",
             "format_item": "{label}{n}§7Playing§8: §f{playing}{n}{n}§eClick to choose mode",
             "format_title": "§2Duels {format} §8§l» §r§7Choose Mode",
             "mode_item": "{label} {format}{n}§7Playing§8: §f{playing}{n}{n}§eClick to join queue",
@@ -1558,7 +1561,7 @@
             "usage": "§cUse §8/§c{label} open §8<§cname§8>"
         },
         "usage": "§cUse §8/§c{label} §8<§cbuy§8|§copen§8|§cdelete§8|§clist§8>",
-        "list_none": "§cSystem §8§l» §r§cYou don't have any backpacks..."
+        "list_none": "§cYou don't have any backpacks..."
     },
     "balance": {
         "_prefix": "§aEconomy §8§l» §r",
@@ -1997,6 +2000,9 @@
             "success": "§7You and §b{friend} §7are now friends!"
         },
         "add": {
+            "_noprefix": [
+                "request"
+            ],
             "_prefix": "§cSystem §8§l» §r",
             "already": "§cYou are already friends with §b{target}§c...",
             "expired": "§cThe friend request from §b{sender} §cexpired...",
@@ -2380,12 +2386,15 @@
             "usage": "§cUse §8/§c{label} type §8<§cpublic§8|§cprivate§8|§cclosed§8>"
         },
         "invite": {
+            "_noprefix": [
+                "received"
+            ],
             "already_in_party": "§cThat player is already in a party...",
             "already_invited": "§cThat player has already been invited...",
-            "expired": "§dParty §8§l» §r§cThe invite from §d{sender} §7has expired...",
+            "expired": "§cThe invite from §d{sender} §7has expired...",
             "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §dParty Invite§8===-=-=-{n}§dParty §8§l» §r§d{player} §7invited you to their party...{n}§dParty §8§l» §r§7Use §a/party accept §7to accept §7or §c/party deny §7to deny",
             "self": "§cYou cannot invite yourself...",
-            "sent": "§dParty §8§l» §r§7Invite sent to §d{player}§7!",
+            "sent": "§7Invite sent to §d{player}§7!",
             "usage": "§cUse §8/§c{label} invite §8<§cplayer§8>"
         },
         "accept": {
@@ -2393,7 +2402,7 @@
         },
         "deny": {
             "none": "§cYou have no pending party invite...",
-            "notify": "§dParty §8§l» §r§d{player} §7denied your invite...",
+            "notify": "§d{player} §7denied your invite...",
             "success": "§7Invite denied!"
         },
         "usage": "§cUse §8/§c{label} §8<§ccreate§8|§cjoin§8|§cleave§8|§ckick§8|§ctransfer§8|§cchat§8|§cinfo§8|§ctype§8|§cinvite§8|§caccept§8|§cdeny§8>"
@@ -2584,7 +2593,7 @@
         "not_in_survival": "§cYou are not in survival mode...",
         "not_repairable": "§cThis item cannot be repaired...",
         "success": "§7You repaired §6{item} §7and recovered §6{durability} §7durability for §c{cost} Akunas§7!",
-        "success_all": "§6Repair §8§l» §r§7You repaired §6{items} §7items and recovered §6{durability} §7total durability for §c{cost} Akunas§7!"
+        "success_all": "§7You repaired §6{items} §7items and recovered §6{durability} §7total durability for §c{cost} Akunas§7!"
     },
     "report": {
         "_prefix": "§cSystem §8§l» §r",
@@ -2621,7 +2630,7 @@
         "lobby_pvpmodes": "{right} §fi§cAkuna§9MC §8§l» §r§bPvP Modes{n}{right}{bar}{n}{right}§8§l» §r§7Kills§8:§b {kills}{n}{right}§8§l» §r§7Deaths§8:§b {deaths}{n}{right}§8§l» §r§7Streak§8:§b {streak}{n}{right}{bar}{n}{n}{right}§b{address}"
     },
     "server": {
-        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformation §8===-=-=-=-{n}§cSystem §8» §r§7IP§8:§c iakunamc.com{n}§cSystem §8» §r§7Port§8:§c 19132{n}{n}§cSystem §8» §r§7Website§8:§c https://www.iakunamc.com{n}§cSystem §8» §r§7Staff Application§8:§c https://staff.iakunamc.com{n}§cSystem §8» §r§7Store§8:§c https://loja.iakunamc.com{n}§cSystem §8» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8» §r§7300 subscribers §a+ §7Promotional video{n}§fMini§cYT §8» §r§750 subscribers §a+ §7Promotional video{n}§cYT§fmirin §8» §r§70 subscribers §a+ §7Promotional video{n}§cNotes §8» §r§7Put the IP in the title/description and promote the server once a month to maintain your rank{n}§fYou§cTube §8» §r§7Use §8/§7yt §8<§7link§8> §7to claim your tag automatically",
+        "info": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fInformation §8===-=-=-=-{n}§cSystem §8§l» §r§7IP§8:§c iakunamc.com{n}§cSystem §8§l» §r§7Port§8:§c 19132{n}{n}§cSystem §8§l» §r§7Website§8:§c https://www.iakunamc.com{n}§cSystem §8§l» §r§7Staff Application§8:§c https://staff.iakunamc.com{n}§cSystem §8§l» §r§7Store§8:§c https://loja.iakunamc.com{n}§cSystem §8§l» §r§7Discord§8:§c https://discord.iakunamc.com{n}{n}§fY§cT §8§l» §r§7300 subscribers §a+ §7Promotional video{n}§fMini§cYT §8§l» §r§750 subscribers §a+ §7Promotional video{n}§cYT§fmirin §8§l» §r§70 subscribers §a+ §7Promotional video{n}§cNotes §8§l» §r§7Put the IP in the title/description and promote the server once a month to maintain your rank{n}§fYou§cTube §8§l» §r§7Use §8/§7yt §8<§7link§8> §7to claim your tag automatically",
         "whitelist": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cServer under maintenance{n}§cDiscord: https://discord.iakunamc.com",
         "forcedshutdown": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cThe server has suffered a forced shutdown...",
         "attack": "§8-=-=-=-=== §fi§cAkuna§9MC §8===-=-=-=-{n}§cSystem §8§l» §r§7The server is under DDoS attack...{n}§7Our protection is already mitigating the attack... Necessary protections have been activated, but there may still be lag or disconnections{n}§cSystem §8§l» §r§7Support§8: §chttps://discord.iakunamc.com",
@@ -2649,8 +2658,8 @@
             "success": "§7You bought §e{quantity}§7x {item} for §c{price} Akunas §7from §e{owner}",
             "_prefix": "§eShop §8§l» §r"
         },
-        "chest_access_denied": "§eShop §8§l» §r§cOnly the shop owner can access this chest...",
-        "chest_not_found": "§eShop §8§l» §r§cShop chest not found...",
+        "chest_access_denied": "§cOnly the shop owner can access this chest...",
+        "chest_not_found": "§cShop chest not found...",
         "create": {
             "chest_not_found": "§cPlace a chest behind/below the sign...",
             "error": "§cError creating shop...",
@@ -2660,16 +2669,16 @@
             "success": "§7Shop created successfully!",
             "_prefix": "§eShop §8§l» §r"
         },
-        "inventory_full": "§eShop §8§l» §r§cInventory full...",
-        "not_in_survival": "§eShop §8§l» §r§cYou are not in survival mode...",
+        "inventory_full": "§cInventory full...",
+        "not_in_survival": "§cYou are not in survival mode...",
         "owner": {
             "notify_purchase": "§e{seller} §7sold §e{quantity}§7x {item} for §c{price} Akunas§7!",
             "notify_sale": "§e{buyer} §7bought §e{quantity}§7x {item} for §c{price} Akunas§7!",
             "_prefix": "§eShop §8§l» §r"
         },
-        "purchase_error": "§eShop §8§l» §r§cError processing purchase...",
+        "purchase_error": "§cError processing purchase...",
         "purchase_summary": "§eLoja §8§l» §r§7You bought §7{items} for a total of §c{total} Akunas§7!",
-        "self_interact": "§eShop §8§l» §r§cYou cannot interact with your own shop...",
+        "self_interact": "§cYou cannot interact with your own shop...",
         "sell": {
             "chest_full": "§cThe shop chest is full...",
             "insufficient_items": "§cYou don't have enough items...",
@@ -2700,8 +2709,8 @@
         "pending": "§cThat player already has a pending carry request...",
         "request": {
             "_prefix": "",
-            "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §6Carry Request §8===-=-=-{n}§cSystem §8§l » §r§6{sender} §7wants to carry you...{n}§cSystem §8§l » §r§7Use §a/sitaccept to accept §7or §c/sitdeny to deny",
-            "sent": "§cSystem §8§l » §r§7Request to be carried sent to §c{target}§7!"
+            "received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §6Carry Request §8===-=-=-{n}§cSystem §8§l »§r §r§6{sender} §7wants to carry you...{n}§cSystem §8§l »§r §r§7Use §a/sitaccept to accept §7or §c/sitdeny to deny",
+            "sent": "§cSystem §8§l »§r §r§7Request to be carried sent to §c{target}§7!"
         },
         "self": "§cYou cannot send a request to yourself...",
         "success": "§7You sat down successfully!",
@@ -2726,7 +2735,7 @@
         "player": "§1{sender} §8§l»§r§7 You§8:§7 {msg}",
         "sender": "§7You §8§l»§r§1 {player}§8:§7 {msg}",
         "usage": "§cUse §8/§c{label} §8<§cplayer§8> <§cmessage§8>",
-        "disabled_me": "§1Tell §8§l» §r§cYour tell is disabled..."
+        "disabled_me": "§cYour tell is disabled..."
     },
     "tempban": {
         "broadcast": "§cSystem §8§l» §r§c{target} §7was §ctemporarily banned §7for §c{time} §7due to §c{reason}",
@@ -2779,7 +2788,7 @@
         "levelup": "§7Congratulations! You have reached §9level {newLevel}",
         "temp_multiplier": "§7You have a temporary boost of §9{boost}x §7active for §9{time}",
         "history": {
-            "empty": "§cXP §8§l» §r§cNo XP records found in the last 60 days...",
+            "empty": "§cNo XP records found in the last 60 days...",
             "header": "§cXP §8§l» §r§7XP History of §c{player} §8(§f{page}§8/§f{max}§8)",
             "entry": "§8- §a+{amount} XP §8| §f{reason} §8(§7{date}§8)",
             "reason": {
@@ -2804,7 +2813,7 @@
         "offlineplayer": "§cPlayer is offline",
         "command": "§cOh no, an error occurred!",
         "noperm": "§cYou don't have permission to use this command...",
-        "invalid_page": "§cSystem §8§l» §r§cInvalid page, there are only §c{total} §cpages..."
+        "invalid_page": "§cInvalid page, there are only §c{total} §cpages..."
     },
     "tags": {
         "_prefix": "§bTags §8§l» §r",
@@ -3279,6 +3288,9 @@
         }
     },
     "cageswindow": {
+        "_noprefix": [
+            "title"
+        ],
         "_prefix": "§cCages §8§l» §r",
         "invalid_minigame": "§cInvalid minigame... Available§8:§7 {minigames}",
         "title": "§7Cages",
@@ -3728,7 +3740,7 @@
             "failed": "§cYou failed the captcha too many times..."
         },
         "tip": {
-            "timer": "§9Captcha §8§l» §r§7Time left§8:§c {seconds}s"
+            "timer": "§7Time left§8:§c {seconds}s"
         },
         "map": {
             "item_name": "§eCaptcha Map"
@@ -3808,8 +3820,8 @@
             "title": "§8Teleport to Player",
             "no_players": "§cThere are no alive players to teleport to...",
             "team_icon": "{team} §7({count})",
-            "team_player_head": "{team} §8- §f{player}{n}§7Health: §c{hp} HP{n}§eClick to teleport",
-            "player_head": "§a{player}{n}§7Health: §c{hp} HP{n}§eClick to teleport",
+            "team_player_head": "{team} §8- §f{player}{n}§7Health§8: §c{hp} HP{n}§eClick to teleport",
+            "player_head": "§a{player}{n}§7Health§8: §c{hp} HP{n}§eClick to teleport",
             "player_unavailable": "§cThat player is no longer available..."
         },
         "teleported": "§aTeleported to §e{player}§a!"
@@ -4915,6 +4927,9 @@
     "saturn.tops.empty": "No data found for this leaderboard.",
     "saturn.tops.metric.elo": "ELO",
     "youtube": {
+        "_noprefix": [
+            "usage"
+        ],
         "_prefix": "§fYou§cTube §8§l» §r",
         "usage": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §fYouTube §8===-=-=-=-{n}§fYou§cTube §8§l» §r§7Use §8/§7{label} §8<§7link§8> §7to verify your video{n}§fYou§cTube §8§l» §r§7Put the IP §c{ip} §7in the title or description §8(§7video up to §c{days} days§8){tiers}",
         "not_configured": "§cThe YouTube system is not configured right now...",
