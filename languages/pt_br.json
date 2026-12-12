@@ -4665,6 +4665,14 @@
             "wand": {
                 "desc": "Ativa ou desativa o machado de seleção (WorldEdit)",
                 "usage": "/wand"
+            },
+            "hg": {
+                "desc": "Entra ou gerencia partidas de HardcoreGames",
+                "usage": "hg <join|leave|kit|feast|dupla>"
+            },
+            "hgmenu": {
+                "desc": "Abre o menu de seleção do HardcoreGames",
+                "usage": "hgmenu"
             }
         }
     },
