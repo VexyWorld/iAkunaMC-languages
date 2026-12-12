@@ -4937,5 +4937,113 @@
     "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fمهلاً! قلل سرعة النقر (CPS)، أنت تلعب ضد لاعب على الهاتف...",
     "report.paused": "§cالنظام §8§l» §r§cتم إيقاف بلاغاتك مؤقتاً من قبل الإدارة بسبب سوء الاستخدام.",
     "report.paused_notify": "§cالنظام §8§l» §r§cقامت الإدارة بإيقاف قدرتك على إرسال البلاغات.",
-    "report.unpaused_notify": "§cالنظام §8§l» §r§aتمت استعادة قدرتك على إرسال البلاغات من قبل الإدارة."
+    "report.unpaused_notify": "§cالنظام §8§l» §r§aتمت استعادة قدرتك على إرسال البلاغات من قبل الإدارة.",
+    "hg": {
+        "_prefix": "§6Hardcore§eGames §8§l» §r",
+        "_noprefix": [
+            "border",
+            "compass",
+            "item",
+            "menu"
+        ],
+        "cmd": {
+            "usage": "§cUse §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
+        },
+        "error": {
+            "already_in_game": "§cYou are already in an arena...",
+            "not_in_game": "§cYou are not in an arena...",
+            "no_arena": "§cThis mode is full..."
+        },
+        "join": "§6{player} §7joined the match §8(§f{count}§8/§f{max}§8)",
+        "starting": "§7Starting in §6{seconds}s",
+        "invincibility": {
+            "start": "§7Invincibility enabled for §6{seconds}s",
+            "ending": "§7Invincibility ending in §6{seconds}s",
+            "ended": "§7Invincibility has ended! PvP enabled!"
+        },
+        "death": {
+            "killed": "§6{victim} §7was killed by §6{killer} §8(§f{alive} §7alive§8)",
+            "generic": "§6{victim} §7died §8(§f{alive} §7alive§8)"
+        },
+        "minifeast": {
+            "spawned": "§7Mini-Feast spawned at §7X§8:§6 {x} §7Z§8:§6 {z}"
+        },
+        "feast": {
+            "announced": "§7The Feast spawns in §6{minutes}m §7at §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
+            "spawned": "§7The Feast spawned at §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}!",
+            "not_announced": "§cThe Feast has not been announced yet...",
+            "coords": "§7Feast§8: §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
+        },
+        "bonusfeast": {
+            "spawned": "§7Bonus Feast spawned at §7X§8:§6 {x} §7Z§8:§6 {z}"
+        },
+        "final_arena": {
+            "started": "§7The Final Arena has started!"
+        },
+        "win": "§6{winner} §7won the match!",
+        "draw": "§7The match ended in a draw",
+        "duo": {
+            "_noprefix": [
+                "invite_received",
+                "hit_hint"
+            ],
+            "only_waiting": "§cYou can only pair up during waiting...",
+            "usage": "§cUse §8/§c{label} dupla §8<§caccept§8|§cdecline§8> §8<§cplayer§8>",
+            "paired": "§7You are now paired with §6{player}",
+            "already_paired": "§cYou are already in the same duo...",
+            "invite_sent": "§7Duo invite sent to §6{player}§7!",
+            "invite_received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §6Duo Invite §8===-=-=-=-{n}§7You received a duo invite from §6{player}§7!{n}§7Use §8/§6hg dupla accept {player} §7to accept or §8/§6hg dupla decline {player} §7to decline{n}§7The invite expires in §6{timeout}s§7.",
+            "invite_expired": "§cThe invite from {sender} expired...",
+            "invite_declined": "§6{player} §7declined your invite...",
+            "invite_declined_self": "§7You declined the invite from §6{player}",
+            "no_invite": "§cNo pending invite from that player...",
+            "hit_hint": "§7Hit a player with the emerald to invite!"
+        },
+        "kit": {
+            "_noprefix": [
+                "kangaroo",
+                "cooldown"
+            ],
+            "only_waiting": "§cYou can only pick a kit while waiting...",
+            "not_found": "§cInvalid kit... Available kits§8:§7 {kits}",
+            "selected": "§7Kit {slot} selected§8:§6 {kit}",
+            "gladiator": {
+                "pulled_caster": "§7You pulled §6{player} §7into the Gladiator arena",
+                "pulled_target": "§7You were pulled by §6{player} §7into the Gladiator arena",
+                "wither": "§7Fight took too long! Wither enabled!",
+                "won": "§7Duel won! You received §6{seconds}s §7of invincibility",
+                "timeout": "§7Gladiator time limit reached"
+            },
+            "kangaroo": {
+                "combat": "§cYou are in combat..."
+            },
+            "cooldown": "§7Wait §c{seconds}s §7to use again...",
+            "duplicate": "§cYou already selected that kit in the other slot..."
+        },
+        "border": {
+            "outside": "§cYou are outside the border! Return within {radius} blocks!"
+        },
+        "compass": {
+            "none": "§cNo player found...",
+            "tracking": "§8§l» §r§7Rastreando §6{player} §8§l» §r§7Distance§8: §6{distance} §7blocks"
+        },
+        "item": {
+            "compass": "§8-> §6Compass"
+        },
+        "menu": {
+            "kits_title": "§8§l» §r§6Kit {slot}",
+            "invalid_mode": "§cInvalid mode... Available modes§8:§7 {modes}",
+            "mode_full": "§cThis mode is full...",
+            "arena_not_found": "§cArena not found!",
+            "map_not_found": "§cMap not found...",
+            "wrong_mode": "§cThis map is for mode {mode}...",
+            "load_error": "§cFailed to load arena...",
+            "no_space": "§cNot enough space in the arena...",
+            "click_favorite": "§7Click a map to favorite or unfavorite",
+            "map_favorited": "§7Map {map} added to favorites",
+            "map_unfavorited": "§7Map {map} removed from favorites",
+            "confirm_button": "§aConfirm",
+            "cancel_button": "§cCancel"
+        }
+    }
 }

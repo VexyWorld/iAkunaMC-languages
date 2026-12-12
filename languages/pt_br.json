@@ -4937,5 +4937,113 @@
     "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fCalma aí! Reduza seu CPS, você está jogando contra um jogador no mobile...",
     "report.paused": "§cSistema §8§l» §r§cSeus reports foram pausados pela staff por uso indevido...",
     "report.paused_notify": "§cSistema §8§l» §r§cA staff pausou sua permissão de enviar reports...",
-    "report.unpaused_notify": "§cSistema §8§l» §r§aSua permissão de enviar reports foi liberada pela staff"
+    "report.unpaused_notify": "§cSistema §8§l» §r§aSua permissão de enviar reports foi liberada pela staff",
+    "hg": {
+        "_prefix": "§6Hardcore§eGames §8§l» §r",
+        "_noprefix": [
+            "border",
+            "compass",
+            "item",
+            "menu"
+        ],
+        "cmd": {
+            "usage": "§cUtilize §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
+        },
+        "error": {
+            "already_in_game": "§cVocê já está em uma arena...",
+            "not_in_game": "§cVocê não está em uma arena...",
+            "no_arena": "§cEsse modo está cheio..."
+        },
+        "join": "§6{player} §7entrou na partida §8(§f{count}§8/§f{max}§8)",
+        "starting": "§7Começando em §6{seconds}s",
+        "invincibility": {
+            "start": "§7Invencibilidade ativada por §6{seconds}s",
+            "ending": "§7Invencibilidade acabando em §6{seconds}s",
+            "ended": "§7A invencibilidade acabou! PvP liberado!"
+        },
+        "death": {
+            "killed": "§6{victim} §7foi morto(a) por §6{killer} §8(§f{alive} §7vivos§8)",
+            "generic": "§6{victim} §7morreu §8(§f{alive} §7vivos§8)"
+        },
+        "minifeast": {
+            "spawned": "§7Mini-Feast gerado em §7X§8:§6 {x} §7Z§8:§6 {z}"
+        },
+        "feast": {
+            "announced": "§7O Feast nasce em §6{minutes}m §7em §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
+            "spawned": "§7O Feast nasceu em §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}!",
+            "not_announced": "§cO Feast ainda não foi anunciado...",
+            "coords": "§7Feast§8: §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
+        },
+        "bonusfeast": {
+            "spawned": "§7Bonus Feast gerado em §7X§8:§6 {x} §7Z§8:§6 {z}"
+        },
+        "final_arena": {
+            "started": "§7A Arena Final começou!"
+        },
+        "win": "§6{winner} §7venceu a partida!",
+        "draw": "§7A partida terminou em empate",
+        "duo": {
+            "_noprefix": [
+                "invite_received",
+                "hit_hint"
+            ],
+            "only_waiting": "§cSó é possível formar dupla durante o pré-jogo...",
+            "usage": "§cUtilize §8/§c{label} dupla §8<§caceitar§8|§crecusar§8> §8<§cjogador§8>",
+            "paired": "§7Você agora faz dupla com §6{player}",
+            "already_paired": "§cVocês já estão na mesma dupla...",
+            "invite_sent": "§7Convite de dupla enviado para §6{player}§7!",
+            "invite_received": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §6Convite de Dupla §8===-=-=-=-{n}§7Você recebeu um convite de dupla de §6{player}§7!{n}§7Utilize §8/§6hg dupla aceitar {player} §7para aceitar ou §8/§6hg dupla recusar {player} §7para recusar{n}§7O convite expira em §6{timeout}s§7.",
+            "invite_expired": "§cO convite de {sender} expirou...",
+            "invite_declined": "§6{player} §7recusou seu convite...",
+            "invite_declined_self": "§7Você recusou o convite de §6{player}",
+            "no_invite": "§cNenhum convite pendente desse(a) jogador(a)...",
+            "hit_hint": "§7Bata em um jogador com a esmeralda para convidar!"
+        },
+        "kit": {
+            "_noprefix": [
+                "kangaroo",
+                "cooldown"
+            ],
+            "only_waiting": "§cVocê só pode escolher um kit no pré-jogo...",
+            "not_found": "§cKit inválido... Kits disponíveis§8:§7 {kits}",
+            "selected": "§7Kit {slot} selecionado§8:§6 {kit}",
+            "gladiator": {
+                "pulled_caster": "§7Você puxou §6{player} §7para a arena do Gladiator",
+                "pulled_target": "§7Você foi puxado(a) por §6{player} §7para a arena do Gladiator",
+                "wither": "§7Combate prolongado! Efeito Wither ativado!",
+                "won": "§7Duelo vencido! Você recebeu §6{seconds}s §7de invencibilidade",
+                "timeout": "§7Tempo limite do Gladiator atingido"
+            },
+            "kangaroo": {
+                "combat": "§cVocê está em combate..."
+            },
+            "cooldown": "§7Aguarde §c{seconds}s §7para usar novamente...",
+            "duplicate": "§cVocê já selecionou esse kit no outro slot..."
+        },
+        "border": {
+            "outside": "§cVocê está fora da borda! Volte para dentro de {radius} blocos!"
+        },
+        "compass": {
+            "none": "§cNenhum jogador encontrado...",
+            "tracking": "§8§l» §r§7Rastreando §6{player} §8§l» §r§7Distância§8: §6{distance} §7blocos"
+        },
+        "item": {
+            "compass": "§8-> §6Bússola"
+        },
+        "menu": {
+            "kits_title": "§8§l» §r§6Kit {slot}",
+            "invalid_mode": "§cModo inválido... Modos disponíveis§8:§7 {modes}",
+            "mode_full": "§cEsse modo está cheio...",
+            "arena_not_found": "§cArena não encontrada!",
+            "map_not_found": "§cMapa não encontrado...",
+            "wrong_mode": "§cEsse mapa é do modo {mode}...",
+            "load_error": "§cErro ao carregar arena...",
+            "no_space": "§cNão há espaço suficiente na arena...",
+            "click_favorite": "§7Clique em um mapa para favoritar ou desfavoritar",
+            "map_favorited": "§7Mapa {map} adicionado aos favoritos",
+            "map_unfavorited": "§7Mapa {map} removido dos favoritos",
+            "confirm_button": "§aConfirmar",
+            "cancel_button": "§cCancelar"
+        }
+    }
 }
