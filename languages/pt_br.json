@@ -4944,7 +4944,9 @@
             "border",
             "compass",
             "item",
-            "menu"
+            "menu",
+            "mode",
+            "scoreboard"
         ],
         "cmd": {
             "usage": "§cUtilize §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
@@ -5002,7 +5004,9 @@
         "kit": {
             "_noprefix": [
                 "kangaroo",
-                "cooldown"
+                "cooldown",
+                "none",
+                "active_tag"
             ],
             "only_waiting": "§cVocê só pode escolher um kit no pré-jogo...",
             "not_found": "§cKit inválido... Kits disponíveis§8:§7 {kits}",
@@ -5018,7 +5022,9 @@
                 "combat": "§cVocê está em combate..."
             },
             "cooldown": "§7Aguarde §c{seconds}s §7para usar novamente...",
-            "duplicate": "§cVocê já selecionou esse kit no outro slot..."
+            "duplicate": "§cVocê já selecionou esse kit no outro slot...",
+            "none": "Nenhum",
+            "active_tag": "§a[ATIVO]"
         },
         "border": {
             "outside": "§cVocê está fora da borda! Volte para dentro de {radius} blocos!"
@@ -5044,6 +5050,14 @@
             "map_unfavorited": "§7Mapa {map} removido dos favoritos",
             "confirm_button": "§aConfirmar",
             "cancel_button": "§cCancelar"
+        },
+        "scoreboard": {
+            "_prefix": "",
+            "format": "{right} §fi§cAkuna§9MC §8§l» §r§6Hardcore§eGames{n}{right}{bar}{n}{right}§8§l» §r§7Tempo§8:§6 {time}{n}{right}§8§l» §r§7Vivos§8:§6 {alive}§8/§f{max}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Kit 1§8:§6 {kit1}{n}{right}§8§l» §r§7Kit 2§8:§e {kit2}{n}{right}§8§l» §r§7Modo§8:§f {mode}{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+        },
+        "mode": {
+            "solo": "Solo",
+            "duo": "Dupla"
         }
     }
 }
