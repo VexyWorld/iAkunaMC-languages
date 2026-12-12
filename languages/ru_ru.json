@@ -5006,7 +5006,11 @@
                 "kangaroo",
                 "cooldown",
                 "none",
-                "active_tag"
+                "active_tag",
+                "favorite_button",
+                "click_favorite",
+                "favorited",
+                "unfavorited"
             ],
             "only_waiting": "§cYou can only pick a kit while waiting...",
             "not_found": "§cInvalid kit... Available kits§8:§7 {kits}",
@@ -5024,7 +5028,11 @@
             "cooldown": "§7Wait §c{seconds}s §7to use again...",
             "duplicate": "§cYou already selected that kit in the other slot...",
             "none": "None",
-            "active_tag": "§a[ACTIVE]"
+            "active_tag": "§a[ACTIVE]",
+            "favorite_button": "§eFavorite Kits",
+            "click_favorite": "§7Click a kit to favorite or unfavorite",
+            "favorited": "§7Kit §6{kit} §7added to favorites",
+            "unfavorited": "§7Kit §6{kit} §7removed from favorites"
         },
         "border": {
             "outside": "§cYou are outside the border! Return within {radius} blocks!"
