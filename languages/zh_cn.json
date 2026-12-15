@@ -177,6 +177,10 @@
         "platform": {
             "_prefix": "§cBed§fWars §8§l» §r",
             "blocked": "§c无法在此处创建平台..."
+        },
+        "pillars": {
+            "_prefix": "",
+            "next_item": "§7下一个物品 §c{time}s"
         }
     },
     "teampvp": {

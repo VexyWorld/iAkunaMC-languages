@@ -177,6 +177,10 @@
         "platform": {
             "_prefix": "§cBed§fWars §8§l» §r",
             "blocked": "§cCannot place the platform here..."
+        },
+        "pillars": {
+            "_prefix": "",
+            "next_item": "§7Next item in §c{time}s"
         }
     },
     "teampvp": {

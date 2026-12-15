@@ -177,6 +177,10 @@
         "platform": {
             "_prefix": "§cBed§fWars §8§l» §r",
             "blocked": "§cBuraya platform yerleştirilemez..."
+        },
+        "pillars": {
+            "_prefix": "",
+            "next_item": "§7Sonraki eşya §c{time}s"
         }
     },
     "teampvp": {

@@ -177,6 +177,10 @@
         "platform": {
             "_prefix": "§cBed§fWars §8§l» §r",
             "blocked": "§cلا يمكن إنشاء المنصة هنا..."
+        },
+        "pillars": {
+            "_prefix": "",
+            "next_item": "§7العنصر التالي خلال §c{time}s"
         }
     },
     "teampvp": {
