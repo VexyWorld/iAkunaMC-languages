@@ -4945,5 +4945,34 @@
     "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§fSakin ol! CPS'ini düşür, mobil bir oyuncuya karşı oynuyorsun...",
     "report.paused": "§cSistem §8§l» §r§cKötüye kullanım nedeniyle rapor gönderme iznin yetkililer tarafından duraklatıldı.",
     "report.paused_notify": "§cSistem §8§l» §r§cYetkililer rapor gönderme iznini duraklattı.",
-    "report.unpaused_notify": "§cSistem §8§l» §r§aRapor gönderme iznin yetkililer tarafından tekrar açıldı."
+    "report.unpaused_notify": "§cSistem §8§l» §r§aRapor gönderme iznin yetkililer tarafından tekrar açıldı.",
+    "pillars": {
+        "_prefix": "§6Pillars §8§l» §r",
+        "state": {
+            "_prefix": "",
+            "waiting": "§cDaha fazla oyuncu bekleniyor...",
+            "starting": "§7Başlamasına §6{start}s",
+            "finish": "§7Lobiye dönüş §6{time}s"
+        },
+        "player": {
+            "join": "§6{player} §7oyuna katıldı §8(§f{count}§8/§f{slots}§8)",
+            "quit": "§6{player} §7oyundan ayrıldı §8(§f{count}§8/§f{slots}§8)",
+            "killed_by": "§6{player} §7, §6{killer} §7tarafından öldürüldü §8(§f{alive}§8/§f{slots}§8)",
+            "killed_void": "§6{player} §7boşluğa düştü §8(§f{alive}§8/§f{slots}§8)",
+            "winner": "§6{player} §7maçı kazandı!"
+        },
+        "command": {
+            "usage": "§cKullanım §8/§6pillars §8<§6join§8|§6leave§8>",
+            "no_arenas": "§cUygun arena yok...",
+            "not_in_arena": "§cBir arenada değilsin..."
+        },
+        "fortune": {
+            "_prefix": "",
+            "next": "§7Sonraki eşya §6{time}s"
+        },
+        "scoreboard": {
+            "_prefix": "",
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7Hayatta§8: §6{alive}{n}{right}§8§l» §r§7Kill§8: §6{kills}{n}{right}§8§l» §r§7Sonraki eşya§8: §6{next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+        }
+    }
 }

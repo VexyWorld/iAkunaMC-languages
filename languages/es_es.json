@@ -4945,5 +4945,34 @@
     "combat.cps_limit.mobile_opponent": "§dAnne §8§l» §r§f¡Tranquilo! Reduce tu CPS, estás jugando contra un jugador de móvil...",
     "report.paused": "§cSistema §8§l» §r§cTus reportes han sido pausados por el staff por uso indebido.",
     "report.paused_notify": "§cSistema §8§l» §r§cEl staff ha pausado tu permiso para enviar reportes.",
-    "report.unpaused_notify": "§cSistema §8§l» §r§aTu permiso para enviar reportes ha sido restaurado por el staff."
+    "report.unpaused_notify": "§cSistema §8§l» §r§aTu permiso para enviar reportes ha sido restaurado por el staff.",
+    "pillars": {
+        "_prefix": "§6Pillars §8§l» §r",
+        "state": {
+            "_prefix": "",
+            "waiting": "§cEsperando más jugadores...",
+            "starting": "§7Comenzando en §6{start}s",
+            "finish": "§7Volviendo al lobby en §6{time}s"
+        },
+        "player": {
+            "join": "§6{player} §7entró a la partida §8(§f{count}§8/§f{slots}§8)",
+            "quit": "§6{player} §7salió de la partida §8(§f{count}§8/§f{slots}§8)",
+            "killed_by": "§6{player} §7fue eliminado(a) por §6{killer} §8(§f{alive}§8/§f{slots}§8)",
+            "killed_void": "§6{player} §7cayó al vacío §8(§f{alive}§8/§f{slots}§8)",
+            "winner": "§6{player} §7ganó la partida!"
+        },
+        "command": {
+            "usage": "§cUsa §8/§6pillars §8<§6entrar§8|§6sair§8>",
+            "no_arenas": "§cNo hay arenas disponibles...",
+            "not_in_arena": "§cNo estás en una arena..."
+        },
+        "fortune": {
+            "_prefix": "",
+            "next": "§7Próximo objeto en §6{time}s"
+        },
+        "scoreboard": {
+            "_prefix": "",
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7Vivos§8: §6{alive}{n}{right}§8§l» §r§7Kills§8: §6{kills}{n}{right}§8§l» §r§7Próximo objeto§8: §6{next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+        }
+    }
 }
