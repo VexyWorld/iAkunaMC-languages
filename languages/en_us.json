@@ -4949,7 +4949,6 @@
     "pillars": {
         "_prefix": "§6Pillars §8§l» §r",
         "state": {
-            "_prefix": "",
             "waiting": "§cWaiting for more players...",
             "starting": "§7Starting in §6{start}s",
             "finish": "§7Returning to lobby in §6{time}s"
@@ -4962,17 +4961,16 @@
             "winner": "§6{player} §7won the match!"
         },
         "command": {
-            "usage": "§cUse §8/§6pillars §8<§6join§8|§6leave§8>",
+            "usage": "§cUse §8/§cpillars §8<§cjoin§8|§cleave§8>",
             "no_arenas": "§cNo arenas available...",
             "not_in_arena": "§cYou are not in an arena..."
         },
         "fortune": {
-            "_prefix": "",
             "next": "§7Next item in §6{time}s"
         },
         "scoreboard": {
             "_prefix": "",
-            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7Alive§8: §6{alive}{n}{right}§8§l» §r§7Kills§8: §6{kills}{n}{right}§8§l» §r§7Next item§8: §6{next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7Alive§8:§6 {alive}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Next item§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
         }
     }
 }

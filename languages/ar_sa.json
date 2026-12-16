@@ -4949,7 +4949,6 @@
     "pillars": {
         "_prefix": "§6Pillars §8§l» §r",
         "state": {
-            "_prefix": "",
             "waiting": "§cفي انتظار المزيد من اللاعبين...",
             "starting": "§7يبدأ خلال §6{start}s",
             "finish": "§7العودة إلى اللوبي خلال §6{time}s"
@@ -4962,17 +4961,16 @@
             "winner": "§6{player} §7فاز بالمباراة!"
         },
         "command": {
-            "usage": "§cاستخدم §8/§6pillars §8<§6join§8|§6leave§8>",
+            "usage": "§cاستخدم §8/§cpillars §8<§cjoin§8|§cleave§8>",
             "no_arenas": "§cلا توجد ساحات متاحة...",
             "not_in_arena": "§cأنت لست في ساحة..."
         },
         "fortune": {
-            "_prefix": "",
             "next": "§7العنصر التالي خلال §6{time}s"
         },
         "scoreboard": {
             "_prefix": "",
-            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7الأحياء§8: §6{alive}{n}{right}§8§l» §r§7القتل§8: §6{kills}{n}{right}§8§l» §r§7العنصر التالي§8: §6{next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7الأحياء§8:§6 {alive}{n}{right}§8§l» §r§7القتل§8:§6 {kills}{n}{right}§8§l» §r§7العنصر التالي§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
         }
     }
 }

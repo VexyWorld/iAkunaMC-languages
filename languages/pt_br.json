@@ -4949,7 +4949,6 @@
     "pillars": {
         "_prefix": "§6Pillars §8§l» §r",
         "state": {
-            "_prefix": "",
             "waiting": "§cAguardando mais jogadores...",
             "starting": "§7Começando em §6{start}s",
             "finish": "§7Voltando ao lobby em §6{time}s"
@@ -4962,17 +4961,16 @@
             "winner": "§6{player} §7venceu a partida!"
         },
         "command": {
-            "usage": "§cUtilize §8/§6pillars §8<§6entrar§8|§6sair§8>",
+            "usage": "§cUtilize §8/§cpillars §8<§centrar§8|§csair§8>",
             "no_arenas": "§cNão há arenas disponíveis...",
             "not_in_arena": "§cVocê não está em uma arena..."
         },
         "fortune": {
-            "_prefix": "",
             "next": "§7Próximo item em §6{time}s"
         },
         "scoreboard": {
             "_prefix": "",
-            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7Vivos§8: §6{alive}{n}{right}§8§l» §r§7Kills§8: §6{kills}{n}{right}§8§l» §r§7Próximo item§8: §6{next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7Vivos§8:§6 {alive}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Próximo item§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
         }
     }
 }

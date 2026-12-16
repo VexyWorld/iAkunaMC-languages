@@ -4949,7 +4949,6 @@
     "pillars": {
         "_prefix": "§6Pillars §8§l» §r",
         "state": {
-            "_prefix": "",
             "waiting": "§c正在等待更多玩家...",
             "starting": "§7将在 §6{start}s §7后开始",
             "finish": "§7将在 §6{time}s §7后返回大厅"
@@ -4962,17 +4961,16 @@
             "winner": "§6{player} §7赢得了比赛!"
         },
         "command": {
-            "usage": "§c请使用 §8/§6pillars §8<§6join§8|§6leave§8>",
+            "usage": "§c请使用 §8/§cpillars §8<§cjoin§8|§cleave§8>",
             "no_arenas": "§c没有可用的竞技场...",
             "not_in_arena": "§c你不在竞技场中..."
         },
         "fortune": {
-            "_prefix": "",
             "next": "§7下一个物品 §6{time}s"
         },
         "scoreboard": {
             "_prefix": "",
-            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7存活§8: §6{alive}{n}{right}§8§l» §r§7击杀§8: §6{kills}{n}{right}§8§l» §r§7下一物品§8: §6{next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7存活§8:§6 {alive}{n}{right}§8§l» §r§7击杀§8:§6 {kills}{n}{right}§8§l» §r§7下一物品§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
         }
     }
 }
