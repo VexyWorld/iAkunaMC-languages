@@ -179,7 +179,6 @@
             "blocked": "§cここにプラットフォームを作成できません..."
         },
         "pillars": {
-            "_prefix": "",
             "next_item": "§7次のアイテムまで §c{time}s"
         }
     },

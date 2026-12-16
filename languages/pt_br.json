@@ -179,7 +179,6 @@
             "blocked": "§cNão é possível criar a plataforma aqui..."
         },
         "pillars": {
-            "_prefix": "",
             "next_item": "§7Próximo item em §c{time}s"
         }
     },
