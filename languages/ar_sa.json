@@ -4957,8 +4957,7 @@
             "join": "§6{player} §7انضم إلى المباراة §8(§f{count}§8/§f{slots}§8)",
             "quit": "§6{player} §7غادر المباراة §8(§f{count}§8/§f{slots}§8)",
             "killed_by": "§6{player} §7قُتل بواسطة §6{killer} §8(§f{alive}§8/§f{slots}§8)",
-            "killed_void": "§6{player} §7سقط في الفراغ §8(§f{alive}§8/§f{slots}§8)",
-            "winner": "§6{player} §7فاز بالمباراة!"
+            "killed_void": "§6{player} §7سقط في الفراغ §8(§f{alive}§8/§f{slots}§8)"
         },
         "command": {
             "usage": "§cاستخدم §8/§cpillars §8<§cjoin§8|§cleave§8>",

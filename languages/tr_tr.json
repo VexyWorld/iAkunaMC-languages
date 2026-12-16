@@ -4957,8 +4957,7 @@
             "join": "§6{player} §7oyuna katıldı §8(§f{count}§8/§f{slots}§8)",
             "quit": "§6{player} §7oyundan ayrıldı §8(§f{count}§8/§f{slots}§8)",
             "killed_by": "§6{player} §7, §6{killer} §7tarafından öldürüldü §8(§f{alive}§8/§f{slots}§8)",
-            "killed_void": "§6{player} §7boşluğa düştü §8(§f{alive}§8/§f{slots}§8)",
-            "winner": "§6{player} §7maçı kazandı!"
+            "killed_void": "§6{player} §7boşluğa düştü §8(§f{alive}§8/§f{slots}§8)"
         },
         "command": {
             "usage": "§cKullanım §8/§cpillars §8<§cjoin§8|§cleave§8>",

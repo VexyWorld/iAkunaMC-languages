@@ -4957,8 +4957,7 @@
             "join": "§6{player} §7вошёл в игру §8(§f{count}§8/§f{slots}§8)",
             "quit": "§6{player} §7вышел из игры §8(§f{count}§8/§f{slots}§8)",
             "killed_by": "§6{player} §7убит игроком §6{killer} §8(§f{alive}§8/§f{slots}§8)",
-            "killed_void": "§6{player} §7упал в пустоту §8(§f{alive}§8/§f{slots}§8)",
-            "winner": "§6{player} §7победил в матче!"
+            "killed_void": "§6{player} §7упал в пустоту §8(§f{alive}§8/§f{slots}§8)"
         },
         "command": {
             "usage": "§cИспользуйте §8/§cpillars §8<§cjoin§8|§cleave§8>",

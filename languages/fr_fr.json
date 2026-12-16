@@ -4957,8 +4957,7 @@
             "join": "§6{player} §7a rejoint la partie §8(§f{count}§8/§f{slots}§8)",
             "quit": "§6{player} §7a quitté la partie §8(§f{count}§8/§f{slots}§8)",
             "killed_by": "§6{player} §7a été tué(e) par §6{killer} §8(§f{alive}§8/§f{slots}§8)",
-            "killed_void": "§6{player} §7est tombé(e) dans le vide §8(§f{alive}§8/§f{slots}§8)",
-            "winner": "§6{player} §7a gagné la partie!"
+            "killed_void": "§6{player} §7est tombé(e) dans le vide §8(§f{alive}§8/§f{slots}§8)"
         },
         "command": {
             "usage": "§cUtilisez §8/§cpillars §8<§cjoin§8|§cleave§8>",

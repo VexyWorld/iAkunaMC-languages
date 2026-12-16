@@ -4957,8 +4957,7 @@
             "join": "§6{player} §7が参加しました §8(§f{count}§8/§f{slots}§8)",
             "quit": "§6{player} §7が退出しました §8(§f{count}§8/§f{slots}§8)",
             "killed_by": "§6{player} §7は §6{killer} §7に倒されました §8(§f{alive}§8/§f{slots}§8)",
-            "killed_void": "§6{player} §7は奈落に落ちました §8(§f{alive}§8/§f{slots}§8)",
-            "winner": "§6{player} §7が勝利しました!"
+            "killed_void": "§6{player} §7は奈落に落ちました §8(§f{alive}§8/§f{slots}§8)"
         },
         "command": {
             "usage": "§c使用方法 §8/§cpillars §8<§cjoin§8|§cleave§8>",
