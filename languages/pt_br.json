@@ -177,6 +177,9 @@
         "platform": {
             "_prefix": "§cBed§fWars §8§l» §r",
             "blocked": "§cNão é possível criar a plataforma aqui..."
+        },
+        "pillars": {
+            "next_item": "§7Próximo item em §c{time}s"
         }
     },
     "teampvp": {
@@ -4699,53 +4702,63 @@
     },
     "event": {
         "_prefix": "§bEvento §8§l» §r",
+        "_noprefix": [
+            "announce",
+            "border",
+            "scoreboard",
+            "finished",
+            "mail",
+            "info",
+            "list",
+            "help"
+        ],
         "none": "§cNão há nenhum evento ativo no momento...",
-        "already_started": "§cEste evento já foi iniciado...",
+        "already_started": "§cEsse evento já foi iniciado...",
         "full": "§cO evento está lotado!",
         "arena_full": "§cA arena do evento está lotada ou indisponível...",
         "world_unavailable": "§cMundo do evento indisponível no momento...",
         "not_in": "§cVocê não está em nenhum evento...",
         "joined": "§7Você entrou no evento §b{event}§7!",
-        "left": "§7Você saiu do evento.",
+        "left": "§7Você saiu do evento",
         "kicked": "§cVocê foi removido do evento pela equipe...",
         "started": "§7O evento §b{event} §7começou!",
-        "cancelled": "§cO evento {event}foi cancelado pela equipe...",
-        "join_reminder": "§7O evento §f{event} §7está aberto! Utilize §8/§bevento entrar§7.",
+        "cancelled": "§cO evento {event} foi cancelado pela equipe...",
+        "join_reminder": "§7O evento §b{event} §7está aberto! Utilize §8/§bevento entrar",
         "minigame": {
-            "blocked": "§cOs minigames estão bloqueados durante o evento §f{event}§c! Utilize §8/§bevento entrar§c"
+            "blocked": "§cOs minigames estão bloqueados durante o evento {event}! Utilize §8/§cevento entrar"
         },
         "party": {
-            "required": "§cEste evento é exclusivo para jogadores em party! Utilize §8/§bparty criar§c"
+            "required": "§cEsse evento é exclusivo para jogadores em party! Utilize §8/§cparty criar"
         },
         "spectate": {
             "disabled": "§cO modo espectador está desativado nesse evento...",
-            "already_playing": "§cVocê está jogando no evento! Utilize §8/§bevento sair §cantes de assistir",
+            "already_playing": "§cVocê está jogando no evento! Utilize §8/§cevento sair §cantes de assistir",
             "target_not_found": "§cJogador(a) não encontrado(a) vivo(a) no evento...",
             "unavailable": "§cLocal do evento indisponível para assistir no momento...",
-            "started": "§7Assistindo ao evento §b{event}§7! Utilize §8/§bevento sair §7para voltar ao lobby.",
-            "left": "§7Você parou de assistir ao evento."
+            "started": "§7Assistindo ao evento §b{event}§7! Utilize §8/§bevento sair §7para voltar ao lobby",
+            "left": "§7Você parou de assistir ao evento"
         },
         "announce": {
-            "_prefix": "",
-            "header": "§b§lEVENTO INICIANDO! §r§f{event} §8({type}§8)",
-            "join_hint": "§7Entre agora usando §8/§bevento entrar §7(Minigames bloqueados durante o evento)."
+            "header": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §bEvento §8===-=-=-=-{n}§7Evento §b{event} §8(§7{type}§8) §7iniciando!",
+            "join_hint": "§7Utilize §8/§bevento entrar §7para participar §8(§7minigames bloqueados durante o evento§8)"
         },
         "pvp": {
-            "grace": "§ePvP será liberado em §f{time}§e!",
+            "_noprefix": [
+                "countdown_tip"
+            ],
+            "grace": "§7O PvP será liberado em §b{time}§7!",
             "enabled": "§7O PvP foi §b§lLIBERADO§r§7! Boa sorte!",
             "not_started": "§cO PvP só será liberado após o início do evento...",
             "disabled": "§cO PvP está desativado nesse evento...",
             "wait": "§cPvP liberado em {time}!",
-            "countdown_tip": "§bEvento §8| §ePvP em §f{time}s",
+            "countdown_tip": "§7PvP em §b{time}s",
             "wrong_target": "§cVocê só pode atacar o(s) jogador(es) liberado(s) para você!",
             "same_team": "§cVocê não pode atacar alguém do mesmo time..."
         },
         "border": {
-            "_prefix": "",
             "outside": "§cFora da borda do evento! Volte para o centro"
         },
         "scoreboard": {
-            "_prefix": "",
             "alive": "Vivos",
             "lives": "Vidas",
             "kills": "Kills",
@@ -4758,33 +4771,34 @@
             "pair": "§7Seu oponente atual é§8: §c{target}"
         },
         "duel": {
-            "bye": "§eVocê recebeu BYE nessa rodada e avançou automaticamente!"
+            "bye": "§7Você recebeu §bBYE §7nessa rodada e avançou automaticamente!"
         },
         "round": {
-            "duel_win": "§f{winner} §avenceu o Round §f{round}§a! §8(§f{label0} §a{wins0} §7x §c{wins1} §f{label1} §8| §7Meta: {target}§8)",
-            "win": "§f{team} §avenceu o Round §f{round}§a! §8({scores}§8)",
+            "duel_win": "§b{winner} §7venceu o §bRound {round}§7! §8(§f{label0} §b{wins0} §7x §c{wins1} §f{label1} §8| §7Meta§8: §f{target}§8)",
+            "win": "§b{team} §7venceu o §bRound {round}§7! §8(§7{scores}§8)",
             "starting": "§7Iniciando §bRound {round} §8(§7times mantidos§8)§7!"
         },
         "life": {
-            "lost": "§eVocê perdeu 1 vida! Vidas restantes§8: §c{lives}§e."
+            "lost": "§7Você perdeu §c1 vida§7! Vidas restantes§8: §c{lives}"
         },
         "player": {
-            "eliminated": "§c{player} §7foi eliminado! Restam §f{alive} §7vivos"
+            "eliminated": "§b{player} §7foi eliminado(a)! Restam §f{alive} §7vivos"
         },
         "eliminated": {
-            "self": "§cSuas vidas acabaram! Acompanhe o evento ou utilize §8/§bevento sair§c"
+            "self": "§cSuas vidas acabaram! Acompanhe o evento ou utilize §8/§cevento sair"
         },
         "finished": {
-            "_prefix": "",
-            "header": "§b§lEVENTO ENCERRADO! §r§f{event}",
+            "header": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §bEvento Encerrado §8===-=-=-=-{n}§7Evento§8: §b{event}",
             "place1": "§e1º Lugar§8: §f{players}",
             "place2": "§f2º Lugar§8: §7{players}",
             "place3": "§63º Lugar§8: §7{players}"
         },
         "reward": {
+            "_noprefix": [
+                "tier"
+            ],
             "received": "§7Você recebeu pelo §f{place} §7em §b{event}§8: {rewards}",
             "tier": {
-                "_prefix": "",
                 "top1": "§e1º Lugar",
                 "top2": "§f2º Lugar",
                 "top3": "§63º Lugar",
@@ -4792,28 +4806,24 @@
             }
         },
         "mail": {
-            "_prefix": "",
-            "reward": "§7Parabéns pelo §f{place} §7no evento §b{event}§7! Resgate seu prêmio no §3/correio§7."
+            "reward": "§7Parabéns pelo §f{place} §7no evento §b{event}§7! Resgate seu prêmio utilizando §8/§bcorreio"
         },
         "info": {
-            "_prefix": "",
-            "header": "§bEvento §8§l» §r§f{event} §8(§7{type} §8| §e{state}§8)",
+            "header": "§bEvento §8§l» §r§f{event} §8(§7{type} §8| §b{state}§8)",
             "counts": "§7Participantes§8: §f{total} §8(§aVivos§8: §f{alive} §8| §3Assistindo§8: §f{specs}§8)",
             "rules": "§7Trava minigames§8: §f{lock} §8| §7PvP§8: §f{pvp} §8| §7Vidas§8: §f{lives} §8| §7Rounds§8: §f{round}/{rounds} §8| §7Party§8: §f{party} §8| §7Spec§8: §f{spec} §8| §7Alvo§8: §f{target} §8| §7Blocos§8: §f{blocks}",
             "scores": "§7Placar de Rounds§8: §f{scores}",
             "reward": "{place}§8: {rewards}"
         },
         "list": {
-            "_prefix": "",
             "alive": "§bEvento §8§l» §r§aVivos §8(§f{count}§8): §f{players}",
             "eliminated": "§7Eliminados §8(§f{count}§8): §7{players}",
             "spectators": "§3Assistindo §8(§f{count}§8): §7{players}"
         },
         "help": {
-            "_prefix": "",
             "header": "§bEvento §8§l» §r§7Comandos disponíveis§8:",
             "join": "§8/§b{label} entrar §8- §7Entra no evento ativo",
-            "spectate": "§8/§b{label} assistir [jogador] §8- §7Assiste ao evento",
+            "spectate": "§8/§b{label} assistir §8[§bjogador§8] §8- §7Assiste ao evento",
             "leave": "§8/§b{label} sair §8- §7Sai do evento ou do modo espectador",
             "info": "§8/§b{label} lista §8| §8/§b{label} info §8- §7Vê participantes e detalhes"
         }

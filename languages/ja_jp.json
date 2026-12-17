@@ -177,6 +177,9 @@
         "platform": {
             "_prefix": "§cBed§fWars §8§l» §r",
             "blocked": "§cここにプラットフォームを作成できません..."
+        },
+        "pillars": {
+            "next_item": "§7次のアイテムまで §c{time}s"
         }
     },
     "teampvp": {
@@ -4699,6 +4702,16 @@
     },
     "event": {
         "_prefix": "§bEvent §8§l» §r",
+        "_noprefix": [
+            "announce",
+            "border",
+            "scoreboard",
+            "finished",
+            "mail",
+            "info",
+            "list",
+            "help"
+        ],
         "none": "§cThere is no active event right now.",
         "already_started": "§cThis event has already started.",
         "full": "§cThe event is full!",
@@ -4706,46 +4719,46 @@
         "world_unavailable": "§cEvent world is currently unavailable.",
         "not_in": "§cYou are not in any event.",
         "joined": "§aYou joined the event §f{event}§a!",
-        "left": "§7You left the event.",
+        "left": "§7You left the event",
         "kicked": "§cYou were removed from the event by the staff.",
         "started": "§aThe event §f{event} §ahas started!",
-        "cancelled": "§cThe event {event}was cancelled by the staff.",
-        "join_reminder": "§7The event §f{event} §7is open! Use §8/§bevento entrar§7.",
+        "cancelled": "§cThe event {event} was cancelled by the staff.",
+        "join_reminder": "§7The event §b{event} §7is open! Use §8/§bevento entrar",
         "minigame": {
-            "blocked": "§cMinigames are locked during the event §f{event}§c! Use §8/§bevento entrar§c."
+            "blocked": "§cMinigames are locked during the event {event}! Use §8/§cevento entrar§c."
         },
         "party": {
-            "required": "§cThis event is party-only! Join or create a party with §8/§bparty criar§c."
+            "required": "§cThis event is party-only! Join or create a party with §8/§cparty criar§c."
         },
         "spectate": {
             "disabled": "§cSpectator mode is disabled for this event.",
-            "already_playing": "§cYou are playing in the event! Use §8/§bevento sair §cbefore spectating.",
+            "already_playing": "§cYou are playing in the event! Use §8/§cevento sair §cbefore spectating.",
             "target_not_found": "§cPlayer {player}was not found alive in the event.",
             "unavailable": "§cEvent location is unavailable to spectate right now.",
-            "started": "§aSpectating event §f{event}§a! Use §8/§bevento sair §ato return to the lobby.",
-            "left": "§7You stopped spectating the event."
+            "started": "§aSpectating event §f{event}§a! Use §8/§bevento sair §ato return to the lobby",
+            "left": "§7You stopped spectating the event"
         },
         "announce": {
-            "_prefix": "",
-            "header": "§b§lEVENT STARTING! §r§f{event} §8({type}§8)",
+            "header": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §bイベント §8===-=-=-=-{n}§7イベント §b{event} §8(§7{type}§8) §7が開始します!",
             "join_hint": "§7Join now using §8/§bevento entrar §7(Minigames blocked during the event)."
         },
         "pvp": {
-            "grace": "§ePvP will be enabled in §f{time}§e!",
+            "_noprefix": [
+                "countdown_tip"
+            ],
+            "grace": "§7PvP will be enabled in §b{time}§7!",
             "enabled": "§aPvP is now §lENABLED§r§a! Good luck!",
             "not_started": "§cPvP is only enabled after the event starts.",
             "disabled": "§cPvP is disabled in this event.",
             "wait": "§cPvP enabled in {time}!",
-            "countdown_tip": "§bEvent §8| §ePvP in §f{time}s",
+            "countdown_tip": "§7PvPまで §b{time}s",
             "wrong_target": "§cYou can only attack your assigned target(s)!",
             "same_team": "§cYou cannot attack a teammate."
         },
         "border": {
-            "_prefix": "",
             "outside": "§cOutside the event border! Return to the center."
         },
         "scoreboard": {
-            "_prefix": "",
             "alive": "Alive",
             "lives": "Lives",
             "kills": "Kills",
@@ -4758,33 +4771,34 @@
             "pair": "§7Your current opponent is§8: §c{target}"
         },
         "duel": {
-            "bye": "§eYou received a BYE this round and automatically advanced!"
+            "bye": "§7You received a BYE this round and automatically advanced!"
         },
         "round": {
-            "duel_win": "§f{winner} §awon Round §f{round}§a! §8(§f{label0} §a{wins0} §7x §c{wins1} §f{label1} §8| §7Goal: {target}§8)",
-            "win": "§f{team} §awon Round §f{round}§a! §8({scores}§8)",
+            "duel_win": "§b{winner} §7won Round §b{round}§7! §8(§f{label0} §b{wins0} §7x §c{wins1} §f{label1} §8| §7Goal: {target}§8)",
+            "win": "§b{team} §7won Round §b{round}§7! §8(§7{scores}§8)",
             "starting": "§aStarting §eRound {round} §a(teams locked)!"
         },
         "life": {
-            "lost": "§eYou lost 1 life! Remaining lives§8: §c{lives}§e."
+            "lost": "§7You lost 1 life! Remaining lives§8: §c{lives}"
         },
         "player": {
-            "eliminated": "§c{player} §7was eliminated! §f{alive} §7alive remaining."
+            "eliminated": "§b{player} §7was eliminated! §f{alive} §7alive remaining."
         },
         "eliminated": {
-            "self": "§cYou ran out of lives! Spectate the event or use §8/§bevento sair§c."
+            "self": "§cYou ran out of lives! Spectate the event or use §8/§cevento sair§c."
         },
         "finished": {
-            "_prefix": "",
-            "header": "§b§lEVENT ENDED! §r§f{event}",
+            "header": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §bイベント終了 §8===-=-=-=-{n}§7イベント§8: §b{event}",
             "place1": "§e1st Place§8: §f{players}",
             "place2": "§f2nd Place§8: §7{players}",
             "place3": "§63rd Place§8: §7{players}"
         },
         "reward": {
+            "_noprefix": [
+                "tier"
+            ],
             "received": "§7You received for §f{place} §7in §b{event}§8: {rewards}",
             "tier": {
-                "_prefix": "",
                 "top1": "§e1st Place",
                 "top2": "§f2nd Place",
                 "top3": "§63rd Place",
@@ -4792,25 +4806,21 @@
             }
         },
         "mail": {
-            "_prefix": "",
-            "reward": "§7Congratulations on §f{place} §7in event §b{event}§7! Claim your reward in §3/mail§7."
+            "reward": "§7Congratulations on §f{place} §7in event §b{event}§7! Claim your reward in §8/§bmail"
         },
         "info": {
-            "_prefix": "",
-            "header": "§bEvent §8§l» §r§f{event} §8(§7{type} §8| §e{state}§8)",
+            "header": "§bEvent §8§l» §r§f{event} §8(§7{type} §8| §b{state}§8)",
             "counts": "§7Participants§8: §f{total} §8(§aAlive§8: §f{alive} §8| §3Watching§8: §f{specs}§8)",
             "rules": "§7Lock minigames§8: §f{lock} §8| §7PvP§8: §f{pvp} §8| §7Lives§8: §f{lives} §8| §7Rounds§8: §f{round}/{rounds} §8| §7Party§8: §f{party} §8| §7Spec§8: §f{spec} §8| §7Target§8: §f{target} §8| §7Blocks§8: §f{blocks}",
             "scores": "§7Round Scores§8: §f{scores}",
             "reward": "{place}§8: {rewards}"
         },
         "list": {
-            "_prefix": "",
             "alive": "§bEvent §8§l» §r§aAlive §8(§f{count}§8): §f{players}",
             "eliminated": "§7Eliminated §8(§f{count}§8): §7{players}",
             "spectators": "§3Watching §8(§f{count}§8): §7{players}"
         },
         "help": {
-            "_prefix": "",
             "header": "§bEvent §8§l» §r§7Available commands§8:",
             "join": "§8/§b{label} entrar §8- §7Join the active event",
             "spectate": "§8/§b{label} assistir [player] §8- §7Watch the active event",
