@@ -4665,6 +4665,14 @@
             "wand": {
                 "desc": "選択ワンドを切り替えます (WorldEdit)",
                 "usage": "/wand"
+            },
+            "hg": {
+                "desc": "Joins or manages HardcoreGames matches",
+                "usage": "hg <join|leave|kit|feast|dupla>"
+            },
+            "hgmenu": {
+                "desc": "Opens the HardcoreGames selection menu",
+                "usage": "hgmenu"
             }
         }
     },
@@ -4938,6 +4946,32 @@
     "report.paused": "§cシステム §8§l» §r§c不適切な使用により、スタッフによって通報機能が一時停止されています。",
     "report.paused_notify": "§cシステム §8§l» §r§cスタッフによって通報の送信が一時停止されました。",
     "report.unpaused_notify": "§cシステム §8§l» §r§aスタッフによって通報の送信が再開されました。",
+    "pillars": {
+        "_prefix": "§6Pillars §8§l» §r",
+        "state": {
+            "waiting": "§cプレイヤーを待っています...",
+            "starting": "§7開始まで §6{start}s",
+            "finish": "§7ロビーに戻るまで §6{time}s"
+        },
+        "player": {
+            "join": "§6{player} §7が参加しました §8(§f{count}§8/§f{slots}§8)",
+            "quit": "§6{player} §7が退出しました §8(§f{count}§8/§f{slots}§8)",
+            "killed_by": "§6{player} §7は §6{killer} §7に倒されました §8(§f{alive}§8/§f{slots}§8)",
+            "killed_void": "§6{player} §7は奈落に落ちました §8(§f{alive}§8/§f{slots}§8)"
+        },
+        "command": {
+            "usage": "§c使用方法 §8/§cpillars §8<§cjoin§8|§cleave§8>",
+            "no_arenas": "§c利用可能なアリーナがありません...",
+            "not_in_arena": "§cアリーナに参加していません..."
+        },
+        "fortune": {
+            "next": "§7次のアイテムまで §6{time}s"
+        },
+        "scoreboard": {
+            "_prefix": "",
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7生存§8:§6 {alive}{n}{right}§8§l» §r§7キル§8:§6 {kills}{n}{right}§8§l» §r§7次のアイテム§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+        }
+    },
     "hg": {
         "_prefix": "§6Hardcore§eGames §8§l» §r",
         "_noprefix": [

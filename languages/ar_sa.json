@@ -4665,6 +4665,14 @@
             "wand": {
                 "desc": "تفعيل أو تعطيل فأس التحديد (WorldEdit)",
                 "usage": "/wand"
+            },
+            "hg": {
+                "desc": "Joins or manages HardcoreGames matches",
+                "usage": "hg <join|leave|kit|feast|dupla>"
+            },
+            "hgmenu": {
+                "desc": "Opens the HardcoreGames selection menu",
+                "usage": "hgmenu"
             }
         }
     },
@@ -4938,6 +4946,32 @@
     "report.paused": "§cالنظام §8§l» §r§cتم إيقاف بلاغاتك مؤقتاً من قبل الإدارة بسبب سوء الاستخدام.",
     "report.paused_notify": "§cالنظام §8§l» §r§cقامت الإدارة بإيقاف قدرتك على إرسال البلاغات.",
     "report.unpaused_notify": "§cالنظام §8§l» §r§aتمت استعادة قدرتك على إرسال البلاغات من قبل الإدارة.",
+    "pillars": {
+        "_prefix": "§6Pillars §8§l» §r",
+        "state": {
+            "waiting": "§cفي انتظار المزيد من اللاعبين...",
+            "starting": "§7يبدأ خلال §6{start}s",
+            "finish": "§7العودة إلى اللوبي خلال §6{time}s"
+        },
+        "player": {
+            "join": "§6{player} §7انضم إلى المباراة §8(§f{count}§8/§f{slots}§8)",
+            "quit": "§6{player} §7غادر المباراة §8(§f{count}§8/§f{slots}§8)",
+            "killed_by": "§6{player} §7قُتل بواسطة §6{killer} §8(§f{alive}§8/§f{slots}§8)",
+            "killed_void": "§6{player} §7سقط في الفراغ §8(§f{alive}§8/§f{slots}§8)"
+        },
+        "command": {
+            "usage": "§cاستخدم §8/§cpillars §8<§cjoin§8|§cleave§8>",
+            "no_arenas": "§cلا توجد ساحات متاحة...",
+            "not_in_arena": "§cأنت لست في ساحة..."
+        },
+        "fortune": {
+            "next": "§7العنصر التالي خلال §6{time}s"
+        },
+        "scoreboard": {
+            "_prefix": "",
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7الأحياء§8:§6 {alive}{n}{right}§8§l» §r§7القتل§8:§6 {kills}{n}{right}§8§l» §r§7العنصر التالي§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+        }
+    },
     "hg": {
         "_prefix": "§6Hardcore§eGames §8§l» §r",
         "_noprefix": [

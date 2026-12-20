@@ -4665,6 +4665,14 @@
             "wand": {
                 "desc": "Включает или отключает топор выделения (WorldEdit)",
                 "usage": "/wand"
+            },
+            "hg": {
+                "desc": "Joins or manages HardcoreGames matches",
+                "usage": "hg <join|leave|kit|feast|dupla>"
+            },
+            "hgmenu": {
+                "desc": "Opens the HardcoreGames selection menu",
+                "usage": "hgmenu"
             }
         }
     },
@@ -4938,6 +4946,32 @@
     "report.paused": "§cСистема §8§l» §r§cВаши жалобы были приостановлены персоналом за злоупотребление.",
     "report.paused_notify": "§cСистема §8§l» §r§cПерсонал приостановил вашу возможность отправлять жалобы.",
     "report.unpaused_notify": "§cСистема §8§l» §r§aВаша возможность отправлять жалобы восстановлена персоналом.",
+    "pillars": {
+        "_prefix": "§6Pillars §8§l» §r",
+        "state": {
+            "waiting": "§cОжидание игроков...",
+            "starting": "§7Начало через §6{start}s",
+            "finish": "§7Возврат в лобби через §6{time}s"
+        },
+        "player": {
+            "join": "§6{player} §7вошёл в игру §8(§f{count}§8/§f{slots}§8)",
+            "quit": "§6{player} §7вышел из игры §8(§f{count}§8/§f{slots}§8)",
+            "killed_by": "§6{player} §7убит игроком §6{killer} §8(§f{alive}§8/§f{slots}§8)",
+            "killed_void": "§6{player} §7упал в пустоту §8(§f{alive}§8/§f{slots}§8)"
+        },
+        "command": {
+            "usage": "§cИспользуйте §8/§cpillars §8<§cjoin§8|§cleave§8>",
+            "no_arenas": "§cНет доступных арен...",
+            "not_in_arena": "§cВы не на арене..."
+        },
+        "fortune": {
+            "next": "§7Следующий предмет через §6{time}s"
+        },
+        "scoreboard": {
+            "_prefix": "",
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7Живы§8:§6 {alive}{n}{right}§8§l» §r§7Убийств§8:§6 {kills}{n}{right}§8§l» §r§7Предмет§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+        }
+    },
     "hg": {
         "_prefix": "§6Hardcore§eGames §8§l» §r",
         "_noprefix": [

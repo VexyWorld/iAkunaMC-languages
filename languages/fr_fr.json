@@ -4665,6 +4665,14 @@
             "wand": {
                 "desc": "Active ou désactive la hache de sélection (WorldEdit)",
                 "usage": "/wand"
+            },
+            "hg": {
+                "desc": "Joins or manages HardcoreGames matches",
+                "usage": "hg <join|leave|kit|feast|dupla>"
+            },
+            "hgmenu": {
+                "desc": "Opens the HardcoreGames selection menu",
+                "usage": "hgmenu"
             }
         }
     },
@@ -4938,6 +4946,32 @@
     "report.paused": "§cSystème §8§l» §r§cVos signalements ont été mis en pause par le staff pour abus.",
     "report.paused_notify": "§cSystème §8§l» §r§cLe staff a mis en pause votre permission d'envoyer des signalements.",
     "report.unpaused_notify": "§cSystème §8§l» §r§aVotre permission d'envoyer des signalements a été rétablie par le staff.",
+    "pillars": {
+        "_prefix": "§6Pillars §8§l» §r",
+        "state": {
+            "waiting": "§cEn attente de joueurs...",
+            "starting": "§7Début dans §6{start}s",
+            "finish": "§7Retour au lobby dans §6{time}s"
+        },
+        "player": {
+            "join": "§6{player} §7a rejoint la partie §8(§f{count}§8/§f{slots}§8)",
+            "quit": "§6{player} §7a quitté la partie §8(§f{count}§8/§f{slots}§8)",
+            "killed_by": "§6{player} §7a été tué(e) par §6{killer} §8(§f{alive}§8/§f{slots}§8)",
+            "killed_void": "§6{player} §7est tombé(e) dans le vide §8(§f{alive}§8/§f{slots}§8)"
+        },
+        "command": {
+            "usage": "§cUtilisez §8/§cpillars §8<§cjoin§8|§cleave§8>",
+            "no_arenas": "§cAucune arène disponible...",
+            "not_in_arena": "§cVous n'êtes pas dans une arène..."
+        },
+        "fortune": {
+            "next": "§7Prochain objet dans §6{time}s"
+        },
+        "scoreboard": {
+            "_prefix": "",
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Pillars{n}{right}{bar}{n}{right}§8§l» §r§7En vie§8:§6 {alive}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Prochain objet§8:§6 {next}s{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+        }
+    },
     "hg": {
         "_prefix": "§6Hardcore§eGames §8§l» §r",
         "_noprefix": [
