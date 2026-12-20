@@ -5014,7 +5014,8 @@
             "announced": "§7O Feast nasce em §6{minutes}m §7em X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
             "spawned": "§7O Feast nasceu em X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}§7!",
             "not_announced": "§cO Feast ainda não foi anunciado...",
-            "coords": "§7Feast§8: X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
+            "coords": "§7Feast§8: X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
+            "countdown": "§7O Feast nasce em §6{seconds} §7em X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
         },
         "bonusfeast": {
             "spawned": "§7Bonus Feast gerado em X§8:§6 {x} §7Z§8:§6 {z}"

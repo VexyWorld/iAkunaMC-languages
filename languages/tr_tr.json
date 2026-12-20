@@ -5014,7 +5014,8 @@
             "announced": "§7The Feast spawns in §6{minutes}m §7at X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
             "spawned": "§7The Feast spawned at X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}§7!",
             "not_announced": "§cThe Feast has not been announced yet...",
-            "coords": "§7Feast§8: X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
+            "coords": "§7Feast§8: X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
+            "countdown": "§7Feast §6{seconds} §7sonra X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z} §7konumunda doğacak"
         },
         "bonusfeast": {
             "spawned": "§7Bonus Feast spawned at X§8:§6 {x} §7Z§8:§6 {z}"
