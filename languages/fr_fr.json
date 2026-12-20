@@ -5018,7 +5018,6 @@
         "final_arena": {
             "started": "§7The Final Arena has started!"
         },
-        "win": "§6{winner} §7won the match!",
         "draw": "§7The match ended in a draw",
         "duo": {
             "_noprefix": [
