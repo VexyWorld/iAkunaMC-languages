@@ -4977,10 +4977,12 @@
         "_noprefix": [
             "border",
             "compass",
+            "finish",
             "item",
             "mode",
             "scoreboard",
-            "starting"
+            "starting",
+            "waiting"
         ],
         "cmd": {
             "usage": "§cUse §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
@@ -4998,8 +5000,8 @@
             "ended": "§7Invincibility has ended! PvP enabled!"
         },
         "death": {
-            "killed": "§6{victim} §7was killed by §6{killer} §8(§f{alive} §7alive§8)",
-            "generic": "§6{victim} §7died §8(§f{alive} §7alive§8)"
+            "killed": "§6{victim} §7was killed by §6{killer} §8(§f{alive}§8/§f{max}§8)",
+            "generic": "§6{victim} §7died §8(§f{alive}§8/§f{max}§8)"
         },
         "minifeast": {
             "spawned": "§7Mini-Feast spawned at §7X§8:§6 {x} §7Z§8:§6 {z}"
@@ -5097,11 +5099,13 @@
         },
         "scoreboard": {
             "_prefix": "",
-            "format": "{right} §fi§cAkuna§9MC §8§l» §r§6Hardcore§eGames{n}{right}{bar}{n}{right}§8§l» §r§7Time§8:§6 {time}{n}{right}§8§l» §r§7Alive§8:§6 {alive}§8/§f{max}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Kit 1§8:§6 {kit1}{n}{right}§8§l» §r§7Kit 2§8:§e {kit2}{n}{right}§8§l» §r§7Mode§8:§f {mode}{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Hardcore§eGames{n}{right}{bar}{n}{right}§8§l» §r§7Time§8:§6 {time}{n}{right}§8§l» §r§7Alive§8:§6 {alive}§8/§f{max}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Kit 1§8:§6 {kit1}{n}{right}§8§l» §r§7Kit 2§8:§6 {kit2}{n}{right}§8§l» §r§7Mode§8:§6 {mode}{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
         },
         "mode": {
             "solo": "Solo",
             "duo": "Duo"
-        }
+        },
+        "waiting": "§cWaiting for more players...",
+        "finish": "§7Returning to lobby in §6{time}s"
     }
 }
