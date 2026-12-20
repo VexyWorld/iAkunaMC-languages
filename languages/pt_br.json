@@ -4979,7 +4979,8 @@
             "compass",
             "item",
             "mode",
-            "scoreboard"
+            "scoreboard",
+            "starting"
         ],
         "cmd": {
             "usage": "§cUtilize §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
@@ -4990,10 +4991,10 @@
             "no_arena": "§cEsse modo está cheio..."
         },
         "join": "§6{player} §7entrou na partida §8(§f{count}§8/§f{max}§8)",
-        "starting": "§7Começando em §6{seconds}s",
+        "starting": "§7Começando em §6{seconds}",
         "invincibility": {
-            "start": "§7Invencibilidade ativada por §6{seconds}s",
-            "ending": "§7Invencibilidade acabando em §6{seconds}s",
+            "start": "§7Invencibilidade ativada por §6{seconds}",
+            "ending": "§7Invencibilidade acabando em §6{seconds}",
             "ended": "§7A invencibilidade acabou! PvP liberado!"
         },
         "death": {

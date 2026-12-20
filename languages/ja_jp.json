@@ -4979,7 +4979,8 @@
             "compass",
             "item",
             "mode",
-            "scoreboard"
+            "scoreboard",
+            "starting"
         ],
         "cmd": {
             "usage": "§cUse §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
@@ -4990,10 +4991,10 @@
             "no_arena": "§cThis mode is full..."
         },
         "join": "§6{player} §7joined the match §8(§f{count}§8/§f{max}§8)",
-        "starting": "§7Starting in §6{seconds}s",
+        "starting": "§7Starting in §6{seconds}",
         "invincibility": {
-            "start": "§7Invincibility enabled for §6{seconds}s",
-            "ending": "§7Invincibility ending in §6{seconds}s",
+            "start": "§7Invincibility enabled for §6{seconds}",
+            "ending": "§7Invincibility ending in §6{seconds}",
             "ended": "§7Invincibility has ended! PvP enabled!"
         },
         "death": {
