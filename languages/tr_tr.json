@@ -3833,7 +3833,10 @@
             "tntegg": "TNT Yumurtası",
             "hook": "Kanca",
             "archer": "Okçu",
-            "cheststealer": "Sandık Hırsızı"
+            "cheststealer": "Sandık Hırsızı",
+            "thor": "Thor",
+            "ninja": "Ninja",
+            "kangaroo_combat": "Savaş"
         }
     },
     "staffchat": {
@@ -4977,12 +4980,9 @@
         "_noprefix": [
             "border",
             "compass",
-            "finish",
             "item",
             "mode",
-            "scoreboard",
-            "starting",
-            "waiting"
+            "scoreboard"
         ],
         "cmd": {
             "usage": "§cUse §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
@@ -5004,16 +5004,16 @@
             "generic": "§6{victim} §7died §8(§f{alive}§8/§f{max}§8)"
         },
         "minifeast": {
-            "spawned": "§7Mini-Feast spawned at §7X§8:§6 {x} §7Z§8:§6 {z}"
+            "spawned": "§7Mini-Feast spawned at X§8:§6 {x} §7Z§8:§6 {z}"
         },
         "feast": {
-            "announced": "§7The Feast spawns in §6{minutes}m §7at §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
-            "spawned": "§7The Feast spawned at §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}!",
+            "announced": "§7The Feast spawns in §6{minutes}m §7at X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
+            "spawned": "§7The Feast spawned at X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}§7!",
             "not_announced": "§cThe Feast has not been announced yet...",
-            "coords": "§7Feast§8: §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
+            "coords": "§7Feast§8: X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
         },
         "bonusfeast": {
-            "spawned": "§7Bonus Feast spawned at §7X§8:§6 {x} §7Z§8:§6 {z}"
+            "spawned": "§7Bonus Feast spawned at X§8:§6 {x} §7Z§8:§6 {z}"
         },
         "final_arena": {
             "started": "§7The Final Arena has started!"
@@ -5042,7 +5042,10 @@
                 "cooldown",
                 "none",
                 "active_tag",
-                "favorite_button"
+                "favorite_button",
+                "click_favorite",
+                "favorited",
+                "unfavorited"
             ],
             "only_waiting": "§cYou can only pick a kit while waiting...",
             "not_found": "§cInvalid kit... Available kits§8:§7 {kits}",
@@ -5074,7 +5077,12 @@
             "tracking": "§7Rastreando §6{player} §8§l» §r§7Distance§8: §6{distance} §7blocks"
         },
         "item": {
-            "compass": "§8-> §6Compass"
+            "compass": "§8-> §6Compass",
+            "kit1": "§8-> §6Kit 1",
+            "kit2": "§8-> §eKit 2",
+            "duo": "§8-> §aİkili Oluştur",
+            "quit": "§8-> §cAyrıl",
+            "play_again": "§8-> §aTekrar Oyna"
         },
         "menu": {
             "kits_title": "§8§l» §r§6Kit {slot}",
@@ -5086,8 +5094,8 @@
             "load_error": "§cFailed to load arena...",
             "no_space": "§cNot enough space in the arena...",
             "click_favorite": "§7Click a map to favorite or unfavorite",
-            "map_favorited": "§7Map {map} added to favorites",
-            "map_unfavorited": "§7Map {map} removed from favorites",
+            "map_favorited": "§7Map §6{map}§7 added to favorites",
+            "map_unfavorited": "§7Map §6{map}§7 removed from favorites",
             "confirm_button": "§aConfirm",
             "cancel_button": "§cCancel",
             "_noprefix": [
@@ -5105,6 +5113,7 @@
             "duo": "Duo"
         },
         "waiting": "§cDaha fazla oyuncu bekleniyor...",
-        "finish": "§7Lobiye dönüş §6{time}s"
+        "finish": "§7Lobiye dönüş §6{time}s",
+        "quit": "§6{player} §7maçtan ayrıldı §8(§f{count}§8/§f{max}§8)"
     }
 }

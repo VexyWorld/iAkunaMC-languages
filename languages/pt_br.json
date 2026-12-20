@@ -3833,7 +3833,10 @@
             "tntegg": "Ovo TNT",
             "hook": "Gancho",
             "archer": "Arqueiro",
-            "cheststealer": "Ladrão de Baú"
+            "cheststealer": "Ladrão de Baú",
+            "thor": "Thor",
+            "ninja": "Ninja",
+            "kangaroo_combat": "Combate"
         }
     },
     "staffchat": {
@@ -4977,15 +4980,12 @@
         "_noprefix": [
             "border",
             "compass",
-            "finish",
             "item",
             "mode",
-            "scoreboard",
-            "starting",
-            "waiting"
+            "scoreboard"
         ],
         "cmd": {
-            "usage": "§cUtilize §8/§c{label} §8<§cjoin§8|§cleave§8|§ckit§8|§cfeast§8|§cteam§8>"
+            "usage": "§cUtilize §8/§c{label} §8<§centrar§8|§csair§8|§ckit§8|§cfeast§8|§cdupla§8>"
         },
         "error": {
             "already_in_game": "§cVocê já está em uma arena...",
@@ -5004,16 +5004,16 @@
             "generic": "§6{victim} §7morreu §8(§f{alive}§8/§f{max}§8)"
         },
         "minifeast": {
-            "spawned": "§7Mini-Feast gerado em §7X§8:§6 {x} §7Z§8:§6 {z}"
+            "spawned": "§7Mini-Feast gerado em X§8:§6 {x} §7Z§8:§6 {z}"
         },
         "feast": {
-            "announced": "§7O Feast nasce em §6{minutes}m §7em §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
-            "spawned": "§7O Feast nasceu em §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}!",
+            "announced": "§7O Feast nasce em §6{minutes}m §7em X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
+            "spawned": "§7O Feast nasceu em X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}§7!",
             "not_announced": "§cO Feast ainda não foi anunciado...",
-            "coords": "§7Feast§8: §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
+            "coords": "§7Feast§8: X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
         },
         "bonusfeast": {
-            "spawned": "§7Bonus Feast gerado em §7X§8:§6 {x} §7Z§8:§6 {z}"
+            "spawned": "§7Bonus Feast gerado em X§8:§6 {x} §7Z§8:§6 {z}"
         },
         "final_arena": {
             "started": "§7A Arena Final começou!"
@@ -5034,7 +5034,7 @@
             "invite_declined": "§6{player} §7recusou seu convite...",
             "invite_declined_self": "§7Você recusou o convite de §6{player}",
             "no_invite": "§cNenhum convite pendente desse(a) jogador(a)...",
-            "hit_hint": "§7Bata em um jogador com a esmeralda para convidar!"
+            "hit_hint": "§7Bata em um(a) jogador(a) com a esmeralda para convidar!"
         },
         "kit": {
             "_noprefix": [
@@ -5042,7 +5042,10 @@
                 "cooldown",
                 "none",
                 "active_tag",
-                "favorite_button"
+                "favorite_button",
+                "click_favorite",
+                "favorited",
+                "unfavorited"
             ],
             "only_waiting": "§cVocê só pode escolher um kit no pré-jogo...",
             "not_found": "§cKit inválido... Kits disponíveis§8:§7 {kits}",
@@ -5071,10 +5074,15 @@
         },
         "compass": {
             "none": "§cNenhum jogador encontrado...",
-            "tracking": "§7Rastreando §6{player} §8§l» §r§7Distância§8: §6{distance} §7blocos"
+            "tracking": "§7Rastreando §6{player} §8§l» §r§7Distância§8: §6{distance}m"
         },
         "item": {
-            "compass": "§8-> §6Bússola"
+            "compass": "§8-> §6Bússola",
+            "kit1": "§8-> §6Kit 1",
+            "kit2": "§8-> §eKit 2",
+            "duo": "§8-> §aFormar Dupla",
+            "quit": "§8-> §cSair",
+            "play_again": "§8-> §aJogar novamente"
         },
         "menu": {
             "kits_title": "§8§l» §r§6Kit {slot}",
@@ -5086,8 +5094,8 @@
             "load_error": "§cErro ao carregar arena...",
             "no_space": "§cNão há espaço suficiente na arena...",
             "click_favorite": "§7Clique em um mapa para favoritar ou desfavoritar",
-            "map_favorited": "§7Mapa {map} adicionado aos favoritos",
-            "map_unfavorited": "§7Mapa {map} removido dos favoritos",
+            "map_favorited": "§7Mapa §6{map}§7 adicionado aos favoritos",
+            "map_unfavorited": "§7Mapa §6{map}§7 removido dos favoritos",
             "confirm_button": "§aConfirmar",
             "cancel_button": "§cCancelar",
             "_noprefix": [
@@ -5105,6 +5113,7 @@
             "duo": "Dupla"
         },
         "waiting": "§cAguardando mais jogadores...",
-        "finish": "§7Voltando ao lobby em §6{time}s"
+        "finish": "§7Voltando ao lobby em §6{time}s",
+        "quit": "§6{player} §7saiu da partida §8(§f{count}§8/§f{max}§8)"
     }
 }
