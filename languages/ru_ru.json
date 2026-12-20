@@ -3833,7 +3833,10 @@
             "tntegg": "ТНТ-Яйцо",
             "hook": "Крюк",
             "archer": "Лучник",
-            "cheststealer": "Вор Сундуков"
+            "cheststealer": "Вор Сундуков",
+            "thor": "Тор",
+            "ninja": "Ниндзя",
+            "kangaroo_combat": "Бой"
         }
     },
     "staffchat": {
@@ -4978,7 +4981,6 @@
             "border",
             "compass",
             "item",
-            "menu",
             "mode",
             "scoreboard"
         ],
@@ -4991,32 +4993,31 @@
             "no_arena": "§cThis mode is full..."
         },
         "join": "§6{player} §7joined the match §8(§f{count}§8/§f{max}§8)",
-        "starting": "§7Starting in §6{seconds}s",
+        "starting": "§7Starting in §6{seconds}",
         "invincibility": {
-            "start": "§7Invincibility enabled for §6{seconds}s",
-            "ending": "§7Invincibility ending in §6{seconds}s",
+            "start": "§7Invincibility enabled for §6{seconds}",
+            "ending": "§7Invincibility ending in §6{seconds}",
             "ended": "§7Invincibility has ended! PvP enabled!"
         },
         "death": {
-            "killed": "§6{victim} §7was killed by §6{killer} §8(§f{alive} §7alive§8)",
-            "generic": "§6{victim} §7died §8(§f{alive} §7alive§8)"
+            "killed": "§6{victim} §7was killed by §6{killer} §8(§f{alive}§8/§f{max}§8)",
+            "generic": "§6{victim} §7died §8(§f{alive}§8/§f{max}§8)"
         },
         "minifeast": {
-            "spawned": "§7Mini-Feast spawned at §7X§8:§6 {x} §7Z§8:§6 {z}"
+            "spawned": "§7Mini-Feast spawned at X§8:§6 {x} §7Z§8:§6 {z}"
         },
         "feast": {
-            "announced": "§7The Feast spawns in §6{minutes}m §7at §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
-            "spawned": "§7The Feast spawned at §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}!",
+            "announced": "§7The Feast spawns in §6{minutes}m §7at X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}",
+            "spawned": "§7The Feast spawned at X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}§7!",
             "not_announced": "§cThe Feast has not been announced yet...",
-            "coords": "§7Feast§8: §7X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
+            "coords": "§7Feast§8: X§8:§6 {x} §7Y§8:§6 {y} §7Z§8:§6 {z}"
         },
         "bonusfeast": {
-            "spawned": "§7Bonus Feast spawned at §7X§8:§6 {x} §7Z§8:§6 {z}"
+            "spawned": "§7Bonus Feast spawned at X§8:§6 {x} §7Z§8:§6 {z}"
         },
         "final_arena": {
             "started": "§7The Final Arena has started!"
         },
-        "win": "§6{winner} §7won the match!",
         "draw": "§7The match ended in a draw",
         "duo": {
             "_noprefix": [
@@ -5073,10 +5074,15 @@
         },
         "compass": {
             "none": "§cNo player found...",
-            "tracking": "§8§l» §r§7Rastreando §6{player} §8§l» §r§7Distance§8: §6{distance} §7blocks"
+            "tracking": "§7Rastreando §6{player} §8§l» §r§7Distance§8: §6{distance} §7blocks"
         },
         "item": {
-            "compass": "§8-> §6Compass"
+            "compass": "§8-> §6Compass",
+            "kit1": "§8-> §6Кит 1",
+            "kit2": "§8-> §eКит 2",
+            "duo": "§8-> §aСоздать дуо",
+            "quit": "§8-> §cВыйти",
+            "play_again": "§8-> §aИграть снова"
         },
         "menu": {
             "kits_title": "§8§l» §r§6Kit {slot}",
@@ -5088,18 +5094,26 @@
             "load_error": "§cFailed to load arena...",
             "no_space": "§cNot enough space in the arena...",
             "click_favorite": "§7Click a map to favorite or unfavorite",
-            "map_favorited": "§7Map {map} added to favorites",
-            "map_unfavorited": "§7Map {map} removed from favorites",
+            "map_favorited": "§7Map §6{map}§7 added to favorites",
+            "map_unfavorited": "§7Map §6{map}§7 removed from favorites",
             "confirm_button": "§aConfirm",
-            "cancel_button": "§cCancel"
+            "cancel_button": "§cCancel",
+            "_noprefix": [
+                "kits_title",
+                "confirm_button",
+                "cancel_button"
+            ]
         },
         "scoreboard": {
             "_prefix": "",
-            "format": "{right} §fi§cAkuna§9MC §8§l» §r§6Hardcore§eGames{n}{right}{bar}{n}{right}§8§l» §r§7Time§8:§6 {time}{n}{right}§8§l» §r§7Alive§8:§6 {alive}§8/§f{max}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Kit 1§8:§6 {kit1}{n}{right}§8§l» §r§7Kit 2§8:§e {kit2}{n}{right}§8§l» §r§7Mode§8:§f {mode}{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Hardcore§eGames{n}{right}{bar}{n}{right}§8§l» §r§7Time§8:§6 {time}{n}{right}§8§l» §r§7Alive§8:§6 {alive}§8/§6{max}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Kit 1§8:§6 {kit1}{n}{right}§8§l» §r§7Kit 2§8:§6 {kit2}{n}{right}§8§l» §r§7Mode§8:§6 {mode}{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
         },
         "mode": {
             "solo": "Solo",
             "duo": "Duo"
-        }
+        },
+        "waiting": "§cОжидание игроков...",
+        "finish": "§7Возврат в лобби через §6{time}s",
+        "quit": "§6{player} §7вышел из матча §8(§f{count}§8/§f{max}§8)"
     }
 }
