@@ -1508,7 +1508,7 @@
         "daily": "§7Sabia que se você entrar todo dia, você recebe uma recompensa diária que pode dar §cAkunas §7até um §9Multiplicador de XP§7?",
         "desafiar": "§7Quer desafiar um jogador em rounds apostando §cAkunas§7? Utilize §8/§cdesafiar §8<§cjogador§8> §8[§cmodo§8] [§crounds§8] [§caposta§8]",
         "discord": "§7Entre no nosso discord! §chttps://discord.iakunamc.com",
-        "exit_minigames": "§7Para voltar ao lobby de qualquer minigame, use §8/§clobby",
+        "exit_minigames": "§7Para voltar ao lobby de qualquer minigame, utilize §8/§clobby",
         "friends": "§7Convide seus amigos para jogar no nosso servidor! Você pode ver o nosso ip usando §8/§7ip",
         "hackers": "§7Viu um hacker? Utilize §8/§creport §8<§cnome§8> <§cmotivo§8> §7para denúncia-lo!",
         "lang": "§7Prefere jogar em outro idioma? Altere seu idioma a qualquer momento usando §8/§clang",
@@ -1632,7 +1632,7 @@
             "expired": "§aEconomia §8§l» §r§cO desafio de aposta expirou...",
             "insufficient_challenger": "§aEconomia §8§l» §r§cO desafiante não possui Akunas suficientes...",
             "pending": "§aEconomia §8§l» §r§cEsse jogador já possui um desafio de aposta pendente...",
-            "request": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §aDesafio de Aposta §8===-=-=-{n}§aEconomia §8§l» §r§a{challenger} §7te desafiou para uma aposta de §c{amount} Akunas §7no modo §e{type}§7!{n}§aEconomia §8§l» §r§7Use §a/bet aceitar §7para aceitar ou §c/bet recusar §7para recusar",
+            "request": "§8-=-=-=-=== §fi§cAkuna§9MC §8| §aDesafio de Aposta §8===-=-=-{n}§aEconomia §8§l» §r§a{challenger} §7te desafiou para uma aposta de §c{amount} Akunas §7no modo §e{type}§7!{n}§aEconomia §8§l» §r§7Utilize §a/bet aceitar §7para aceitar ou §c/bet recusar §7para recusar",
             "sent": "§aEconomia §8§l» §r§7Desafio de aposta enviado para §a{target}§7! Modo§8: §e{type}§8, §7Valor§8: §c{amount} Akunas",
             "insufficient_target": "§aEconomia §8§l» §r§c{target} não possui Akunas suficientes para participar dessa aposta..."
         },
@@ -2131,7 +2131,7 @@
             "other": "§1{player} §7destravou o tell...",
             "self": "§7Seu tell foi destravado com sucesso!"
         },
-        "usage": "§cUltilize §8/§c{label} §8<§cjogador§8>"
+        "usage": "§cUtilize §8/§c{label} §8<§cjogador§8>"
     },
     "canal": {
         "_prefix": "§9Canal §8§l» §r",
@@ -2458,7 +2458,7 @@
             "incorrect": "§cPIN incorreto...",
             "nopin": "§cVocê não possui um PIN...",
             "success": "§7PIN removido com sucesso!",
-            "usage": "§cUse §8/§c{label} remove §8<§cPIN atual§8>",
+            "usage": "§cUtilize §8/§c{label} remove §8<§cPIN atual§8>",
             "_prefix": "§3Pin §8§l» §r"
         },
         "success": {
@@ -2725,9 +2725,9 @@
         "_prefix": "§1Tell §8§l» §r",
         "disabled": "§cEsse jogador está com o tell desativado...",
         "noselferror": "§cVocê não pode enviar uma mensagem a si mesmo",
-        "player": "§1{sender} §8§l»§r§7 Você§8:§7 {msg}",
-        "sender": "§7Você §8§l»§r§1 {player}§8:§7 {msg}",
-        "usage": "§cUltilize §8/§c{label} §8<§cjogador§8> <§cmensagem§8>",
+        "player": "§1{sender} §8§l» §r§7Você§8:§7 {msg}",
+        "sender": "§7Você §8§l» §r§1{player}§8:§7 {msg}",
+        "usage": "§cUtilize §8/§c{label} §8<§cjogador§8> <§cmensagem§8>",
         "disabled_me": "§cSeu tell está desativado..."
     },
     "tempban": {
@@ -3739,7 +3739,7 @@
         },
         "prompt": {
             "map": "§7Olhe o mapa na sua mão e digite o código no chat em até §c{seconds}s",
-            "menu": "§7Clique no item {item} §r§7no menu em até §c{seconds}s §8(§7use §8/§7captcha para reabrir§8)",
+            "menu": "§7Clique no item {item} §r§7no menu em até §c{seconds}s §8(§7utilize §8/§7captcha para reabrir§8)",
             "hotbar": "§7Selecione na sua hotbar o item {item} §r§7em até §c{seconds}s",
             "phrase": "§7Digite exatamente no chat§8: §9{phrase} §8(§c{seconds}s§8)",
             "math": "§7Resolva no chat§8: §9{expression} §8(§c{seconds}s§8)"
@@ -3836,7 +3836,11 @@
             "cheststealer": "Ladrão de Baú",
             "thor": "Thor",
             "ninja": "Ninja",
-            "kangaroo_combat": "Combate"
+            "kangaroo_combat": "Combate",
+            "gladiator": "Gladiator",
+            "fisherman": "Fisherman",
+            "switcher": "Switcher",
+            "kangaroo": "Kangaroo"
         }
     },
     "staffchat": {
@@ -4106,7 +4110,7 @@
             "title": "§3Feedback §8§l» §r§7Avaliação do Servidor",
             "public_title": "§3Feedback §8§l» §r§7Avaliações Públicas",
             "my_title": "§3Feedback §8§l» §r§7Minhas Avaliações",
-            "summary": "§3Avaliações do Servidor\n§7Média§8: §e{average} *\n§7Total públicas§8: §3{total}\n\n§eClique em uma lã (1* a 5*) abaixo\n§7ou use §8/§7feedback §8<§71-5§8> [§7comentário§8]",
+            "summary": "§3Avaliações do Servidor\n§7Média§8: §e{average} *\n§7Total públicas§8: §3{total}\n\n§eClique em uma lã (1* a 5*) abaixo\n§7ou utilize §8/§7feedback §8<§71-5§8> [§7comentário§8]",
             "star_item": "{color}{rating} Estrela(s)\n{stars}\n{note}\n\n§eClique para avaliar",
             "comment_required": "§cComentário obrigatório",
             "comment_optional": "§aComentário opcional",
@@ -5055,7 +5059,8 @@
                 "pulled_target": "§7Você foi puxado(a) por §6{player} §7para a arena do Gladiator",
                 "wither": "§7Combate prolongado! Efeito Wither ativado!",
                 "won": "§7Duelo vencido! Você recebeu §6{seconds}s §7de invencibilidade",
-                "timeout": "§7Tempo limite do Gladiator atingido"
+                "timeout": "§7Tempo limite do Gladiator atingido",
+                "escaped": "§7Duelo do Gladiator cancelado pois um jogador escapou da arena"
             },
             "kangaroo": {
                 "combat": "§cVocê está em combate..."

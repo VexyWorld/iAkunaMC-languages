@@ -3836,7 +3836,11 @@
             "cheststealer": "سارق الصندوق",
             "thor": "ثور",
             "ninja": "نينجا",
-            "kangaroo_combat": "قتال"
+            "kangaroo_combat": "قتال",
+            "gladiator": "غلادياتور",
+            "fisherman": "صياد",
+            "switcher": "مبدّل",
+            "kangaroo": "كنغر"
         }
     },
     "staffchat": {
@@ -5055,7 +5059,8 @@
                 "pulled_target": "§7You were pulled by §6{player} §7into the Gladiator arena",
                 "wither": "§7Fight took too long! Wither enabled!",
                 "won": "§7Duel won! You received §6{seconds}s §7of invincibility",
-                "timeout": "§7Gladiator time limit reached"
+                "timeout": "§7Gladiator time limit reached",
+                "escaped": "§7تم إلغاء مبارزة غلادياتور لهروب أحد اللاعبين من الحلبة"
             },
             "kangaroo": {
                 "combat": "§cYou are in combat..."

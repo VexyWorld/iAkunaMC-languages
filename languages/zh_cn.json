@@ -3836,7 +3836,11 @@
             "cheststealer": "窃箱贼",
             "thor": "雷神",
             "ninja": "忍者",
-            "kangaroo_combat": "战斗"
+            "kangaroo_combat": "战斗",
+            "gladiator": "角斗士",
+            "fisherman": "渔夫",
+            "switcher": "交换者",
+            "kangaroo": "袋鼠"
         }
     },
     "staffchat": {
@@ -5055,7 +5059,8 @@
                 "pulled_target": "§7You were pulled by §6{player} §7into the Gladiator arena",
                 "wither": "§7Fight took too long! Wither enabled!",
                 "won": "§7Duel won! You received §6{seconds}s §7of invincibility",
-                "timeout": "§7Gladiator time limit reached"
+                "timeout": "§7Gladiator time limit reached",
+                "escaped": "§7由于有玩家逃离竞技场，角斗士决斗已取消"
             },
             "kangaroo": {
                 "combat": "§cYou are in combat..."
