@@ -4989,7 +4989,7 @@
             "not_in_game": "§cYou are not in an arena...",
             "no_arena": "§cThis mode is full..."
         },
-        "join": "§6{player} §7joined the match §8(§6{count}§8/§6{max}§8)",
+        "join": "§6{player} §7joined the match §8(§f{count}§8/§f{max}§8)",
         "starting": "§7Starting in §6{seconds}s",
         "invincibility": {
             "start": "§7Invincibility enabled for §6{seconds}s",
