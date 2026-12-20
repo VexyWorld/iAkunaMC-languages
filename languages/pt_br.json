@@ -5106,7 +5106,7 @@
         },
         "scoreboard": {
             "_prefix": "",
-            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Hardcore§eGames{n}{right}{bar}{n}{right}§8§l» §r§7Tempo§8:§6 {time}{n}{right}§8§l» §r§7Vivos§8:§6 {alive}§8/§f{max}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Kit 1§8:§6 {kit1}{n}{right}§8§l» §r§7Kit 2§8:§6 {kit2}{n}{right}§8§l» §r§7Modo§8:§6 {mode}{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
+            "format": "{right}§fi§cAkuna§9MC §8§l» §r§6Hardcore§eGames{n}{right}{bar}{n}{right}§8§l» §r§7Tempo§8:§6 {time}{n}{right}§8§l» §r§7Vivos§8:§6 {alive}§8/§6{max}{n}{right}§8§l» §r§7Kills§8:§6 {kills}{n}{right}§8§l» §r§7Kit 1§8:§6 {kit1}{n}{right}§8§l» §r§7Kit 2§8:§6 {kit2}{n}{right}§8§l» §r§7Modo§8:§6 {mode}{n}{right}{bar}{n}{n}{right}§6iakunamc.com 19132"
         },
         "mode": {
             "solo": "Solo",
