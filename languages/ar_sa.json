@@ -4978,7 +4978,6 @@
             "border",
             "compass",
             "item",
-            "menu",
             "mode",
             "scoreboard"
         ],
@@ -4990,7 +4989,7 @@
             "not_in_game": "§cYou are not in an arena...",
             "no_arena": "§cThis mode is full..."
         },
-        "join": "§6{player} §7joined the match §8(§f{count}§8/§f{max}§8)",
+        "join": "§6{player} §7joined the match §8(§6{count}§8/§6{max}§8)",
         "starting": "§7Starting in §6{seconds}s",
         "invincibility": {
             "start": "§7Invincibility enabled for §6{seconds}s",
@@ -5041,10 +5040,7 @@
                 "cooldown",
                 "none",
                 "active_tag",
-                "favorite_button",
-                "click_favorite",
-                "favorited",
-                "unfavorited"
+                "favorite_button"
             ],
             "only_waiting": "§cYou can only pick a kit while waiting...",
             "not_found": "§cInvalid kit... Available kits§8:§7 {kits}",
@@ -5073,7 +5069,7 @@
         },
         "compass": {
             "none": "§cNo player found...",
-            "tracking": "§8§l» §r§7Rastreando §6{player} §8§l» §r§7Distance§8: §6{distance} §7blocks"
+            "tracking": "§7Rastreando §6{player} §8§l» §r§7Distance§8: §6{distance} §7blocks"
         },
         "item": {
             "compass": "§8-> §6Compass"
@@ -5091,7 +5087,12 @@
             "map_favorited": "§7Map {map} added to favorites",
             "map_unfavorited": "§7Map {map} removed from favorites",
             "confirm_button": "§aConfirm",
-            "cancel_button": "§cCancel"
+            "cancel_button": "§cCancel",
+            "_noprefix": [
+                "kits_title",
+                "confirm_button",
+                "cancel_button"
+            ]
         },
         "scoreboard": {
             "_prefix": "",

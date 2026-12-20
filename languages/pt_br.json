@@ -4978,7 +4978,6 @@
             "border",
             "compass",
             "item",
-            "menu",
             "mode",
             "scoreboard"
         ],
@@ -4990,7 +4989,7 @@
             "not_in_game": "§cVocê não está em uma arena...",
             "no_arena": "§cEsse modo está cheio..."
         },
-        "join": "§6{player} §7entrou na partida §8(§f{count}§8/§f{max}§8)",
+        "join": "§6{player} §7entrou na partida §8(§6{count}§8/§6{max}§8)",
         "starting": "§7Começando em §6{seconds}s",
         "invincibility": {
             "start": "§7Invencibilidade ativada por §6{seconds}s",
@@ -5041,10 +5040,7 @@
                 "cooldown",
                 "none",
                 "active_tag",
-                "favorite_button",
-                "click_favorite",
-                "favorited",
-                "unfavorited"
+                "favorite_button"
             ],
             "only_waiting": "§cVocê só pode escolher um kit no pré-jogo...",
             "not_found": "§cKit inválido... Kits disponíveis§8:§7 {kits}",
@@ -5073,7 +5069,7 @@
         },
         "compass": {
             "none": "§cNenhum jogador encontrado...",
-            "tracking": "§8§l» §r§7Rastreando §6{player} §8§l» §r§7Distância§8: §6{distance} §7blocos"
+            "tracking": "§7Rastreando §6{player} §8§l» §r§7Distância§8: §6{distance} §7blocos"
         },
         "item": {
             "compass": "§8-> §6Bússola"
@@ -5091,7 +5087,12 @@
             "map_favorited": "§7Mapa {map} adicionado aos favoritos",
             "map_unfavorited": "§7Mapa {map} removido dos favoritos",
             "confirm_button": "§aConfirmar",
-            "cancel_button": "§cCancelar"
+            "cancel_button": "§cCancelar",
+            "_noprefix": [
+                "kits_title",
+                "confirm_button",
+                "cancel_button"
+            ]
         },
         "scoreboard": {
             "_prefix": "",
